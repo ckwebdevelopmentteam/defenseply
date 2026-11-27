@@ -9,12 +9,12 @@ export function Testimonials({
   items = testimonialContent as Testimonial[],
 }: { items?: Testimonial[] } = {}) {
   return (
-    <div className="relative w-full bg-white">
+    <div className="relative w-full bg-white ">
       <TestimonialSection
         id="testimonials"
         data-section="testimonials"
         title="What Our Clients Say"
-        description="Verified architectural evaluations from leading commercial developers, modular interior designers, and precision fabricators."
+        description="Industry perspectives on composite material performance, moisture resistance, and fabrication reliability."
         testimonials={items}
         className="bg-white"
       />

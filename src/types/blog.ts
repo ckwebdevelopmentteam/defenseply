@@ -9,4 +9,5 @@ export interface BlogArticle {
   featuredImage: string;
   /** Trusted repository-authored HTML; sanitize before accepting external content. */
   content: string;
+  takeaways: string[];
 }

@@ -6,6 +6,8 @@ import { products } from "@/data/products";
 import { getApplications } from "@/data/applications";
 import { FloatingActions } from "@/components/ui/FloatingActions";
 
+const catalogImageSizes = "(max-width: 1023px) 92vw, (max-width: 1777px) 52vw, 910px";
+
 export const metadata: Metadata = {
   title: "Products | Defenseply WPC & PVC Architectural Composites",
   description:
@@ -28,32 +30,45 @@ export default function ProductsPage() {
   return (
     <>
       <main id="main-content" className="w-full max-w-full overflow-x-hidden bg-white text-ink">
-        {/* Page Header / Hero Overview with Architectural Background Pattern */}
-        <section className="relative isolate flex min-h-[460px] sm:min-h-[520px] md:min-h-[580px] w-full flex-col justify-end overflow-hidden border-b border-[#E5E2D8] bg-[#FAF9F5] pt-24 sm:pt-28 pb-10 sm:pb-14 md:pb-20 text-[#161d19] px-4 sm:px-[5%]">
-          {/* Background Graphic Pattern Image */}
+        {/* Page Header / Hero Overview */}
+        <section className="relative isolate flex min-h-[460px] sm:min-h-[520px] md:min-h-[580px] lg:h-[78vh] w-full flex-col justify-end overflow-hidden border-b border-neutral-800 bg-neutral-950 pt-[110px] pb-12 md:pb-16 text-white px-[5%] max-sm:px-[4%]">
+          {/* Background Image of Composite Board Fabrication */}
           <div className="absolute inset-0 -z-20 overflow-hidden pointer-events-none">
             <Image
-              src="/hero-background.jpg"
-              alt="DefensePly Background Pattern"
+              src="/assets/products/composite-board-workbench.webp"
+              alt="Hands guiding a white composite board on a workbench"
               fill
               priority
               sizes="100vw"
-              className="object-cover object-center"
+              className="object-cover object-center opacity-60"
             />
           </div>
 
-          <div className="mx-auto w-full max-w-[1600px]">
+          {/* Top vignette gradient for transparent header contrast matching Home and About */}
+          <div className="pointer-events-none absolute inset-x-0 top-0 z-[2] h-40 bg-gradient-to-b from-black/80 via-black/40 to-transparent" />
+
+          {/* Cinematic Gradient Overlays */}
+          <div
+            className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-r from-black/90 via-black/75 to-black/40"
+            aria-hidden="true"
+          />
+          <div
+            className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-t from-black/85 via-transparent to-black/30"
+            aria-hidden="true"
+          />
+
+          <div className="relative z-10 mx-auto w-full max-w-[1600px]">
             <div className="max-w-3xl">
-              <p className="mb-2 sm:mb-3 text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.2em] sm:tracking-[0.24em] text-[#163326]">
+              <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.24em] text-[#55ba6a]">
                 Defenseply Architectural Composites Catalog
               </p>
-              <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-light tracking-tight text-[#161d19] leading-[1.1] sm:leading-[1.05]">
+              <h1 className="text-[clamp(30px,3.6vw,52px)] font-light tracking-tight text-white leading-[1.12]">
                 Engineered for enduring performance, crafted for architectural perfection.
               </h1>
-              <p className="mt-4 sm:mt-6 text-sm sm:text-base md:text-lg leading-relaxed text-[#435249] font-normal">
+              <p className="mt-6 text-base md:text-lg leading-relaxed text-white/80 font-normal">
                 Explore the complete collection of Defenseply premium PVC foam boards, WPC boards,
-                multi-layer composites, and architectural doors. Engineered for 100% waterproof
-                resilience, zero pest degradation, and precision fabrication across demanding interior
+                multi-layer composites, and architectural doors. Engineered for high moisture
+                resilience, termite protection, and precision fabrication across demanding interior
                 and exterior environments.
               </p>
             </div>
@@ -122,11 +137,20 @@ export default function ProductsPage() {
                       className="group relative block w-full aspect-[16/10] sm:aspect-[16/9] min-h-[220px] sm:min-h-[340px] md:min-h-[400px] overflow-hidden rounded-[4px] bg-neutral-900 shadow-lg sm:shadow-xl"
                     >
                       {/* Hero Banner Image */}
-                      <img
+                      <Image
                         src={heroImage}
-                        alt={product.title}
-                        className="size-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
-                        loading="lazy"
+                        alt=""
+                        fill
+                        sizes={catalogImageSizes}
+                        className="scale-110 object-cover opacity-55 blur-xl"
+                        aria-hidden="true"
+                      />
+                      <Image
+                        src={heroImage}
+                        alt=""
+                        fill
+                        sizes={catalogImageSizes}
+                        className="object-contain"
                       />
 
                       {/* Gradient Overlay */}

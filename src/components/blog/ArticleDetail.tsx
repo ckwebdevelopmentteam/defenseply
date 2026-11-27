@@ -73,42 +73,31 @@ export function ArticleDetail({
 
       {/* HTML Content */}
       <div
-        className="prose prose-neutral max-w-none text-[15px] leading-[1.8] font-normal text-[#333] space-y-4 font-sans"
+        className="prose prose-neutral max-w-none text-base leading-[1.8] font-normal text-[#333] space-y-4 font-sans [&_h3]:pt-4 [&_h3]:text-xl [&_h3]:font-medium [&_h3]:leading-snug"
         dangerouslySetInnerHTML={{ __html: article.content }}
       />
 
       {/* Architectural Takeaways Box */}
       <div className="mt-8 rounded-[4px] bg-[#f7f7f5] p-6 border border-black/8">
         <h3 className="text-xs font-mono uppercase tracking-wider text-[#777] mb-3">
-          Defenseply Material Takeaways
+          Key takeaways
         </h3>
         <ul className="text-sm text-[#333] space-y-2 list-disc pl-5">
-          <li>
-            100% waterproof cellular composite structure with zero swelling
-            risk.
-          </li>
-          <li>
-            Calibrated high-density surface ready for CNC carving and PU
-            coatings.
-          </li>
-          <li>
-            Class 1 fire retardancy certified and zero toxic formaldehyde
-            emissions.
-          </li>
+          {article.takeaways.map((takeaway) => <li key={takeaway}>{takeaway}</li>)}
         </ul>
       </div>
 
       {/* Footer CTA */}
       <div className="mt-8 pt-6 border-t border-black/10 flex flex-wrap items-center justify-between gap-4 mb-8">
         <span className="text-xs font-mono text-[#666]">
-          Interested in specifying this material for your project?
+          Discuss materials, manufacturing, or distribution with our team.
         </span>
         <a
           href="/contact-us#project-form"
           onClick={handleClose}
           className="inline-flex items-center gap-2 rounded-full bg-[#1c3f21] px-6 py-2.5 text-xs font-mono uppercase tracking-wider text-white transition-all hover:bg-[#15321a] shadow-xs active:scale-95"
         >
-          Inquire Materials
+          Contact our team
           <svg
             className="size-3.5"
             viewBox="0 0 24 24"

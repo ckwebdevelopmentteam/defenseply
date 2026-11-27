@@ -1,20 +1,23 @@
 "use client";
 
 import { ArrowRight } from "lucide-react";
+import Image from "next/image";
 import { productCards } from "@/data/products";
 import { Carousel, Arrow } from "@/components/ui/Carousel";
 
+const productImageSizes =
+  "(max-width: 600px) 87vw, (max-width: 1024px) 50vw, 33vw";
+
 const productTaglines: Record<string, string> = {
-  "pvc-foam-boards": "Lightweight. Durable. Versatile.",
-  "pvc-colour-boards": "Vibrant finishes for modern spaces.",
-  "wpc-boards": "The natural look. Greater performance.",
-  "wpc-door-frames": "Tough, stylish & built to last.",
-  "wpc-window-frames": "Architectural precision framing.",
-  "wpc-doors": "Robust solid composite doors.",
-  "3-layer-boards": "Enhanced strength & waterproof surface.",
-  "3-layer-wpc-board": "High strength & structural performance.",
-  "3-layer-wpc-colour-board": "Pre-coloured designer panels.",
-  "3-layer-multi-board": "Co-extrusion technology for interiors.",
+  "pvc-foam-boards": "Calibrated cellular core with smooth surface.",
+  "pvc-colour-boards": "Integral color finishes for modern spaces.",
+  "wpc-boards": "Wood-polymer composite with high structural stability.",
+  "wpc-door-frames": "Moisture-resistant architectural framing.",
+  "wpc-window-frames": "Precision extruded weather-resistant profiles.",
+  "wpc-doors": "Solid composite doors with termite resilience.",
+  "3-layer-boards": "Co-extruded composite with reinforced surface.",
+  "3-layer-wpc-board": "Triple-layer density for structural joinery.",
+  "3-layer-wpc-colour-board": "Pre-finished designer architectural panels.",
 };
 
 export function Products({
@@ -26,7 +29,7 @@ export function Products({
     <section
       id="products"
       data-section="products"
-      className="page-bleed relative mb-20 overflow-hidden border-y border-black/8 bg-[#f5f3ee] px-[38px] pt-12 pb-14 max-phone:mb-12 max-phone:px-5 max-phone:pt-8 max-phone:pb-10 max-md:mb-12 max-md:px-5"
+      className="page-bleed relative mb-30 max-md:mb-16 max-phone:mb-12 overflow-hidden border-y border-black/8 bg-[#f5f3ee] px-[38px] pt-12 pb-14 max-phone:px-5 max-phone:pt-8 max-phone:pb-10 max-md:px-5"
       aria-label="Our Products"
     >
       {/* Background Texture Image Layer */}
@@ -54,7 +57,7 @@ export function Products({
           Our Products
         </h2>
         <p className="max-w-[700px] text-fluid font-light leading-[1.6] text-[#55534e] text-center mx-auto max-sm:text-[13.5px] max-sm:leading-[1.35] max-phone:text-[13px] max-phone:leading-[1.35] max-phone:max-w-[340px]">
-          Calibrated cellular composite boards, waterproof formulations, and precision-moulded architectural profiles engineered for demanding interior and structural environments.
+          Calibrated cellular composite boards, moisture-resistant formulations, and precision-moulded architectural profiles engineered for dimensional stability in demanding interior and commercial applications.
         </p>
       </div>
 
@@ -64,6 +67,9 @@ export function Products({
         desktop={3}
         tablet={2}
         mobile={1.15}
+        autoScroll={true}
+        autoScrollInterval={3000}
+        pauseOnHover={true}
         controls={(handle) => (
           <div className="relative z-10 mb-6 flex items-center justify-between border-t border-b border-black/10 py-3.5 max-phone:py-2.5">
             {/* Left: Counter & Sleek Track Line */}
@@ -80,7 +86,7 @@ export function Products({
               {/* Progress Line */}
               <div className="relative h-[2px] w-full max-w-[480px] flex-1 overflow-hidden rounded-full bg-[#dcd8d1] max-phone:max-w-none">
                 <div
-                  className="h-full bg-[#1c3f21] transition-all duration-300 ease-out"
+                  className="h-full bg-[#1c3f21] transition-all duration-1000 ease-out"
                   style={{ width: `${(handle.page / handle.pages) * 100}%` }}
                 />
               </div>
@@ -114,7 +120,7 @@ export function Products({
 
           return (
             <div
-              className="keen-slider__slide group relative flex h-[480px] max-desktop:h-[420px] max-phone:h-[380px] flex-col overflow-hidden rounded-[4px] bg-[#222]"
+              className="keen-slider__slide group relative flex aspect-[5/6] flex-col overflow-hidden rounded-[4px] bg-[#222] min-[1700px]:aspect-square"
               key={item.title}
             >
               <a
@@ -122,25 +128,27 @@ export function Products({
                 className="relative block size-full overflow-hidden rounded-[4px] no-underline"
               >
                 {/* Base Image */}
-                <img
+                <Image
                   src={item.image}
-                  alt={item.title}
-                  loading="lazy"
-                  className="absolute inset-0 size-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                  alt=""
+                  fill
+                  sizes={productImageSizes}
+                  className="object-cover"
                 />
 
                 {/* Hover Secondary Image */}
                 {"hoverImage" in item && item.hoverImage && (
-                  <img
+                  <Image
                     src={item.hoverImage}
-                    alt={item.title}
-                    loading="lazy"
-                    className="absolute inset-0 size-full object-cover opacity-0 transition-opacity duration-700 ease-out group-hover:opacity-100"
+                    alt=""
+                    fill
+                    sizes={productImageSizes}
+                    className="object-cover opacity-0 transition-opacity duration-500 ease-out group-hover:opacity-100 motion-reduce:transition-none"
                   />
                 )}
 
                 {/* Dark Gradient Overlay for Readability */}
-                <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/20 to-black/80 pointer-events-none" />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/70 via-black/10 to-black/75" />
 
                 {/* Card Body */}
                 <div className="relative z-10 flex h-full flex-col justify-between p-7 max-phone:p-5 text-white">

@@ -1,6 +1,6 @@
 # Mobile Responsiveness Audit & Action Plan
-**Project:** DefensePly Website  
-**Date:** September 30, 2026  
+**Project:** DefensePly Website
+**Date:** September 30, 2026
 **Audited Viewports:** 360px – 390px (Mobile, iOS Safari & Android Chrome)
 
 ---

@@ -21,19 +21,21 @@ export function AboutHero() {
       <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,#00000014_0%,#00000080_55%,#000000cc_100%)]" />
 
       {/* Content */}
-      <div className="relative z-10 px-[38px] pb-16 max-[768px]:px-6 max-[768px]:pb-12">
-        <p className="mb-5 text-[10px] font-medium tracking-[.22em] uppercase text-white/60">
-          About Defenseply
-        </p>
-        <h1 className="max-w-[1020px] text-[clamp(38px,4.5vw,80px)] leading-[1.04] font-light uppercase text-white max-[768px]:max-w-full">
-          Building a Better Future with Advanced Composite Materials
-        </h1>
-        <p className="mt-7 max-w-[560px] text-[15px] leading-[1.65] text-white/75 max-[768px]:mt-5 max-[768px]:max-w-full">
-          Backed by the AP Group, DEFENSEPLY INTERNATIONAL LLP is an emerging
-          manufacturing enterprise poised to redefine standards in the building
-          materials industry through high-performance, eco-friendly composite
-          solutions.
-        </p>
+      <div className="relative z-10 w-full px-[5%] max-sm:px-[4%] pb-16 max-[768px]:pb-12">
+        <div className="mx-auto w-full max-w-[1600px]">
+          <p className="mb-5 text-[10px] font-medium tracking-[.22em] uppercase text-white/60">
+            About Defenseply
+          </p>
+          <h1 className="max-w-[1020px] text-[clamp(38px,4.5vw,80px)] leading-[1.04] font-light uppercase text-white max-[768px]:max-w-full">
+            Building a Better Future with Advanced Composite Materials
+          </h1>
+          <p className="mt-7 max-w-[560px] text-[15px] leading-[1.65] text-white/75 max-[768px]:mt-5 max-[768px]:max-w-full">
+            Backed by AP Group and NGH Group, DEFENSEPLY INTERNATIONAL LLP is an emerging
+            manufacturing enterprise poised to redefine standards in the building
+            materials industry through high-performance, eco-friendly composite
+            solutions.
+          </p>
+        </div>
       </div>
 
       {/* Scroll cue */}

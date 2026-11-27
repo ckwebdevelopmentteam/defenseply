@@ -7,6 +7,7 @@ import {
   ArrowUpRight,
 } from "lucide-react";
 import content from "@/data/about.json";
+import { leaders } from "@/data/business";
 import { cn } from "@/lib/cn";
 import { AboutDiscoverCTA } from "./AboutDiscoverCTA";
 const featureIcons = { shield: ShieldCheck, clock: Clock, sparkles: Sparkles };
@@ -36,8 +37,9 @@ export function About({ data = content }: { data?: typeof content }) {
       data-section="about"
       id="about"
       aria-label="About DEFENSEPLY INTERNATIONAL LLP"
-      className="relative w-full overflow-hidden bg-white pt-20 pb-25 max-phone:pt-12 max-phone:pb-0 max-phone:mb-12 max-md:pt-12 max-md:pb-0 max-md:mb-12"
+      className="relative w-full overflow-hidden bg-white px-[5%] max-sm:px-[4%] pt-14 sm:pt-16 max-phone:pt-10 mb-30 max-md:mb-16 max-phone:mb-12"
     >
+      <div className="mx-auto max-w-[1600px]">
       <header className="mb-14 flex flex-col items-start gap-4 max-desktop:mb-10 max-phone:mb-6 desktop:grid desktop:grid-cols-[1fr_auto] desktop:items-end desktop:gap-8">
         <h2 className="max-w-[1500px] text-[clamp(28px,2.5vw,48px)] leading-[1.18] font-light tracking-[-.01em] uppercase text-[#1a1a1a] max-md:text-[20px] max-md:leading-[1.28] max-phone:text-[clamp(15.5px,4.4vw,17.5px)] max-phone:leading-[1.32]">
           {(data.headline || "").split("\n").map((line, idx) => (
@@ -112,21 +114,27 @@ export function About({ data = content }: { data?: typeof content }) {
             </div>
           </div>
         </AboutCard>
-        <AboutCard className="group/image min-h-[420px] bg-[#1c1c1e] max-[768px]:min-h-[320px]">
-          <div className="relative min-h-[inherit] w-full flex-1 overflow-hidden">
-            <img
-              src={data.hero.image}
-              alt={data.hero.alt}
-              loading="lazy"
-              className="absolute inset-0 size-full object-cover transition-transform duration-650 ease-[cubic-bezier(.16,1,.3,1)] group-hover/image:scale-[1.06]"
-            />
-            <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,#0000008c_0%,#00000026_40%,#00000073_100%)]" />
-            <h3 className="absolute top-8 left-8 z-[2] text-[26px] leading-[1.2] font-normal tracking-[-.01em] text-white [text-shadow:0_2px_10px_#0000004d]">
-              {data.hero.title}
-            </h3>
-          </div>
+        <AboutCard className="min-h-[420px] px-8 py-9 text-[#333]">
+          <p className="mb-3 text-sm uppercase tracking-widest text-[#6B655B]">Executive leadership</p>
+          <h3 className="mb-7 text-[26px] leading-tight font-normal text-[#1a1a1a]">{data.hero.title}</h3>
+          <ul className="divide-y divide-black/7">
+            {leaders.map((person) => (
+              <li key={person.name} className="py-4 first:pt-0 last:pb-0">
+                <p className="text-lg font-medium">{person.name}</p>
+                <p className="mt-1 text-sm text-[#555]">{person.title} · {person.experience} years of experience</p>
+              </li>
+            ))}
+          </ul>
         </AboutCard>
         <AboutCard className="group/gallery justify-between px-8 pt-9 pb-8 max-desktop:col-span-2 max-desktop:flex-row max-desktop:items-center max-desktop:gap-9 max-[768px]:col-span-1 max-[768px]:flex-col max-[768px]:items-stretch">
+          <div className="flex items-center justify-between w-full mb-3">
+            <span className="text-[10px] font-semibold tracking-[0.2em] uppercase text-[#6B655B]">
+              STRATEGIC ADVISORS
+            </span>
+            <span className="text-[10.5px] font-medium tracking-[0.08em] text-[#1c3f21] uppercase">
+              AP GROUP &amp; NGH GROUP
+            </span>
+          </div>
           <div
             className="relative mb-6 flex h-[200px] w-full items-center justify-center max-desktop:mb-0 max-desktop:w-[280px] max-desktop:shrink-0 max-[768px]:mb-6 max-[768px]:w-full"
             aria-hidden="true"
@@ -167,6 +175,7 @@ export function About({ data = content }: { data?: typeof content }) {
             </span>
           </div>
         ))}
+      </div>
       </div>
     </section>
   );

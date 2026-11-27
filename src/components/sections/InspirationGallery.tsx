@@ -8,14 +8,14 @@ const bentoGalleryItems: ImageItem[] = [
   {
     id: 1,
     title: "Architectural Lounge & Wall Paneling",
-    desc: "Pre-finished acoustic & moisture-impervious composite wall systems.",
+    desc: "Pre-finished acoustic & moisture-resistant composite wall systems.",
     url: "/assets/applications/interiors/brochure-interiors-lounge.webp",
     span: "md:col-span-2 md:row-span-2",
   },
   {
     id: 2,
-    title: "Waterproof Kitchen Carcass & Sink Cabinetry",
-    desc: "100% moisture-proof calibrated WPC sink cabinetry with zero swelling.",
+    title: "Moisture-Resistant Kitchen Carcass & Sink Cabinetry",
+    desc: "Calibrated WPC sink cabinetry engineered for dimensional stability in wet zones.",
     url: "/assets/applications/kitchen/waterproof-wpc-sink-carcass.jpg",
     span: "md:row-span-1",
   },
@@ -65,7 +65,7 @@ const bentoGalleryItems: ImageItem[] = [
     id: 9,
     title: "Solid Architectural Composite Doors",
     desc: "Non-warping composite core with woodgrain embossing for lasting durability.",
-    url: "/assets/products/wpc-designer-doors-collection.webp",
+    url: "/assets/products/door-colour-range.webp",
     span: "md:row-span-1",
   },
   {
@@ -79,17 +79,22 @@ const bentoGalleryItems: ImageItem[] = [
 
 export function InspirationGallery() {
   return (
-    <section id="gallery" data-section="gallery" className="relative w-full mb-20 max-phone:mb-12 max-md:mb-12" aria-label="Inspiration Galleries">
+    <section id="gallery" data-section="gallery" className="relative w-full mb-30 max-md:mb-16 max-phone:mb-12" aria-label="Inspiration Galleries">
       <InteractiveImageBentoGallery
         imageItems={bentoGalleryItems}
         title="INSPIRATION GALLERIES"
+        viewAllHref="/gallery"
+        viewAllText="View All"
         description={
           <>
             <span className="md:block">
-              A curated showcase of waterproof cabinetry, precision architectural joinery,
+              A curated architectural showcase demonstrating precision joinery,{" "}
             </span>
             <span className="md:block">
-              and contemporary interior environments engineered with DefensePly composite boards.
+              moisture-impervious cabinetry, and durable interior installations{" "}
+            </span>
+            <span className="md:block">
+              engineered with Defenseply cellular composite boards.
             </span>
           </>
         }
