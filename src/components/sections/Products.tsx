@@ -18,7 +18,6 @@ const productTaglines: Record<string, string> = {
   "3-layer-boards": "Co-extruded composite with reinforced surface.",
   "3-layer-wpc-board": "Triple-layer density for structural joinery.",
   "3-layer-wpc-colour-board": "Pre-finished designer architectural panels.",
-  "3-layer-multi-board": "Multi-density composite core for cabinetry.",
 };
 
 export function Products({

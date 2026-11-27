@@ -2,9 +2,9 @@ import { IsoCertificationCard } from "@/components/ui/IsoCertificationCard";
 
 const additionalCertifications = [
   {
-    title: "Lead-Free Certified",
-    subtitle: "Non-Toxic Formulations",
-    description: "Verified zero lead or heavy metal additives in all polymer composite matrices.",
+    title: "BIFMA",
+    subtitle: "Furniture Standards",
+    description: "Furniture industry performance and quality benchmarks.",
   },
   {
     title: "Green Pro Certified",
@@ -12,7 +12,7 @@ const additionalCertifications = [
     description: "Evaluated for minimal lifecycle footprint and sustainable production practices.",
   },
   {
-    title: "CE Compliance",
+    title: "CE",
     subtitle: "European Conformity",
     description: "Meets stringent European health, safety, and environmental protection requirements.",
   },

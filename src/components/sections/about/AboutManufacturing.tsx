@@ -1,13 +1,4 @@
-const infraStats = [
-  { value: "45,000 sq. ft.", label: "Modern Manufacturing Plant" },
-  { value: "2 Acres", label: "Industrial Site, KINFRA Park" },
-  { value: "State-of-the-Art", label: "High-Precision Extrusion Lines" },
-  { value: "1600 KVA", label: "Dedicated Power Transformer" },
-  { value: "Industrial", label: "Chillers & Rotary Screw Compressors" },
-  { value: "NH66", label: "National Highway Connectivity" },
-  { value: "3.3 km", label: "Kuttippuram Railway Station" },
-  { value: "14 km", label: "Tirur Railway Station" },
-];
+import { facilityStats, travelConnections, gccExportPlan } from "@/data/business";
 
 export function AboutManufacturing() {
   return (
@@ -25,7 +16,7 @@ export function AboutManufacturing() {
             Built to Scale. Engineered to Perform.
           </h2>
           <p className="text-[15px] leading-[1.7] text-white/60 max-[768px]:max-w-none">
-            Our plant at Plot No. 06, KINFRA Industrial Park, Moodal,
+            Our plant at KINFRA Industrial Park,
             Kuttippuram is strategically designed with scalable capabilities to
             accommodate future expansion as market demand grows.
           </p>
@@ -33,7 +24,7 @@ export function AboutManufacturing() {
 
         {/* Stats grid */}
         <div className="grid grid-cols-4 gap-px bg-white/10 border border-white/10 overflow-hidden rounded-[4px] max-[1024px]:grid-cols-2 max-[520px]:grid-cols-1">
-          {infraStats.map((stat) => (
+          {facilityStats.map((stat) => (
             <div
               key={stat.label}
               className="flex flex-col justify-between bg-[#1c1c1e] px-7 py-8 max-[768px]:px-5 max-[768px]:py-6"
@@ -46,6 +37,26 @@ export function AboutManufacturing() {
               </span>
             </div>
           ))}
+        </div>
+        <div className="mt-12 grid gap-10 lg:grid-cols-[1.5fr_1fr]">
+          <div>
+            <h3 className="mb-5 text-xl font-medium">Connections from Kuttippuram</h3>
+            <dl className="grid gap-x-8 gap-y-4 sm:grid-cols-2">
+              {travelConnections.map((connection) => (
+                <div key={connection.destination} className="border-t border-white/15 pt-4">
+                  <dt className="text-base text-white/70">{connection.destination}</dt>
+                  <dd className="mt-1 text-lg">
+                    {connection.distance}{connection.time ? ` · ${connection.time}` : ""}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+            <p className="mt-5 text-sm text-white/60">Travel times are approximate and vary with route and traffic.</p>
+          </div>
+          <div id="gcc-export-plans" className="rounded border border-white/15 p-6">
+            <h3 className="mb-3 text-xl font-medium">GCC export plans</h3>
+            <p className="text-base leading-relaxed text-white/75">{gccExportPlan}</p>
+          </div>
         </div>
       </div>
     </section>

@@ -18,10 +18,10 @@ const facts = [
     alt: "KINFRA Industrial Park Kuttippuram Kerala facility",
   },
   {
-    value: "AP Group",
+    value: "AP Group & NGH Group",
     label: "Strategic Backing",
     image: "/assets/who-we-are/ap-group-building.jpg",
-    alt: "AP Group strategic industrial backing",
+    alt: "Industrial infrastructure supporting the AP Group and NGH Group backing",
   },
 ];
 
@@ -53,9 +53,9 @@ export function AboutWho() {
               DEFENSEPLY INTERNATIONAL LLP
             </strong>{" "}
             is a new WPC manufacturing venture backed by the{" "}
-            <strong className="font-medium text-[#1a1a1a]">AP Group</strong>
+            <strong className="font-medium text-[#1a1a1a]">AP Group and NGH Group</strong>
             , representing a strategic expansion into advanced composite
-            building materials.
+            building materials. NGH Group brings 40 years of experience in architectural product manufacturing and distribution, primarily plywood.
           </p>
 
           {/* Two-Column Editorial Company Description */}

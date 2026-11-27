@@ -4,6 +4,7 @@ import { useRef } from "react";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import type { HeroScene } from "@/data/hero";
+import { company } from "@/data/company";
 
 export function HeroSlider({ scenes: _scenes }: { scenes?: HeroScene[] } = {}) {
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -20,7 +21,7 @@ export function HeroSlider({ scenes: _scenes }: { scenes?: HeroScene[] } = {}) {
       id="home"
       data-section="hero"
       className="relative flex min-h-[580px] sm:min-h-[640px] lg:h-[88vh] lg:min-h-[680px] w-full items-end overflow-hidden bg-black"
-      aria-label="Defenseply International — WPC & PVC Composite Manufacturing"
+      aria-label={`${company.name} — WPC & PVC Composite Manufacturing`}
     >
       {/* Video Container cleanly extending underneath transparent header */}
       <div className="relative flex h-full w-full items-end overflow-hidden">
@@ -57,7 +58,7 @@ export function HeroSlider({ scenes: _scenes }: { scenes?: HeroScene[] } = {}) {
             <div className="flex items-center gap-3">
               <span className="h-[2px] w-8 sm:w-10 bg-[#94B799]" />
               <span className="text-[11px] sm:text-[12px] font-semibold tracking-[0.22em] uppercase text-white/90 font-sans">
-                ENGINEERED COMPOSITE MATERIALS
+                {company.name}
               </span>
             </div>
 
@@ -72,8 +73,8 @@ export function HeroSlider({ scenes: _scenes }: { scenes?: HeroScene[] } = {}) {
 
             {/* Description */}
             <div className="text-[clamp(15px,1.2vw,19px)] font-light leading-[1.5] text-white/85 max-w-xl">
-              <p>High-performance WPC and cellular PVC solutions</p>
-              <p>for modern architecture.</p>
+              <p>WPC and PVC foam boards, doors, and frames</p>
+              <p>manufactured for modern architecture.</p>
             </div>
 
             {/* Action CTAs */}
@@ -98,7 +99,7 @@ export function HeroSlider({ scenes: _scenes }: { scenes?: HeroScene[] } = {}) {
             <div className="flex items-center gap-3.5 pt-2 sm:pt-3">
               <span className="h-[1.5px] w-8 sm:w-10 bg-white/50" />
               <span className="text-[10px] sm:text-[11.5px] font-medium tracking-[0.22em] uppercase text-white/75 font-sans">
-                WPC &nbsp;•&nbsp; CELLULAR PVC &nbsp;•&nbsp; ARCHITECTURAL PROFILES
+                WPC &nbsp;•&nbsp; PVC &nbsp;•&nbsp; BOARDS, DOORS &amp; FRAMES
               </span>
             </div>
           </div>

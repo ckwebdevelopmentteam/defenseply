@@ -1,6 +1,6 @@
 {
   "headline": "Corporate Leadership & Strategic Backing\nGuided by veteran industry expertise\nBacked by AP Group & NGH Group",
-  "description": "Defenseply is guided by experienced industry leaders committed to quality, trust, and innovation. With decades of manufacturing heritage from AP Group and NGH Group, our leadership team ensures every product delivers lasting durability and dependable performance.",
+  "description": "DEFENSEPLY INTERNATIONAL LLP is backed by AP Group and NGH Group. NGH Group brings 40 years of experience in architectural product manufacturing and distribution, primarily plywood. Our leadership combines this industry experience with a focus on WPC and PVC manufacturing.",
   "features": [
     {
       "icon": "shield",
@@ -8,7 +8,7 @@
     },
     {
       "icon": "clock",
-      "label": "40+ Years of Industry Trust"
+      "label": "NGH Group: 40 Years of Experience"
     },
     {
       "icon": "sparkles",
@@ -20,9 +20,7 @@
     "href": "/about"
   },
   "hero": {
-    "image": "/assets/about/board-of-directors.jpg",
-    "alt": "DEFENSEPLY Board of Directors and Executive Leadership",
-    "title": "Board of Directors"
+    "title": "Our Leadership"
   },
   "gallery": [
     {
@@ -41,7 +39,7 @@
       "alt": "AP Group and NGH Group Strategic Engineering Excellence"
     }
   ],
-  "galleryDescription": "Proudly backed by AP Group and NGH Group — two trusted industrial powerhouses with over 40 years of manufacturing excellence, bringing unmatched stability and reliability to Defenseply.",
+  "galleryDescription": "Backed by AP Group and NGH Group. NGH Group brings 40 years of experience in architectural product manufacturing and distribution, primarily plywood, supporting our new WPC and PVC manufacturing venture.",
   "statistics": [
     {
       "value": "AP Group",
@@ -52,12 +50,12 @@
       "label": "Industry Advisor"
     },
     {
-      "value": "40+ Yrs",
-      "label": "Combined Heritage"
+      "value": "40 Years",
+      "label": "NGH Group Experience"
     },
     {
-      "value": "100%",
-      "label": "Quality Guaranteed"
+      "value": "WPC & PVC",
+      "label": "Our Manufacturing Focus"
     }
   ]
 }

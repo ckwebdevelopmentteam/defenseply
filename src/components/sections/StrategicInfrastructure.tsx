@@ -2,38 +2,15 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, Anchor, Plane, Train, Building2, Zap, ShieldCheck } from "lucide-react";
+import { ArrowUpRight, Train, Building2, Zap, ShieldCheck } from "lucide-react";
+import { travelConnections, gccExportPlan } from "@/data/business";
 
-const transitHubs = [
-  {
-    icon: Anchor,
-    name: "Cochin International Seaport (ICTT)",
-    distance: "135 km",
-    type: "Deepwater Container Terminal",
-    detail: "Direct highway access for rapid container stuffing and maritime transshipment.",
-  },
-  {
-    icon: Anchor,
-    name: "New Mangalore Port",
-    distance: "240 km",
-    type: "All-Weather Deepwater Port",
-    detail: "Direct sea freight connectivity for bulk international consignments.",
-  },
-  {
-    icon: Plane,
-    name: "Calicut International Airport (CCJ)",
-    distance: "42 km",
-    type: "Air Cargo Terminal",
-    detail: "Express air transit and rapid international sample dispatch corridor.",
-  },
-  {
-    icon: Train,
-    name: "Direct Railway Freight Siding",
-    distance: "4 km",
-    type: "National Rail Network",
-    detail: "Heavy bulk polymer movement and containerized raw material logistics.",
-  },
-];
+const transitHubs = travelConnections.map((connection) => ({
+  icon: connection.time ? Building2 : Train,
+  name: connection.destination,
+  distance: connection.distance,
+  detail: connection.time ? `Approximate travel time: ${connection.time}.` : "Rail connection from our Kuttippuram facility.",
+}));
 
 const infrastructurePillars = [
   {
@@ -44,9 +21,9 @@ const infrastructurePillars = [
   },
   {
     icon: Zap,
-    stat: "100% Uninterrupted",
+    stat: "Industrial",
     label: "Dedicated Industrial Utilities",
-    description: "High-tension power substations and industrial water networks ensure 24/7 continuous manufacturing.",
+    description: "Dedicated industrial infrastructure supports coordinated manufacturing and future expansion.",
   },
   {
     icon: ShieldCheck,
@@ -77,7 +54,7 @@ export function StrategicInfrastructure() {
           Industrial Backbone &amp; Export Readiness
         </h2>
         <p className="max-w-[760px] text-fluid font-light leading-[1.6] text-[#55534e] text-center mx-auto max-sm:text-[13.5px] max-sm:leading-[1.35] max-phone:text-[13px] max-phone:leading-[1.35]">
-          Operating from the government-supported KINFRA Industrial Park along the NH 66 corridor, Defenseply bridges high-capacity automated extrusion with seamless direct access to major international seaports, air cargo hubs, and global trade corridors.
+          Operating from KINFRA Industrial Park along the NH66 corridor, DEFENSEPLY connects its manufacturing facility with regional markets and plans for future GCC exports.
         </p>
       </div>
 
@@ -185,8 +162,7 @@ export function StrategicInfrastructure() {
             </div>
 
             <div className="mt-4 pt-3.5 border-t border-black/6 flex items-center justify-between text-[11.5px] text-[#6E685E]">
-              <span>⚓ Reduced transshipment turnaround to Middle East, Europe &amp; Global ports</span>
-              <span className="font-semibold text-[#1c3f21] uppercase tracking-[0.08em]">Direct Containerized Export</span>
+              <span>{gccExportPlan}</span>
             </div>
           </div>
         </div>

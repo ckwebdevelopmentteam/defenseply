@@ -4,13 +4,14 @@ import Image from "next/image";
 import Link from "next/link";
 import { SpinningText } from "@/components/ui/spinning-text-02";
 import { IsoCertificationCard } from "@/components/ui/IsoCertificationCard";
+import { backingDescription, facilityStats } from "@/data/business";
 
 export function WhoWeAre() {
   return (
     <section
       id="who-we-are"
       data-section="who-we-are"
-      aria-label="DEFENSEPLY International LLP — Backed by AP Group"
+      aria-label="DEFENSEPLY INTERNATIONAL LLP — Backed by AP Group and NGH Group"
       className="relative w-full overflow-hidden bg-white"
     >
       {/* Top 3-Column Layout */}
@@ -38,7 +39,7 @@ export function WhoWeAre() {
               <div className="space-y-4 text-[15px] sm:text-[15.5px] lg:text-[16px] leading-[1.72] text-[#555047] max-w-xl font-normal mb-6">
                 <p>
                   <strong className="text-[#161513] font-medium">DEFENSEPLY INTERNATIONAL LLP</strong> is a next-generation
-                  manufacturing venture backed by the industrial legacy of the <strong className="text-[#161513] font-medium">AP Group</strong>,
+                  manufacturing venture backed by the industrial legacy of <strong className="text-[#161513] font-medium">AP Group and NGH Group</strong>,
                   representing a strategic expansion into advanced composite building materials and architectural polymers.
                 </p>
                 <p>
@@ -192,7 +193,7 @@ export function WhoWeAre() {
           <div className="space-y-2.5 sm:space-y-3.5 font-serif select-none">
             {/* Line 1: Corporate Backing & Industry Legacy */}
             <h3 className="text-[clamp(21px,2.6vw,36px)] font-normal text-[#24211D] leading-[1.24] tracking-[-0.01em]">
-              Decades Of Industrial Manufacturing Heritage Backed By AP Group
+              Industrial Manufacturing Heritage Backed By AP Group &amp; NGH Group
             </h3>
 
             {/* Line 2: Advanced Manufacturing Facility */}
@@ -214,6 +215,15 @@ export function WhoWeAre() {
               <span className="h-[1px] w-8 sm:w-16 bg-[#7A7367]/40" />
             </div>
           </div>
+          <p className="mx-auto mt-7 max-w-2xl text-base leading-relaxed text-[#555047]">{backingDescription}</p>
+          <dl className="mt-9 grid grid-cols-2 gap-6 lg:grid-cols-4">
+            {facilityStats.map((stat) => (
+              <div key={stat.label}>
+                <dt className="text-sm text-[#6E685E]">{stat.label}</dt>
+                <dd className="mt-2 text-xl font-medium text-[#24211D]">{stat.value}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
       </div>
     </section>

@@ -245,7 +245,6 @@ export default function BlogDrawer({
 
   return (
     <section
-      id="blog"
       data-section="blog"
       className={`relative w-full px-[5%] max-sm:px-[4%] mb-30 max-md:mb-16 max-phone:mb-12 ${className}`}
       style={sectionStyle}

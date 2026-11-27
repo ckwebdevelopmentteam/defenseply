@@ -1,5 +1,6 @@
 import { cn } from "@/lib/cn";
 import { ArrowRight, Mail, MessageCircle, Phone } from "lucide-react";
+import { company } from "@/data/company";
 import {
   ContactEyebrow,
   contactCopy,
@@ -19,38 +20,43 @@ export function DirectContact() {
           Let&apos;s talk about the right WPC and PVC solutions for your space.
         </p>
       </div>
-      <div className="mr-[clamp(24px,6vw,92px)] grid grid-cols-3 max-[800px]:mr-0 max-[520px]:grid-cols-1">
-        <a
-          className="flex min-h-[70px] items-center gap-3 border-l border-contact-line px-5 text-[11px] text-contact-ink max-[520px]:min-h-16 max-[520px]:border-t max-[520px]:border-l-0 max-[520px]:px-3 max-[520px]:py-2.5 max-[520px]:text-sm max-[520px]:first:border-t-0"
-          href="tel:+919876543210"
+      <div className="mr-[clamp(24px,6vw,92px)] grid min-w-0 grid-cols-1 min-[1200px]:grid-cols-2 max-[800px]:mr-0">
+        <div
+          className="flex min-h-[100px] items-center gap-3 border-l border-contact-line px-5 py-4 text-base text-contact-ink max-[520px]:border-l-0"
         >
-          <Phone size={25} />
+          <Phone size={25} className="shrink-0" />
           <span className="grid gap-1.5 max-[520px]:gap-1">
-            <small className="text-[9px] uppercase text-contact-muted max-[520px]:text-[10px]">
+            <small className="text-sm uppercase text-contact-muted">
               Call us
             </small>
-            +91 98765 43210
+            {company.phones.map((phone) => (
+              <a key={phone.href} href={phone.href} className="whitespace-nowrap hover:underline">
+                {phone.number}<span className="sr-only"> ({phone.label})</span>
+              </a>
+            ))}
           </span>
-        </a>
+        </div>
         <a
-          className="flex min-h-[70px] items-center gap-3 border-l border-contact-line px-5 text-[11px] text-contact-ink max-[520px]:min-h-16 max-[520px]:border-t max-[520px]:border-l-0 max-[520px]:px-3 max-[520px]:py-2.5 max-[520px]:text-sm max-[520px]:first:border-t-0"
-          href="mailto:info@defenseply.com"
+          className="flex min-w-0 min-h-[100px] items-center gap-3 border-t border-l border-contact-line px-5 py-4 text-base text-contact-ink min-[1200px]:border-t-0 max-[520px]:border-l-0"
+          href={company.emailHref}
         >
-          <Mail size={25} />
-          <span className="grid gap-1.5 max-[520px]:gap-1">
-            <small className="text-[9px] uppercase text-contact-muted max-[520px]:text-[10px]">
+          <Mail size={25} className="shrink-0" />
+          <span className="grid min-w-0 gap-1.5 max-[520px]:gap-1">
+            <small className="text-sm uppercase text-contact-muted">
               Email
             </small>
-            info@defenseply.com
+            <span className="break-all">{company.email}</span>
           </span>
         </a>
         <a
-          className="flex min-h-[70px] items-center gap-3 border-l border-contact-line px-5 text-[11px] text-contact-ink max-[520px]:min-h-16 max-[520px]:border-t max-[520px]:border-l-0 max-[520px]:px-3 max-[520px]:py-2.5 max-[520px]:text-sm max-[520px]:first:border-t-0"
-          href="https://wa.me/919876543210"
+          className="flex min-h-[70px] items-center gap-3 border-t border-l border-contact-line px-5 py-4 text-base text-contact-ink min-[1200px]:col-span-2 max-[520px]:border-l-0"
+          href={company.whatsappHref}
+          target="_blank"
+          rel="noopener noreferrer"
         >
           <MessageCircle size={25} />
           <span className="grid gap-1.5 max-[520px]:gap-1">
-            <small className="text-[9px] uppercase text-contact-muted max-[520px]:text-[10px]">
+            <small className="text-sm uppercase text-contact-muted">
               WhatsApp
             </small>
             Chat with us

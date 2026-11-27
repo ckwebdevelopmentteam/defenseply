@@ -59,12 +59,6 @@
       "waterResistance": "Moisture Resistant (Hydrophobic cellular core)",
       "screwHolding": "High screw withdrawal strength with solid cellular core"
     },
-    "industryInsight": {
-      "headline": "Surging Demand for Advanced Polymers",
-      "stat": "3 Million+ Tons",
-      "description": "In 2023, India's PVC imports hit a record 3 million+ tons\u2014up 70% from the previous year\u2014driven by nationwide infrastructure growth and a massive transition away from natural timber.",
-      "source": "ChemOrbis Market Report"
-    },
     "applications": [
       {
         "title": "Modular Kitchens & Vanities",
@@ -177,12 +171,6 @@
       "waterResistance": "Moisture Resistant (Hydrophobic cellular core)",
       "screwHolding": "Engineered high-density core for strong hardware retention"
     },
-    "industryInsight": {
-      "headline": "Explosive Demand for Pre-Finished Boards",
-      "stat": "35,678 Tonnes",
-      "description": "In 2022\u201323, India imported 35,678 tonnes of PVC foam boards & similar products, indicating rapid nationwide market adoption of pre-finished boards over labor-intensive manual painting.",
-      "source": "Plexconcil Annual Report"
-    },
     "applications": [
       {
         "title": "CNC Designer Wall Panels",
@@ -289,12 +277,6 @@
       "fireRating": "Self-extinguishing, low flame spread",
       "waterResistance": "High dimensional stability with minimal moisture absorption",
       "screwHolding": "Screw holding capacity exceeds 1800 N"
-    },
-    "industryInsight": {
-      "headline": "Rapid Composite Market Expansion",
-      "stat": "20\u201322% CAGR",
-      "description": "WPC boards in India sustain a consistent annual growth rate of 20\u201322%, far outpacing traditional plywood (which struggles at 4\u20135%), as builders seek rot-free, termite-proof sustainable alternatives.",
-      "source": "Amulya Mica Industry Research"
     },
     "applications": [
       {
@@ -403,12 +385,6 @@
       "waterResistance": "High resistance to moisture and floor washdown",
       "screwHolding": "Exceeds 2200 N screw pull-out resistance"
     },
-    "industryInsight": {
-      "headline": "India's Booming WPC Import Shift",
-      "stat": "4,972 Shipments",
-      "description": "India ranks second globally in WPC imports with 4,972 recorded shipments. Defenseply's modern domestic plant directly fulfills this massive demand with zero import delay.",
-      "source": "Volza Global Trade Intelligence"
-    },
     "applications": [
       {
         "title": "Residential Luxury Villas",
@@ -515,12 +491,6 @@
       "fireRating": "Self-extinguishing fire retardant",
       "waterResistance": "High weather and moisture resistance",
       "screwHolding": "Engineered for heavy-duty friction stays and multipoint locks"
-    },
-    "industryInsight": {
-      "headline": "Fenestration Modernization Wave",
-      "stat": "4,972 Shipments",
-      "description": "India's fenestration industry is undergoing an unprecedented shift from timber to composite frames, driven by demand for energy-efficient, weather-sealed residential enclosures.",
-      "source": "Volza fenestration market report"
     },
     "applications": [
       {
@@ -630,12 +600,6 @@
       "waterResistance": "Moisture Resistant (Engineered composite core)",
       "screwHolding": "Reinforced hinge and lock-rail zones for heavy commercial hardware"
     },
-    "industryInsight": {
-      "headline": "\u20b9900 Crore Market Transformation",
-      "stat": "\u20b9900 Crore",
-      "description": "PVC/WPC boards emerged in India ~20 years ago. Today the market has reached nearly \u20b9900 crore with a 20\u201322% growth rate, outpacing plywood which struggles at 4\u20135%.",
-      "source": "Amulya Mica Industry Overview"
-    },
     "applications": [
       {
         "title": "Bathrooms & Wet Rooms",
@@ -742,12 +706,6 @@
       "waterResistance": "High moisture resistance, dimensionally stable against swelling",
       "screwHolding": "Extra wood powder core delivers >2000 N grip strength"
     },
-    "industryInsight": {
-      "headline": "The Multi-Layer Engineering Revolution",
-      "stat": "3x Impact Strength",
-      "description": "Multi-layer co-extrusion boards offer up to 3 times greater surface impact resistance and flexural modulus than conventional single-layer PVC boards, meeting rigorous commercial building standards.",
-      "source": "Co-Extrusion Materials Benchmarks"
-    },
     "applications": [
       {
         "title": "Modular Kitchen Carcases",
@@ -853,12 +811,6 @@
       "fireRating": "Self-extinguishing flame-retardant formulation",
       "waterResistance": "High moisture resistance with minimal absorption",
       "screwHolding": "Exceptional screw-holding power (>2400 N withdrawal force)"
-    },
-    "industryInsight": {
-      "headline": "Structural Composite Transition",
-      "stat": "110,400 Boards",
-      "description": "With an installed 60% capacity of 110,400 WPC boards annually at Defenseply's KINFRA facility, high-strength structural boards are rapidly displacing imported hardwood and plywood.",
-      "source": "Defenseply Industrial Operations"
     },
     "applications": [
       {
@@ -969,12 +921,6 @@
       "waterResistance": "High moisture resistance, dimensionally stable against swelling",
       "screwHolding": "Engineered core for strong hinge and slide mounting"
     },
-    "industryInsight": {
-      "headline": "Eliminating Toxic Paint in Interiors",
-      "stat": "Low-VOC",
-      "description": "Factory pre-coloured composite boards eliminate on-site painting, significantly reducing volatile organic compounds (VOCs) and on-site finishing fumes while cutting project turnaround times.",
-      "source": "Composite Materials Application Review"
-    },
     "applications": [
       {
         "title": "Designer Wardrobe Shutters",
@@ -1018,118 +964,6 @@
     "card": {
       "image": "/assets/products/three-layer-colour-boards-room.webp",
       "hoverImage": "/assets/products/colour-board-samples.webp",
-      "label": "Defenseply"
-    }
-  },
-  {
-    "slug": "3-layer-multi-board",
-    "title": "3 Layer Multi Board",
-    "category": "Tri-Layer Engineered Boards",
-    "tagline": "Co-extrusion technology with hard glossy layers for premium indoor & outdoor furnishing",
-    "description": "Defenseply 3 Layer Multi Board utilizes state-of-the-art multi-layer co-extrusion technology to fuse ultra-hard glossy exterior shields with a resilient composite core. Engineered for both interior luxury furnishing and rugged outdoor installations, it delivers high UV stability, weather resistance, and long-term durability.",
-    "extendedDescription": [
-      "The advanced co-extruded outer layers provide high surface hardness and scratch resistance while remaining completely recyclable. It is specifically formulated to withstand the rigorous climatic demands of South India and regional climates.",
-      "Widely chosen by interior contractors and developers across Kerala, Karnataka, Tamil Nadu, and Andhra Pradesh, serving residential, commercial, and institutional projects."
-    ],
-    "badges": [
-      "Co-Extrusion Tech",
-      "Hard Glossy Layers",
-      "UV-Resistant",
-      "Indoor & Outdoor"
-    ],
-    "gallery": [
-      {
-        "src": "/assets/products/3layermultiboard(main).jpg",
-        "alt": "White Three-layer Multi Board",
-        "caption": "A white composite board photographed beside a staircase."
-      },
-      {
-        "src": "/assets/products/white-board-samples.webp",
-        "alt": "Stacked Composite Board Samples",
-        "caption": "An angled view of light-coloured sample boards."
-      },
-      {
-        "src": "/assets/products/3layerWpcboards(main).jpg",
-        "alt": "White-faced Boards with Tan Edges",
-        "caption": "Three staggered boards showing the faces and edges together."
-      }
-    ],
-    "traits": [
-      "Build: Cutting-edge co-extrusion technology with hard glossy protective layers",
-      "Use: Premium furnishing, indoor cabinetry, and exterior architectural installations",
-      "Traits: High UV-resistance, recyclable, high durability, weather-resistant",
-      "Target Market: South India (Kerala, Tamil Nadu, Andhra Pradesh, Karnataka) & Regional Distribution",
-      "High impact resistance against daily wear, dents, and surface abrasion",
-      "High moisture and termite resistance with dimensional stability against seasonal swelling"
-    ],
-    "specs": {
-      "thickness": "6 mm to 35 mm",
-      "density": "0.55 g/cc to 0.90 g/cc",
-      "standardSize": "8 ft \u00d7 4 ft (2440 \u00d7 1220 mm)",
-      "finishes": [
-        "Hard Glossy Armor",
-        "Satin Matte",
-        "Architectural Micro-Texture"
-      ],
-      "colors": [
-        "Pure White",
-        "Warm Cream",
-        "Slate Grey",
-        "Natural Wood Finishes"
-      ],
-      "fireRating": "Self-extinguishing flame retardant",
-      "waterResistance": "High moisture and weather resistance for indoor and semi-exterior installations",
-      "screwHolding": "Engineered high-density composite core (>2200 N)"
-    },
-    "industryInsight": {
-      "headline": "Strategic Regional Distribution Reach",
-      "stat": "South India Focus",
-      "description": "High demand across Kerala, Tamil Nadu, Karnataka, and Andhra Pradesh, with current facility capacity focused on regional trade distribution and architectural project fulfillment.",
-      "source": "Defenseply Market Distribution Strategy"
-    },
-    "applications": [
-      {
-        "title": "Outdoor Architectural Furnishing",
-        "description": "Garden furniture, balcony storage, and semi-open patio cabinetry resistant to sun and rain.",
-        "image": "/assets/about/mission/quality.webp"
-      },
-      {
-        "title": "Luxury Modular Kitchens",
-        "description": "Hard glossy surfaces resist cooking oil, turmeric stains, heat, and moisture.",
-        "image": "/assets/applications/kitchen/brochure-modular-kitchen-cabinets.webp"
-      },
-      {
-        "title": "Commercial Retail & Hospitality",
-        "description": "High-traffic checkout counters, reception desks, and hotel casework.",
-        "image": "/assets/applications/commercial/reception-signage.webp"
-      },
-      {
-        "title": "Wardrobes & High-End Casework",
-        "description": "Smooth hard surface that glides smoothly and maintains flawless finish for decades.",
-        "image": "/assets/applications/wardrobe/defenseply-full-height-wardrobe.webp"
-      }
-    ],
-    "highlights": [
-      {
-        "label": "Manufacturing Build",
-        "value": "Co-Extrusion Tech"
-      },
-      {
-        "label": "Surface Armor",
-        "value": "Hard Glossy Layers"
-      },
-      {
-        "label": "Weather Resistance",
-        "value": "UV & Monsoon Resilient"
-      },
-      {
-        "label": "Primary Markets",
-        "value": "South India & Regional"
-      }
-    ],
-    "card": {
-      "image": "/assets/products/three-layer-multi-board-room.webp",
-      "hoverImage": "/assets/products/white-board-samples.webp",
       "label": "Defenseply"
     }
   }

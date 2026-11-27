@@ -12,7 +12,7 @@ import { AboutCTA } from "@/components/sections/about/AboutCTA";
 export const metadata: Metadata = {
   title: "About Us | DEFENSEPLY INTERNATIONAL LLP",
   description:
-    "Learn about DEFENSEPLY INTERNATIONAL LLP — an AP Group venture specialising in Wood Polymer Composite (WPC) and PVC building materials at our KINFRA Industrial Park facility in Kuttippuram, Kerala.",
+    "Learn about DEFENSEPLY INTERNATIONAL LLP, backed by AP Group and NGH Group, manufacturing WPC and PVC building materials at KINFRA Industrial Park, Kuttippuram, Kerala.",
 };
 
 export default function AboutPage() {

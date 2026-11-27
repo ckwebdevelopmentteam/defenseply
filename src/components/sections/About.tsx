@@ -7,6 +7,7 @@ import {
   ArrowUpRight,
 } from "lucide-react";
 import content from "@/data/about.json";
+import { leaders } from "@/data/business";
 import { cn } from "@/lib/cn";
 import { AboutDiscoverCTA } from "./AboutDiscoverCTA";
 const featureIcons = { shield: ShieldCheck, clock: Clock, sparkles: Sparkles };
@@ -113,29 +114,17 @@ export function About({ data = content }: { data?: typeof content }) {
             </div>
           </div>
         </AboutCard>
-        <AboutCard className="group/image min-h-[420px] bg-[#1c1c1e] max-[768px]:min-h-[320px]">
-          <div className="relative min-h-[inherit] w-full flex-1 overflow-hidden">
-            <img
-              src={data.hero.image}
-              alt={data.hero.alt}
-              loading="lazy"
-              className="absolute inset-0 size-full object-cover transition-transform duration-650 ease-[cubic-bezier(.16,1,.3,1)] group-hover/image:scale-[1.06]"
-            />
-            <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,#00000099_0%,#00000033_45%,#0000008c_100%)]" />
-            <div className="absolute top-7 left-7 z-[2] flex flex-col items-start gap-1">
-              <span className="inline-block px-2.5 py-0.5 rounded-[2px] bg-white/20 backdrop-blur-md text-[9.5px] font-semibold tracking-[0.18em] uppercase text-white">
-                EXECUTIVE LEADERSHIP
-              </span>
-              <h3 className="text-[26px] leading-[1.2] font-normal tracking-[-.01em] text-white [text-shadow:0_2px_10px_#0000004d]">
-                {data.hero.title}
-              </h3>
-            </div>
-            <div className="absolute bottom-6 left-7 right-7 z-[2]">
-              <p className="text-[12px] text-white/80 font-sans leading-relaxed">
-                Guiding Quality · Trusted Leadership · 40+ Years of Manufacturing Excellence
-              </p>
-            </div>
-          </div>
+        <AboutCard className="min-h-[420px] px-8 py-9 text-[#333]">
+          <p className="mb-3 text-sm uppercase tracking-widest text-[#6B655B]">Executive leadership</p>
+          <h3 className="mb-7 text-[26px] leading-tight font-normal text-[#1a1a1a]">{data.hero.title}</h3>
+          <ul className="divide-y divide-black/7">
+            {leaders.map((person) => (
+              <li key={person.name} className="py-4 first:pt-0 last:pb-0">
+                <p className="text-lg font-medium">{person.name}</p>
+                <p className="mt-1 text-sm text-[#555]">{person.title} · {person.experience} years of experience</p>
+              </li>
+            ))}
+          </ul>
         </AboutCard>
         <AboutCard className="group/gallery justify-between px-8 pt-9 pb-8 max-desktop:col-span-2 max-desktop:flex-row max-desktop:items-center max-desktop:gap-9 max-[768px]:col-span-1 max-[768px]:flex-col max-[768px]:items-stretch">
           <div className="flex items-center justify-between w-full mb-3">

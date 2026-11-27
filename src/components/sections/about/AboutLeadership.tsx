@@ -1,29 +1,4 @@
-const leaders = [
-  {
-    name: "Mr. A.P. Azad",
-    title: "Chairman",
-    description:
-      "Chairman of the AP Group of Companies, bringing decades of executive leadership, corporate governance, and strategic direction across multi-industry portfolios.",
-  },
-  {
-    name: "Mr. Azeem P.",
-    title: "Designated Partner",
-    description:
-      "Architectural professional with 15 years of international manufacturing and business management expertise across the Middle East, leading facility optimisation and product innovation.",
-  },
-  {
-    name: "Mr. Imthihas Rahman",
-    title: "Designated Partner",
-    description:
-      "Plywood manufacturing and distribution expert with over 20 years of experience via the National Group (NGH Group), driving national trade network expansion and market positioning.",
-  },
-  {
-    name: "Mr. P.K. Yashir",
-    title: "Designated Partner",
-    description:
-      "Over a decade of operational trade experience in building materials and metal supply chains, managing procurement efficiency and operational reliability.",
-  },
-];
+import { leaders } from "@/data/business";
 
 export function AboutLeadership() {
   return (
@@ -64,8 +39,8 @@ export function AboutLeadership() {
               <h3 className="mb-5 text-[16px] font-medium text-[#1a1a1a]">
                 {person.name}
               </h3>
-              <p className="text-[13px] leading-[1.7] text-[#666]">
-                {person.description}
+              <p className="text-base leading-[1.7] text-[#666]">
+                {person.experience} years of experience
               </p>
             </article>
           ))}

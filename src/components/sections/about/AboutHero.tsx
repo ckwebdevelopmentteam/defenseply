@@ -30,7 +30,7 @@ export function AboutHero() {
             Building a Better Future with Advanced Composite Materials
           </h1>
           <p className="mt-7 max-w-[560px] text-[15px] leading-[1.65] text-white/75 max-[768px]:mt-5 max-[768px]:max-w-full">
-            Backed by the AP Group, DEFENSEPLY INTERNATIONAL LLP is an emerging
+            Backed by AP Group and NGH Group, DEFENSEPLY INTERNATIONAL LLP is an emerging
             manufacturing enterprise poised to redefine standards in the building
             materials industry through high-performance, eco-friendly composite
             solutions.

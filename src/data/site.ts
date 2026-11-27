@@ -35,24 +35,19 @@ export const footerGroups = [
       { name: "Advanced Polymers SBU", href: "/products" },
       { name: "Building Materials SBU", href: "/products" },
       { name: "Global Supply Chain & Trade", href: "/contact-us" },
-      { name: "Media Center & Press Releases", href: "/#news" },
+      { name: "Insights & Perspectives", href: "/#blog" },
     ],
   },
   {
     title: "Infrastructure",
     links: [
       { name: "KINFRA Industrial Park Plant", href: "/about" },
-      { name: "Global Port Logistics Network", href: "/#infrastructure" },
-      { name: "Center of Excellence R&D", href: "/#innovation" },
+      { name: "Manufacturing & Connections", href: "/about" },
+      { name: "Center of Excellence R&D", href: "/#quality-testing" },
       { name: "Contact Corporate Headquarters", href: "/contact-us" },
     ],
   },
 ];
 
-export const socialLinks = [
-  { name: "Facebook", icon: "facebook" },
-  { name: "Instagram", icon: "instagram" },
-  { name: "LinkedIn", icon: "linkedin" },
-  { name: "Twitter", icon: "twitter" },
-  { name: "YouTube", icon: "youtube" },
-];
+// Add profiles only when the client supplies their official URLs.
+export const socialLinks: { name: string; icon: string; href: string }[] = [];

@@ -4,8 +4,8 @@ import { About } from "@/components/sections/About";
 import { Products } from "@/components/sections/Products";
 import { InnovationTechnology } from "@/components/sections/InnovationTechnology";
 import { BlogSection } from "@/components/sections/BlogSection";
-import { Testimonials } from "@/components/sections/Testimonials";
 import { FloatingActions } from "@/components/ui/FloatingActions";
+import { FAQ } from "@/components/sections/FAQ";
 
 export default function Home() {
   return (
@@ -33,14 +33,12 @@ export default function Home() {
         {/* 7. Articles & Updates */}
         <BlogSection />
 
-        {/* 8. Client Testimonials */}
-        <Testimonials />
-
         {/* 6. Inspiration Gallery */}
         {/* <InspirationGallery /> */}
 
-        {/* 9. Frequently Asked Questions */}
-        {/* <FAQ /> */}
+        <div className="mx-auto w-full max-w-[1600px] px-[5%] max-sm:px-[4%]">
+          <FAQ />
+        </div>
       </main>
       <FloatingActions />
     </>

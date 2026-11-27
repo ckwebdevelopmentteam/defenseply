@@ -75,7 +75,7 @@ export function AboutStory() {
                     Location & Corridor
                   </span>
                   <span className="mt-0.5 block text-[12px] font-light tracking-[0.06em] uppercase text-white/95">
-                    Plot 06, KINFRA Park · NH66 Corridor
+                    KINFRA Park · NH66 Corridor
                   </span>
                 </div>
                 <div className="text-right max-[520px]:text-left">

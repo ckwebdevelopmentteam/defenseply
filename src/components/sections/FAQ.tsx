@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Plus, Minus, MessageCircle, ArrowRight } from "lucide-react";
 import { AnimatePresence, motion } from "framer-motion";
 import faqData from "@/data/faq.json";
+import { company } from "@/data/company";
 
 export function FAQ({ items = faqData }: { items?: typeof faqData }) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
@@ -24,9 +25,9 @@ export function FAQ({ items = faqData }: { items?: typeof faqData }) {
         <div className="flex flex-col justify-between h-full">
           <div className="flex flex-col items-start max-phone:items-center max-phone:text-center">
             <h2 className="text-display font-semibold uppercase antialiased tracking-tight text-ink mb-3 max-phone:mb-2 text-left max-phone:text-center">
-              FAQ&apos;s
+              Frequently Asked Questions
             </h2>
-            <p className="max-w-[460px] text-fluid font-light leading-[1.6] text-[#55534e] text-left max-phone:text-center mx-0 max-phone:mx-auto max-sm:text-[13.5px] max-sm:leading-[1.35] max-phone:text-[13px] max-phone:leading-[1.35] max-phone:max-w-[340px] mb-8 max-phone:mb-3">
+            <p className="max-w-[460px] text-base font-light leading-relaxed text-[#55534e] text-left max-phone:text-center mx-0 max-phone:mx-auto mb-8 max-phone:mb-3">
               Everything you need to know about specifying, machining, and
               installing Defenseply cellular composite boards and profiles.
             </p>
@@ -50,7 +51,7 @@ export function FAQ({ items = faqData }: { items?: typeof faqData }) {
                 Inquire Directly <ArrowRight size={14} />
               </a>
               <a
-                href="https://wa.me/919605170000?text=Hi%20Defenseply%20team,%20I%20have%20a%20technical%20question%20about%20your%20boards"
+                href={`${company.whatsappHref}?text=Hi%20DEFENSEPLY%20team,%20I%20have%20a%20technical%20question%20about%20your%20boards`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 rounded-[4px] border border-[#25d366] bg-transparent px-4 py-3 text-[12px] font-medium tracking-[0.8px] uppercase text-[#15803d] transition-colors hover:bg-[#25d366] hover:text-white"
@@ -127,7 +128,7 @@ export function FAQ({ items = faqData }: { items?: typeof faqData }) {
                         animate={{ y: 0, opacity: 1 }}
                         exit={{ y: -6, opacity: 0 }}
                         transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-                        className="pt-1 pb-6 text-[14.5px] leading-[1.75] text-[#555] max-phone:text-[13.5px]"
+                        className="pt-1 pb-6 text-base leading-[1.75] text-[#555]"
                       >
                         <p>{item.answer}</p>
                       </motion.div>

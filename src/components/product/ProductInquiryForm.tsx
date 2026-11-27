@@ -56,7 +56,7 @@ export function ProductInquiryForm({ productTitle }: ProductInquiryFormProps) {
                 type="tel"
                 name="phone"
                 required
-                placeholder="+91 98765 43210"
+                placeholder="Enter your phone number"
                 className="w-full py-3 px-3.5 bg-white border border-[#dcd7ce] rounded-[3px] text-sm text-[#1a1a1a] outline-none transition-colors duration-200 focus:border-[#1a1a1a] box-border"
               />
             </label>
