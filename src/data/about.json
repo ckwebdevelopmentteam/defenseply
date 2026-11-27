@@ -16,8 +16,8 @@
     }
   ],
   "action": {
-    "label": "Learn More About Us",
-    "href": "/about"
+    "label": "Contact Us",
+    "href": "/contact-us"
   },
   "hero": {
     "title": "Our Leadership"

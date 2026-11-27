@@ -80,7 +80,7 @@ export function HeroSlider({ scenes: _scenes }: { scenes?: HeroScene[] } = {}) {
             {/* Action CTAs */}
             <div className="flex flex-wrap items-center gap-3.5 pt-1.5 sm:pt-2">
               <Link
-                href="#products"
+                href="/products"
                 className="inline-flex items-center justify-center gap-2.5 rounded-[4px] bg-white px-6 sm:px-7 py-3 sm:py-3.5 text-[13.5px] sm:text-[14px] font-medium text-[#1c3f21] shadow-lg transition-all duration-200 hover:bg-white/95 hover:-translate-y-0.5 active:translate-y-0"
               >
                 <span>Explore Products</span>

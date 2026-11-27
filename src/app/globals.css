@@ -140,6 +140,7 @@
     scroll-behavior: smooth;
     scroll-padding-top: 125px;
     overflow-y: scroll;
+    overflow-x: hidden;
   }
 
   body {
@@ -147,6 +148,10 @@
     color: var(--color-ink);
     font-size: 16px;
     line-height: 1.5;
+    /* `hidden` promotes the other axis to `auto`, creating a second body
+       scrollbar while the root document is already scrollable. */
+    overflow-x: clip;
+    width: 100%;
   }
 
   button,
