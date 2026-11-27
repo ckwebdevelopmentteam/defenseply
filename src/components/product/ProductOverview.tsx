@@ -8,7 +8,6 @@ import {
 } from "lucide-react";
 import { ProductGallery } from "./ProductGallery";
 import type { ProductDetail } from "@/data/products";
-import { company } from "@/data/company";
 export function ProductOverview({ product }: { product: ProductDetail }) {
   return (
     <section
@@ -90,7 +89,7 @@ export function ProductOverview({ product }: { product: ProductDetail }) {
             Request a Quote <ArrowRight size={15} />
           </Link>
           <a
-            href={`${company.whatsappHref}?text=${encodeURIComponent(`Hi DEFENSEPLY team, I am interested in ${product.title}.`)}`}
+            href="https://wa.me/919605170000?text=Hi%20Defenseply%20team,%20I%20am%20interested%20in%20"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-2 bg-[#25d366] !text-white text-xs tracking-[0.8px] uppercase font-semibold font-sans py-[15px] px-5 rounded-[4px] no-underline transition-all duration-200 hover:bg-[#1ebe5d] hover:-translate-y-0.5 max-sm:w-full max-sm:py-[13px] max-sm:px-[18px] max-sm:text-[11px]"
@@ -98,10 +97,10 @@ export function ProductOverview({ product }: { product: ProductDetail }) {
             <MessageCircle size={16} /> WhatsApp Inquiry
           </a>
           <a
-            href={company.phones[0].href}
+            href="tel:+919605170000"
             className="inline-flex items-center justify-center gap-2.5 bg-transparent !text-[#1a1a1a] text-xs tracking-[1.2px] uppercase font-medium font-sans py-[15px] px-6 rounded-[4px] no-underline transition-all duration-200 border border-[#1c3f21] hover:bg-[#1c3f21] hover:!text-white hover:-translate-y-0.5 max-sm:w-full max-sm:py-[13px] max-sm:px-[18px] max-sm:text-[11px]"
           >
-            <Phone size={15} /> {company.phones[0].number}
+            <Phone size={15} /> +91 9605 170 000
           </a>
           </div>
         </div>

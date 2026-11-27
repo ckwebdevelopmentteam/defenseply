@@ -29,9 +29,9 @@ export function ContactIntro() {
         </a>
       </div>
       <div
-        className="min-h-[490px] bg-[url('/assets/editorial/composite-interior.webp')] bg-cover bg-center max-[800px]:min-h-[250px]"
+        className="min-h-[490px] bg-[url('/assets/00-Furniture-Hero.avif')] bg-cover bg-center max-[800px]:min-h-[250px]"
         role="img"
-        aria-label="Living room with wall panels, built-in cabinetry and tall windows"
+        aria-label="Warm timber interior with architectural surfaces"
       />
     </section>
   );

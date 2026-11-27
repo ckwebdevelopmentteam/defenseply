@@ -30,9 +30,9 @@ export function AboutStory() {
     <section
       id="about-story"
       aria-label="Our story and strategic vision"
-      className="w-full bg-[#f4f3ef] px-[5%] max-sm:px-[4%] py-20 lg:py-24 max-[768px]:py-14 max-phone:py-12"
+      className="w-full bg-[#f4f3ef] py-20 lg:py-24 max-[768px]:py-14 max-phone:py-12"
     >
-      <div className="mx-auto w-full max-w-[1600px]">
+      <div className="w-full px-[38px] max-[768px]:px-6 max-phone:px-4">
         {/* Header: Left-aligned editorial title and headline */}
         <div className="mb-12 lg:mb-16 flex w-full max-w-[1020px] flex-col gap-3.5 sm:gap-5 text-left items-start max-[768px]:mb-10 max-phone:mb-8">
           <div className="flex items-center gap-2.5">
@@ -51,8 +51,8 @@ export function AboutStory() {
           {/* Left: Architectural Media Feature with Integrated Metadata */}
           <div className="group relative flex min-h-[380px] sm:min-h-[440px] lg:min-h-[500px] w-full flex-col justify-between overflow-hidden rounded-[4px] border border-black/10 bg-[#181818]">
             <img
-              src="/assets/about/apgroupimage1.png"
-              alt="DEFENSEPLY 2-acre industrial manufacturing facility at KINFRA Park, Kuttippuram"
+              src="/assets/york-paramedic-station.jpg"
+              alt="DefensePly 2-acre industrial facility infrastructure and national highway connectivity"
               loading="lazy"
               className="absolute inset-0 size-full object-cover object-center grayscale-[12%] contrast-[0.98] transition-transform duration-700 ease-out group-hover:scale-[1.02]"
             />
@@ -75,7 +75,7 @@ export function AboutStory() {
                     Location & Corridor
                   </span>
                   <span className="mt-0.5 block text-[12px] font-light tracking-[0.06em] uppercase text-white/95">
-                    KINFRA Park · NH66 Corridor
+                    Plot 06, KINFRA Park · NH66 Corridor
                   </span>
                 </div>
                 <div className="text-right max-[520px]:text-left">
@@ -95,7 +95,7 @@ export function AboutStory() {
             <div className="space-y-6">
               {/* Lead Paragraph */}
               <p className="text-[17px] sm:text-[18px] leading-[1.65] font-normal text-[#242423]">
-                <strong className="font-medium text-[#1a1a1a]">DEFENSEPLY</strong> brings together decades of industrial manufacturing, architectural design, and supply chain leadership — united by a shared commitment to replacing conventional timber with advanced, eco-responsible composite solutions.
+                <strong className="font-medium text-[#1a1a1a]">DefensePly</strong> brings together decades of industrial manufacturing, architectural design, and supply chain leadership — united by a shared commitment to replacing conventional timber with advanced, eco-responsible composite solutions.
               </p>
 
               {/* Physical Infrastructure & Nationwide Logistics */}

@@ -15,39 +15,44 @@ export const siteNavigation: NavItem[] = [
   { name: "About Us", href: "/about" },
   { name: "Products", href: "/products" },
   { name: "Applications", href: "/applications" },
-  // { name: "Gallery", href: "/gallery" },
+  { name: "Gallery", href: "/gallery" },
   { name: "Contact Us", href: "/contact-us" },
 ];
 
 export const footerGroups = [
   {
-    title: "Corporate",
+    title: "Company",
     links: [
-      { name: "Corporate Governance", href: "/about" },
-      { name: "Board of Directors", href: "/about" },
-      { name: "Sustainability & ESG", href: "/about" },
-      { name: "Careers & Human Capital", href: "/contact-us" },
+      { name: "About", href: "/about" },
+      { name: "Products", href: "/products" },
+      { name: "Projects", href: "/gallery" },
+      { name: "Contact us", href: "/contact-us" },
     ],
   },
   {
-    title: "Divisions & Media",
+    title: "Help",
     links: [
-      { name: "Advanced Polymers SBU", href: "/products" },
-      { name: "Building Materials SBU", href: "/products" },
-      { name: "Global Supply Chain & Trade", href: "/contact-us" },
-      { name: "Insights & Perspectives", href: "/#blog" },
+      { name: "Customer support", href: "/contact-us" },
+      { name: "Delivery details", href: "/contact-us" },
+      { name: "Terms & conditions", href: "/contact-us" },
+      { name: "Privacy policy", href: "/contact-us" },
     ],
   },
   {
-    title: "Infrastructure",
+    title: "Resources",
     links: [
-      { name: "KINFRA Industrial Park Plant", href: "/about" },
-      { name: "Manufacturing & Connections", href: "/about" },
-      { name: "Center of Excellence R&D", href: "/#quality-testing" },
-      { name: "Contact Corporate Headquarters", href: "/contact-us" },
+      { name: "Material guide", href: "/products" },
+      { name: "Project inspiration", href: "/gallery" },
+      { name: "Design journal", href: "/gallery" },
+      { name: "Visit our showroom", href: "/contact-us" },
     ],
   },
 ];
 
-// Add profiles only when the client supplies their official URLs.
-export const socialLinks: { name: string; icon: string; href: string }[] = [];
+export const socialLinks = [
+  { name: "Facebook", icon: "facebook" },
+  { name: "Instagram", icon: "instagram" },
+  { name: "LinkedIn", icon: "linkedin" },
+  { name: "Twitter", icon: "twitter" },
+  { name: "YouTube", icon: "youtube" },
+];

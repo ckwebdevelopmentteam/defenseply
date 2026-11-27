@@ -44,6 +44,3 @@ next-env.d.ts
 # docs
 docs/application-image-prompts.md
 docs/application-images*
-
-# reference downloads
-/demacmultiboard-images/

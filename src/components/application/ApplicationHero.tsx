@@ -35,7 +35,7 @@ export function ApplicationHero({ application }: { application: Application }) {
           <p className="mt-5 max-w-xl text-[clamp(18px,2vw,28px)] font-light">
             {application.headline}
           </p>
-          <ActionLink href="/contact-us#project-form" variant="light" className="mt-8">
+          <ActionLink href="#project-form" variant="light" className="mt-8">
             Discuss your project
           </ActionLink>
         </div>

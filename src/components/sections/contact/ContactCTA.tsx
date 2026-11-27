@@ -8,7 +8,7 @@ import {
 } from "./ContactUI";
 export function ContactCTA() {
   return (
-    <section className="flex min-h-[260px] items-center justify-between bg-[#27231f] bg-[url('/assets/editorial/composite-workshop.webp')] bg-cover bg-center bg-blend-multiply px-[clamp(24px,6.8vw,104px)] py-[52px] text-white max-[800px]:min-h-[210px] max-[800px]:flex-col max-[800px]:items-start max-[800px]:gap-[18px] max-[800px]:px-[22px] max-[800px]:py-[38px]">
+    <section className="flex min-h-[260px] items-center justify-between bg-[#27231f] bg-[url('/assets/00-Furniture-Hero.avif')] bg-cover bg-center bg-blend-multiply px-[clamp(24px,6.8vw,104px)] py-[52px] text-white max-[800px]:min-h-[210px] max-[800px]:flex-col max-[800px]:items-start max-[800px]:gap-[18px] max-[800px]:px-[22px] max-[800px]:py-[38px]">
       <div>
         <ContactEyebrow>The next step</ContactEyebrow>
         <h2

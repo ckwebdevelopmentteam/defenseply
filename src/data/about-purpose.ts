@@ -63,7 +63,7 @@ export const aboutPurposeData: AboutPurposeData = {
         description:
           "Improve WPC and PVC solutions through thoughtful engineering, manufacturing refinement and practical innovation.",
         preferredFileBase: "assets/about/mission/innovation",
-        preferredAlt: "Fabricator working on an assembled frame at a workbench.",
+        preferredAlt: "CNC-routed composite board on a fabrication workbench.",
         fallbackSrc: "/assets/applications/creative/cnc-screens.webp",
         fallbackAlt:
           "Decorative CNC-routed geometric screens showcasing precise fabrication and detail",
@@ -79,7 +79,7 @@ export const aboutPurposeData: AboutPurposeData = {
           "Develop alternatives to conventional timber and work towards more considered use of materials and resources.",
         preferredFileBase: "assets/about/mission/responsibility",
         preferredAlt:
-          "Hands holding a glass globe above a green forest floor.",
+          "Composite boards and sorted offcuts arranged for material planning.",
         fallbackSrc:
           "/assets/applications/interiors/living-room-partitions.webp",
         fallbackAlt:
@@ -96,7 +96,7 @@ export const aboutPurposeData: AboutPurposeData = {
           "Focus on consistent manufacturing and dependable performance for the intended application.",
         preferredFileBase: "assets/about/mission/quality",
         preferredAlt:
-          "A drill and assorted fasteners on a wood-grain surface.",
+          "Cabinet joinery showing aligned fronts, finished edges and a concealed hinge.",
         fallbackSrc: "/assets/applications/interiors/built-in-storage.webp",
         fallbackAlt:
           "Built-in interior cabinetry and storage with clean joinery and finished edges",
@@ -112,7 +112,7 @@ export const aboutPurposeData: AboutPurposeData = {
           "Support architects, fabricators, dealers and homeowners with informed material choices and responsive guidance.",
         preferredFileBase: "assets/about/mission/partnership",
         preferredAlt:
-          "A showroom display with fluted and flat panel samples in several finishes.",
+          "Designer and fabricator reviewing board samples together.",
         fallbackSrc: "/assets/applications/commercial/office-furniture.webp",
         fallbackAlt:
           "Modern commercial office workstation setting with durable engineered board surfaces",

@@ -2,7 +2,7 @@ const values = [
   {
     title: "Sustainability",
     description:
-      "Committed to preserving forest timber resources, lower carbon footprints, and recyclable composite product lifecycles.",
+      "Committed to zero deforestation, lower carbon footprints, and fully recyclable product lifecycles.",
   },
   {
     title: "Precision & Quality",
@@ -26,9 +26,9 @@ export function AboutValues() {
     <section
       id="about-values"
       aria-label="Core values"
-      className="w-full bg-[#f4f3ef] px-[5%] max-sm:px-[4%] py-24 max-[768px]:py-16"
+      className="w-full bg-[#f4f3ef] py-24 max-[768px]:py-16"
     >
-      <div className="mx-auto w-full max-w-[1600px]">
+      <div className="w-full px-[38px] max-[768px]:px-6">
         <div className="mb-12 flex items-end justify-between gap-6 max-[768px]:flex-col max-[768px]:items-start max-[768px]:gap-4">
           <div>
             <p className="mb-4 text-[10px] font-medium tracking-[.22em] uppercase text-[#979793]">

@@ -1,7 +1,6 @@
 import { Phone, Mail, MapPin } from "lucide-react";
 import { ProductInquiryForm } from "./ProductInquiryForm";
 import type { ProductDetail } from "@/data/products";
-import { company } from "@/data/company";
 export function ProductInquiry({ product }: { product: ProductDetail }) {
   return (
     <section
@@ -20,32 +19,25 @@ export function ProductInquiry({ product }: { product: ProductDetail }) {
           <p className="text-[15px] leading-[1.6] text-[#595653] mb-6">
             Strategically manufactured at our modern 2-acre facility along the
             Panvel–Kochi–Kanyakumari National Highway in KINFRA Industrial Park,
-            Kuttippuram, Kerala. We work with architects, interior contractors, and
-            commercial builders in India. GCC exports are planned; operations have not started yet.
+            Kuttippuram, Kerala. We supply architects, interior contractors, and
+            commercial builders across South India and the Middle East.
           </p>
 
           <div className="flex flex-col gap-3.5">
             <div className="flex items-start gap-3 text-[13.5px] text-[#2b2b2a] leading-[1.5] [&>svg]:text-[#155c3c] [&>svg]:shrink-0 [&>svg]:mt-0.5">
               <MapPin size={18} />
-              <a href={company.mapsHref} target="_blank" rel="noopener noreferrer" className="hover:underline">
-                {company.name}<br />
-                {company.address[0]}<br />
-                {company.address[1]}
-              </a>
-            </div>
-            <div className="flex items-start gap-3 text-[13.5px] text-[#2b2b2a] leading-[1.5] [&>svg]:text-[#155c3c] [&>svg]:shrink-0 [&>svg]:mt-0.5">
-              <Phone size={18} />
-              <span className="flex flex-wrap gap-x-3 gap-y-1">
-                {company.phones.map((phone) => (
-                  <a key={phone.href} href={phone.href} className="whitespace-nowrap hover:underline">
-                    {phone.number}<span className="sr-only"> ({phone.label})</span>
-                  </a>
-                ))}
+              <span>
+                Plot No: 06, KINFRA Industrial Park, Valanchery Road,
+                Kuttippuram, Malappuram Dist, Kerala – 679571
               </span>
             </div>
             <div className="flex items-start gap-3 text-[13.5px] text-[#2b2b2a] leading-[1.5] [&>svg]:text-[#155c3c] [&>svg]:shrink-0 [&>svg]:mt-0.5">
+              <Phone size={18} />
+              <span>+91 9605 170 000 / +91 9388 377 110</span>
+            </div>
+            <div className="flex items-start gap-3 text-[13.5px] text-[#2b2b2a] leading-[1.5] [&>svg]:text-[#155c3c] [&>svg]:shrink-0 [&>svg]:mt-0.5">
               <Mail size={18} />
-              <a href={company.emailHref} className="break-all hover:underline">{company.email}</a>
+              <span>defenseply@gmail.com</span>
             </div>
           </div>
         </div>

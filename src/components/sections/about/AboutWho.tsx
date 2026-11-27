@@ -2,26 +2,26 @@ const facts = [
   {
     value: "45,000 sq. ft.",
     label: "Manufacturing Facility",
-    image: "/assets/about/apgroupimage1.png",
+    image: "/assets/About_Us.jpg",
     alt: "45,000 sq. ft. manufacturing facility",
   },
   {
     value: "WPC & PVC",
     label: "Composite Specialisation",
-    image: "/assets/products/3-layer-wpc-board-structure.webp",
+    image: "/assets/00-Furniture-Hero.avif",
     alt: "WPC and PVC composite building materials",
   },
   {
     value: "KINFRA Park",
     label: "Kuttippuram, Kerala",
-    image: "/assets/about/about-hero-facility.webp",
+    image: "/assets/antas-build.jpg",
     alt: "KINFRA Industrial Park Kuttippuram Kerala facility",
   },
   {
-    value: "AP Group & NGH Group",
+    value: "AP Group",
     label: "Strategic Backing",
-    image: "/assets/who-we-are/ap-group-building.jpg",
-    alt: "Industrial infrastructure supporting the AP Group and NGH Group backing",
+    image: "/assets/kes-group.jpg",
+    alt: "AP Group strategic industrial backing",
   },
 ];
 
@@ -30,9 +30,9 @@ export function AboutWho() {
     <section
       id="about-who"
       aria-label="Who we are"
-      className="w-full bg-white px-[5%] max-sm:px-[4%] py-24 max-[768px]:py-16"
+      className="w-full bg-white py-24 max-[768px]:py-16"
     >
-      <div className="mx-auto w-full max-w-[1600px]">
+      <div className="w-full px-[38px] max-[768px]:px-6">
         {/* Header: Centered on desktop, left-aligned on mobile */}
         <div className="mx-auto mb-14 flex w-full max-w-[920px] flex-col gap-4 sm:gap-[25px] px-2.5 text-center max-[768px]:mb-10 max-phone:mb-8 max-phone:items-start max-phone:text-left max-phone:px-0 max-phone:max-w-full sm:items-center sm:text-center">
           <p className="text-fluid text-center max-phone:text-left">
@@ -53,9 +53,9 @@ export function AboutWho() {
               DEFENSEPLY INTERNATIONAL LLP
             </strong>{" "}
             is a new WPC manufacturing venture backed by the{" "}
-            <strong className="font-medium text-[#1a1a1a]">AP Group and NGH Group</strong>
+            <strong className="font-medium text-[#1a1a1a]">AP Group</strong>
             , representing a strategic expansion into advanced composite
-            building materials. NGH Group brings 40 years of experience in architectural product manufacturing and distribution, primarily plywood.
+            building materials.
           </p>
 
           {/* Two-Column Editorial Company Description */}
@@ -69,7 +69,7 @@ export function AboutWho() {
               <strong className="font-medium text-[#1a1a1a]">
                 Polyvinyl Chloride (PVC)
               </strong>{" "}
-              foam boards, doors, and frames — engineered to deliver the
+              form boards, doors, and frames — engineered to deliver the
               timeless warmth and aesthetic appeal of natural wood, while
               entirely eliminating traditional structural flaws such as water
               damage, termite degradation, and warping.

@@ -4,12 +4,11 @@ import { NavigationProvider } from "@/components/sections/NavigationState";
 import type { Metadata } from "next";
 import "./globals.css";
 import { LocalNavigation } from "@/components/layout/LocalNavigation";
-import { company } from "@/data/company";
 
 export const metadata: Metadata = {
-  title: `${company.name} | WPC & PVC Boards, Doors and Frames`,
+  title: "DefensePly | WPC & PVC Boards, Doors and Frames",
   description:
-    "Explore WPC and PVC foam boards, doors and frames manufactured by DEFENSEPLY INTERNATIONAL LLP for interiors, furniture and commercial applications.",
+    "Explore DefensePly WPC and PVC boards, doors and frames for interiors, furniture and commercial applications.",
   robots: { index: false, follow: false },
   icons: {
     icon: "/assets/fav-icon.webp",

@@ -48,9 +48,6 @@ export default function ApplicationsIndexPage() {
           />
         </picture>
 
-        {/* Top vignette gradient for transparent header contrast matching Home and About */}
-        <div className="pointer-events-none absolute inset-x-0 top-0 z-[2] h-40 bg-gradient-to-b from-black/80 via-black/40 to-transparent" />
-
         {/* Cinematic Gradient Overlays */}
         <div
           className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-r from-black/90 via-black/75 to-black/50"
@@ -126,8 +123,10 @@ export default function ApplicationsIndexPage() {
                     {/* Hero Banner Image */}
                     <ApplicationImage
                       src={app.hero}
+                      mobileSrc={app.heroMobile}
                       alt={app.heroAlt}
                       fill
+                      className="transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                     />
 
                     {/* Gradient Overlay */}
