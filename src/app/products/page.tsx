@@ -6,6 +6,8 @@ import { products } from "@/data/products";
 import { getApplications } from "@/data/applications";
 import { FloatingActions } from "@/components/ui/FloatingActions";
 
+const catalogImageSizes = "(max-width: 1023px) 92vw, (max-width: 1777px) 52vw, 910px";
+
 export const metadata: Metadata = {
   title: "Products | Defenseply WPC & PVC Architectural Composites",
   description:
@@ -28,13 +30,13 @@ export default function ProductsPage() {
   return (
     <>
       <main id="main-content" className="overflow-hidden bg-white text-ink">
-        {/* Page Header / Hero Overview with Architectural Composite Boards Image */}
+        {/* Page Header / Hero Overview */}
         <section className="relative isolate flex min-h-[580px] md:min-h-[660px] h-[78vh] w-full flex-col justify-end overflow-hidden border-b border-neutral-800 bg-neutral-950 pt-[110px] pb-12 md:pb-16 text-white px-[5%] max-sm:px-[4%]">
-          {/* Background Image of Stacked Composite Boards */}
+          {/* Background Image of Composite Board Fabrication */}
           <div className="absolute inset-0 -z-20 overflow-hidden pointer-events-none">
             <Image
-              src="/assets/stacked_boards_bg.jpg"
-              alt="Defenseply Architectural Composite Boards"
+              src="/assets/products/composite-board-workbench.webp"
+              alt="Hands guiding a white composite board on a workbench"
               fill
               priority
               sizes="100vw"
@@ -135,11 +137,20 @@ export default function ProductsPage() {
                       className="group relative block w-full h-full min-h-[340px] md:min-h-[400px] aspect-[16/10] sm:aspect-[16/9] overflow-hidden rounded-[4px] bg-neutral-900 shadow-xl"
                     >
                       {/* Hero Banner Image */}
-                      <img
+                      <Image
                         src={heroImage}
-                        alt={product.title}
-                        className="size-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
-                        loading="lazy"
+                        alt=""
+                        fill
+                        sizes={catalogImageSizes}
+                        className="scale-110 object-cover opacity-55 blur-xl"
+                        aria-hidden="true"
+                      />
+                      <Image
+                        src={heroImage}
+                        alt=""
+                        fill
+                        sizes={catalogImageSizes}
+                        className="object-contain"
                       />
 
                       {/* Gradient Overlay */}

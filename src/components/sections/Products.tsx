@@ -1,8 +1,12 @@
 "use client";
 
 import { ArrowRight } from "lucide-react";
+import Image from "next/image";
 import { productCards } from "@/data/products";
 import { Carousel, Arrow } from "@/components/ui/Carousel";
+
+const productImageSizes =
+  "(max-width: 600px) 87vw, (max-width: 1024px) 50vw, 33vw";
 
 const productTaglines: Record<string, string> = {
   "pvc-foam-boards": "Calibrated cellular core with smooth surface.",
@@ -117,7 +121,7 @@ export function Products({
 
           return (
             <div
-              className="keen-slider__slide group relative flex h-[580px] lg:h-[600px] xl:h-[620px] max-desktop:h-[460px] max-phone:h-[380px] flex-col overflow-hidden rounded-[4px] bg-[#222]"
+              className="keen-slider__slide group relative flex aspect-[5/6] flex-col overflow-hidden rounded-[4px] bg-[#222] min-[1700px]:aspect-square"
               key={item.title}
             >
               <a
@@ -125,25 +129,27 @@ export function Products({
                 className="relative block size-full overflow-hidden rounded-[4px] no-underline"
               >
                 {/* Base Image */}
-                <img
+                <Image
                   src={item.image}
-                  alt={item.title}
-                  loading="lazy"
-                  className="absolute inset-0 size-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                  alt=""
+                  fill
+                  sizes={productImageSizes}
+                  className="object-cover"
                 />
 
                 {/* Hover Secondary Image */}
                 {"hoverImage" in item && item.hoverImage && (
-                  <img
+                  <Image
                     src={item.hoverImage}
-                    alt={item.title}
-                    loading="lazy"
-                    className="absolute inset-0 size-full object-cover opacity-0 transition-opacity duration-700 ease-out group-hover:opacity-100"
+                    alt=""
+                    fill
+                    sizes={productImageSizes}
+                    className="object-cover opacity-0 transition-opacity duration-500 ease-out group-hover:opacity-100 motion-reduce:transition-none"
                   />
                 )}
 
                 {/* Dark Gradient Overlay for Readability */}
-                <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/20 to-black/80 pointer-events-none" />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/70 via-black/10 to-black/75" />
 
                 {/* Card Body */}
                 <div className="relative z-10 flex h-full flex-col justify-between p-7 max-phone:p-5 text-white">

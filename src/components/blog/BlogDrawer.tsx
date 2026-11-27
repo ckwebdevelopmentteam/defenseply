@@ -247,12 +247,12 @@ export default function BlogDrawer({
     <section
       id="blog"
       data-section="blog"
-      className={`relative w-full mb-30 max-md:mb-16 max-phone:mb-12 ${className}`}
+      className={`relative w-full px-[5%] max-sm:px-[4%] mb-30 max-md:mb-16 max-phone:mb-12 ${className}`}
       style={sectionStyle}
       aria-label="Editorial Journal & Insights"
     >
       <div
-        className={`w-full ${detailOpen ? "pointer-events-none" : "pointer-events-auto"}`}
+        className={`mx-auto max-w-[1600px] w-full ${detailOpen ? "pointer-events-none" : "pointer-events-auto"}`}
       >
         {/* Centered Editorial Header matching theme */}
         <div className="flex flex-col items-center text-center mb-12 sm:mb-14 max-phone:mb-8 max-w-[920px] mx-auto px-4">

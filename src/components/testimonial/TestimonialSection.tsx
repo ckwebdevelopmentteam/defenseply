@@ -162,11 +162,12 @@ const TestimonialSection = React.forwardRef<
     <section
       ref={ref}
       className={cn(
-        "relative w-full bg-white mb-30 max-md:mb-16 max-phone:mb-12",
+        "relative w-full bg-white px-[5%] max-sm:px-[4%] mb-30 max-md:mb-16 max-phone:mb-12",
         className,
       )}
       {...props}
     >
+      <div className="mx-auto max-w-[1600px]">
       {/* Section Heading: Centered */}
       <div className="flex flex-col items-center text-center mb-10 sm:mb-14 max-phone:mb-7">
         <h2 className="text-display font-semibold uppercase antialiased tracking-tight text-ink mb-3 max-phone:mb-2 text-center">
@@ -344,6 +345,7 @@ const TestimonialSection = React.forwardRef<
             </button>
           </div>
         </div>
+      </div>
       </div>
     </section>
   );

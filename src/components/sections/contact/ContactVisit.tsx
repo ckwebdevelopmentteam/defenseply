@@ -12,7 +12,7 @@ export function ContactVisit() {
   return (
     <section className={cn(contactGrid, "bg-[#f8f7f4]")}>
       <div
-        className="min-h-[490px] bg-[url('/assets/facade-nsw.avif')] bg-cover bg-center max-[800px]:min-h-[250px]"
+        className="min-h-[490px] bg-[url('/assets/about/about-hero-facility.webp')] bg-cover bg-center max-[800px]:min-h-[250px]"
         role="img"
         aria-label="DefensePly manufacturing facility"
       />

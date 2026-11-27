@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 
 interface GalleryImage {
@@ -23,17 +24,19 @@ export function ProductGallery({ gallery, title, badge }: ProductGalleryProps) {
   return (
     <div className="sticky top-[100px] flex flex-col gap-4 max-lg:static max-lg:top-auto max-sm:gap-2.5 animate-fade-up">
       {/* Main Preview */}
-      <div className="group relative bg-white rounded overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.04)] border border-[#ebe9e4]">
+      <div className="relative bg-white rounded overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.04)] border border-[#ebe9e4]">
         {badge && (
           <span className="absolute top-[18px] left-[18px] bg-[rgba(26,26,26,0.88)] backdrop-blur-md text-white text-[10px] tracking-[1.5px] uppercase py-1.5 px-3.5 rounded-[2px] z-[2] font-medium font-sans max-sm:top-3 max-sm:left-3 max-sm:text-[9px] max-sm:py-[5px] max-sm:px-2.5">
             {badge}
           </span>
         )}
-        <div className="w-full aspect-square bg-[#faf9f6] overflow-hidden flex items-center justify-center max-sm:aspect-[4/3] max-[390px]:aspect-[3/2]">
-          <img
+        <div className="relative aspect-square w-full bg-[#faf9f6]">
+          <Image
             src={activeImage.src}
             alt={activeImage.alt || title}
-            className="w-full h-full object-cover object-center transition-transform duration-600 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03]"
+            fill
+            sizes="(max-width: 1023px) 90vw, (max-width: 1660px) 46vw, 760px"
+            className="object-contain"
           />
         </div>
         {activeImage.caption && (
@@ -68,7 +71,7 @@ export function ProductGallery({ gallery, title, badge }: ProductGalleryProps) {
                 src={item.src}
                 alt=""
                 aria-hidden="true"
-                className="w-full h-full object-cover"
+                className="w-full h-full object-contain"
               />
             </button>
           ))}

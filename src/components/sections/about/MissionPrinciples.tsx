@@ -235,14 +235,15 @@ export function MissionPrinciples({
           }}
           className="w-full bg-[#F5F3EE] py-[24px] box-border"
         >
-          <div className="w-full px-6 md:px-[38px] box-border">
+          <div className="w-full px-[5%] max-sm:px-[4%] box-border">
+            <div className="mx-auto w-full max-w-[1600px]">
             {/* Mission Introduction */}
             <div ref={introRef}>
               <MissionIntro mode="pinned" />
             </div>
 
             {/* Main Stage Area: 3:2 Image on Left + Active Principle on Right */}
-            <div className="mt-[24px] grid grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] gap-[clamp(40px,4vw,72px)] items-center">
+            <div className="mt-[24px] grid grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] gap-[48px] items-center">
               {/* Left Column: Shared 3:2 Image Window */}
               <div className="w-full flex justify-start">
                 <div
@@ -354,6 +355,7 @@ export function MissionPrinciples({
                 </div>
               </div>
             </div>
+            </div>
           </div>
         </div>
       </section>
@@ -367,7 +369,8 @@ export function MissionPrinciples({
       aria-labelledby="mission-statement-heading"
       className="w-full bg-[#F5F3EE] py-[56px] md:py-[72px] min-[1100px]:py-[104px] text-[#252725] font-sans"
     >
-      <div className="w-full px-6 md:px-[38px] box-border">
+      <div className="w-full px-[5%] max-sm:px-[4%] box-border">
+        <div className="mx-auto w-full max-w-[1600px]">
         {/* Mission Introduction */}
         <MissionIntro mode="normal" />
 
@@ -449,6 +452,7 @@ export function MissionPrinciples({
             </li>
           ))}
         </ol>
+        </div>
       </div>
     </section>
   );

@@ -30,9 +30,9 @@ export function AboutStory() {
     <section
       id="about-story"
       aria-label="Our story and strategic vision"
-      className="w-full bg-[#f4f3ef] py-20 lg:py-24 max-[768px]:py-14 max-phone:py-12"
+      className="w-full bg-[#f4f3ef] px-[5%] max-sm:px-[4%] py-20 lg:py-24 max-[768px]:py-14 max-phone:py-12"
     >
-      <div className="w-full px-[38px] max-[768px]:px-6 max-phone:px-4">
+      <div className="mx-auto w-full max-w-[1600px]">
         {/* Header: Left-aligned editorial title and headline */}
         <div className="mb-12 lg:mb-16 flex w-full max-w-[1020px] flex-col gap-3.5 sm:gap-5 text-left items-start max-[768px]:mb-10 max-phone:mb-8">
           <div className="flex items-center gap-2.5">

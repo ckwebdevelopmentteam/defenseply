@@ -32,9 +32,10 @@ export function InnovationTechnology() {
     <section
       id="quality-testing"
       data-section="quality-testing"
-      className="relative w-full bg-white mb-30 max-md:mb-16 max-phone:mb-12"
+      className="relative w-full bg-white px-[5%] max-sm:px-[4%] mb-30 max-md:mb-16 max-phone:mb-12"
       aria-label="Built for Strength. Tested for Life."
     >
+      <div className="mx-auto max-w-[1600px]">
       {/* Top Row: Aligned directly with the 5-column grid below (Paragraph starts from 2nd card) */}
       <div className="grid grid-cols-1 lg:grid-cols-[1.75fr_1fr_1fr_1fr_1fr] gap-3.5 sm:gap-4 items-start mb-12 sm:mb-14">
         {/* Left Eyebrow with small line - spans Column 1 (directly above the image card) */}
@@ -179,6 +180,7 @@ export function InnovationTechnology() {
           <span>Our story</span>
           <ArrowRight size={14} className="transition-transform duration-300 group-hover:translate-x-1" />
         </Link>
+      </div>
       </div>
     </section>
   );

@@ -119,15 +119,13 @@ export default function ApplicationsIndexPage() {
                 >
                   <Link
                     href={`/applications/${app.slug}`}
-                    className="group relative block w-full h-full min-h-[340px] md:min-h-[400px] aspect-[16/10] sm:aspect-[16/9] overflow-hidden rounded-[4px] bg-neutral-900 shadow-xl"
+                    className="group relative block w-full h-full min-h-[260px] md:min-h-[400px] aspect-[16/10] sm:aspect-[16/9] overflow-hidden rounded-[4px] bg-neutral-900 shadow-xl"
                   >
                     {/* Hero Banner Image */}
                     <ApplicationImage
                       src={app.hero}
-                      mobileSrc={app.heroMobile}
                       alt={app.heroAlt}
                       fill
-                      className="transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                     />
 
                     {/* Gradient Overlay */}

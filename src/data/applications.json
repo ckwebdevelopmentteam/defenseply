@@ -16,28 +16,28 @@
         "title": "Modular kitchens",
         "caption": "Clean-lined cabinetry for everyday routines.",
         "image": "/assets/applications/interiors/modular-kitchens.webp",
-        "alt": "A contemporary Kerala apartment kitchen."
+        "alt": "A fitted kitchen with a slatted breakfast counter and pendant lights."
       },
       {
         "id": "living-room-partitions",
         "title": "Living room partitions",
         "caption": "Create definition while keeping rooms connected.",
         "image": "/assets/applications/interiors/living-room-partitions.webp",
-        "alt": "An airy contemporary living room with a full-height CNC-routed WPC board room divider in a warm oak-look finish."
+        "alt": "A light-filled living room divided by a full-height geometric wood-look screen."
       },
       {
         "id": "built-in-storage",
         "title": "Built-in storage",
         "caption": "A place for everything, made part of the room.",
         "image": "/assets/applications/interiors/built-in-storage.webp",
-        "alt": "A reading corner with floor-to-ceiling PVC board built-in cupboards and open shelves."
+        "alt": "Built-in illuminated shelving arranged around an arched cabinet detail."
       },
       {
         "id": "ceiling-details",
         "title": "Ceiling details",
         "caption": "A considered finish above and around you.",
         "image": "/assets/applications/interiors/ceiling-details.webp",
-        "alt": "A residential lounge with a carefully detailed suspended decorative board ceiling."
+        "alt": "A living room with recessed ceiling details and integrated indirect lighting."
       }
     ]
   },
@@ -58,28 +58,28 @@
         "title": "Office furniture",
         "caption": "Thoughtful workspaces, from desks to storage.",
         "image": "/assets/applications/commercial/office-furniture.webp",
-        "alt": "A refined modern office with matte-grey PVC board workstation storage."
+        "alt": "A bright shared office with a row of white workstations."
       },
       {
         "id": "retail-fixtures",
         "title": "Retail fixtures",
         "caption": "Display products in a setting of their own.",
         "image": "/assets/applications/commercial/retail-fixtures.webp",
-        "alt": "A premium small retail store with taupe PVC board display shelving and a curved-looking faceted board sales counter."
+        "alt": "A shop interior with tall shelves and display counters."
       },
       {
         "id": "exhibition-displays",
         "title": "Exhibition displays",
         "caption": "Flexible ideas for temporary spaces.",
         "image": "/assets/applications/commercial/exhibition-displays.webp",
-        "alt": "A sophisticated modular exhibition booth made from flat CNC-cut PVC foam boards."
+        "alt": "A freestanding exhibition booth with dark framing and wood-look wall panels."
       },
       {
         "id": "reception-signage",
         "title": "Reception & signage",
         "caption": "Make an impression from the first arrival.",
         "image": "/assets/applications/commercial/reception-signage.webp",
-        "alt": "A contemporary office reception with layered matte PVC board wall panels."
+        "alt": "A curved white reception desk beside a large wall-mounted display."
       }
     ]
   },
@@ -100,28 +100,28 @@
         "title": "CNC screens",
         "caption": "Patterns that play with light and privacy.",
         "image": "/assets/applications/creative/cnc-screens.webp",
-        "alt": "A precise CNC-routed WPC decorative screen in warm walnut-look finish."
+        "alt": "A warm wood-look decorative screen with a repeating cutout pattern."
       },
       {
         "id": "relief-panels",
         "title": "Relief panels",
         "caption": "Add depth through routed surface details.",
         "image": "/assets/applications/creative/relief-panels.webp",
-        "alt": "An elegant matte-ivory PVC board feature panel with shallow CNC-routed geometric relief."
+        "alt": "A fireplace surround finished with layered rectangular relief panels."
       },
       {
         "id": "layered-installations",
         "title": "Layered installations",
         "caption": "Simple shapes, composed into something more.",
         "image": "/assets/applications/creative/layered-installations.webp",
-        "alt": "A sculptural wall installation of layered flat PVC colour boards in terracotta."
+        "alt": "Layered diamond-shaped wall panels under recessed spotlights."
       },
       {
         "id": "designer-panels",
         "title": "Designer panels",
         "caption": "A distinctive finish for a focal wall.",
         "image": "/assets/applications/creative/designer-panels.webp",
-        "alt": "A contemporary lounge wall composed of custom flat WPC designer panels with subtle routed linear patterns."
+        "alt": "A lounge wall finished with geometric wood-grain panels."
       }
     ]
   },
@@ -142,28 +142,28 @@
         "title": "Full-height wardrobes",
         "caption": "A calm, continuous wall of storage.",
         "image": "/assets/applications/wardrobe/full-height-wardrobes.webp",
-        "alt": "A full-height wardrobe made with matte sand-coloured PVC board shutters."
+        "alt": "A white full-height wardrobe with built-in drawers beside a bed."
       },
       {
         "id": "walk-in-closets",
         "title": "Walk-in closets",
         "caption": "Open storage with a clear sense of order.",
         "image": "/assets/applications/wardrobe/walk-in-closets.webp",
-        "alt": "A premium walk-in closet with oak-look finished WPC board cabinetry."
+        "alt": "A walk-in closet with illuminated open shelves, cabinetry and hanging rails."
       },
       {
         "id": "sliding-shutters",
         "title": "Sliding shutters",
         "caption": "Make the most of the space around you.",
         "image": "/assets/applications/wardrobe/sliding-shutters.webp",
-        "alt": "A compact bedroom with wide matte sage PVC board sliding wardrobe shutters and visible realistic sliding tracks."
+        "alt": "Full-height wardrobe shutters with a two-tone geometric finish."
       },
       {
         "id": "dressing-units",
         "title": "Dressing units",
         "caption": "Bring storage and preparation together.",
         "image": "/assets/applications/wardrobe/dressing-units.webp",
-        "alt": "A built-in dressing unit in taupe PVC board with discreet drawers."
+        "alt": "A dressing unit with a round illuminated mirror and built-in storage."
       }
     ]
   },
@@ -184,28 +184,28 @@
         "title": "Headboard walls",
         "caption": "Give the room a composed focal point.",
         "image": "/assets/applications/bedroom/headboard-walls.webp",
-        "alt": "A serene bedroom with a broad headboard feature wall made from walnut-look finished WPC board panels."
+        "alt": "A bedroom with a wood-look headboard wall and concealed lighting."
       },
       {
         "id": "bedside-furniture",
         "title": "Bedside furniture",
         "caption": "Keep everyday essentials close to hand.",
         "image": "/assets/applications/bedroom/bedside-furniture.webp",
-        "alt": "A close architectural view of a matte ivory PVC board bedside cabinet with clean drawer joints and slim pulls."
+        "alt": "A low wood-grain cabinet next to a bed and window."
       },
       {
         "id": "study-corners",
         "title": "Study corners",
         "caption": "A comfortable corner for focused moments.",
         "image": "/assets/applications/bedroom/study-corners.webp",
-        "alt": "A bedroom study nook with sage PVC board desktop and storage."
+        "alt": "A compact bedroom study corner with a floating desk and shelves."
       },
       {
         "id": "coordinated-storage",
         "title": "Coordinated storage",
         "caption": "Connect furniture through a shared finish.",
         "image": "/assets/applications/bedroom/coordinated-storage.webp",
-        "alt": "A calm bedroom corner showing coordinated matte taupe board dresser."
+        "alt": "A bedroom with matching wood-look wardrobe, headboard and cabinets."
       }
     ]
   },
@@ -226,28 +226,28 @@
         "title": "Base cabinets",
         "caption": "Practical storage beneath the working area.",
         "image": "/assets/applications/kitchen/base-cabinets.webp",
-        "alt": "A contemporary kitchen with matte grey PVC board base cabinets."
+        "alt": "A modular kitchen with pale green base cabinets and dark wall units."
       },
       {
         "id": "wall-cabinets",
         "title": "Wall cabinets",
         "caption": "Keep the essentials within reach.",
         "image": "/assets/applications/kitchen/wall-cabinets.webp",
-        "alt": "A bright kitchen with warm-white PVC board wall cabinets."
+        "alt": "A kitchen with glossy white upper cabinet fronts framed in dark wood."
       },
       {
         "id": "pantry-storage",
         "title": "Pantry storage",
         "caption": "Make room for the way you cook.",
         "image": "/assets/applications/kitchen/pantry-storage.webp",
-        "alt": "A full-height kitchen pantry in muted sage PVC board with one open shutter showing organised shelves."
+        "alt": "An open pantry with wood-look shelves and pull-out wire baskets."
       },
       {
         "id": "breakfast-units",
         "title": "Breakfast units",
         "caption": "A relaxed setting for everyday rituals.",
         "image": "/assets/applications/kitchen/breakfast-units.webp",
-        "alt": "A compact breakfast corner with a supported WPC board storage bench and matte sand board cabinet fronts."
+        "alt": "A compact kitchen with a breakfast counter and two stools."
       }
     ]
   }

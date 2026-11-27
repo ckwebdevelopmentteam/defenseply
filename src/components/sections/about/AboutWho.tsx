@@ -8,13 +8,13 @@ const facts = [
   {
     value: "WPC & PVC",
     label: "Composite Specialisation",
-    image: "/assets/00-Furniture-Hero.avif",
+    image: "/assets/products/3-layer-wpc-board-structure.webp",
     alt: "WPC and PVC composite building materials",
   },
   {
     value: "KINFRA Park",
     label: "Kuttippuram, Kerala",
-    image: "/assets/antas-build.jpg",
+    image: "/assets/about/about-hero-facility.webp",
     alt: "KINFRA Industrial Park Kuttippuram Kerala facility",
   },
   {
@@ -30,9 +30,9 @@ export function AboutWho() {
     <section
       id="about-who"
       aria-label="Who we are"
-      className="w-full bg-white py-24 max-[768px]:py-16"
+      className="w-full bg-white px-[5%] max-sm:px-[4%] py-24 max-[768px]:py-16"
     >
-      <div className="w-full px-[38px] max-[768px]:px-6">
+      <div className="mx-auto w-full max-w-[1600px]">
         {/* Header: Centered on desktop, left-aligned on mobile */}
         <div className="mx-auto mb-14 flex w-full max-w-[920px] flex-col gap-4 sm:gap-[25px] px-2.5 text-center max-[768px]:mb-10 max-phone:mb-8 max-phone:items-start max-phone:text-left max-phone:px-0 max-phone:max-w-full sm:items-center sm:text-center">
           <p className="text-fluid text-center max-phone:text-left">

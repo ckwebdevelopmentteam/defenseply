@@ -32,6 +32,7 @@ export function HeroSlider({ scenes: _scenes }: { scenes?: HeroScene[] } = {}) {
             loop
             muted
             playsInline
+            poster="/assets/products/composite-board-workbench.webp"
             preload="auto"
             onTimeUpdate={handleTimeUpdate}
             className="h-full w-full object-cover"

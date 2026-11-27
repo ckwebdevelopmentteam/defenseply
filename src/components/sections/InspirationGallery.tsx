@@ -65,7 +65,7 @@ const bentoGalleryItems: ImageItem[] = [
     id: 9,
     title: "Solid Architectural Composite Doors",
     desc: "Non-warping composite core with woodgrain embossing for lasting durability.",
-    url: "/assets/products/wpc-designer-doors-collection.webp",
+    url: "/assets/products/door-colour-range.webp",
     span: "md:row-span-1",
   },
   {

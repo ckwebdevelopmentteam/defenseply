@@ -18,18 +18,18 @@
     "gallery": [
       {
         "src": "/assets/products/pvcfoamboard(main).jpg",
-        "alt": "Defenseply PVC Foam Board Installation",
-        "caption": "Suspended architectural PVC foam panels showcasing lightweight rigidity and flawless surface."
+        "alt": "White PVC foam board sheets",
+        "caption": "White board sheets staged upright to show their smooth faces and pale edges."
       },
       {
-        "src": "/assets/products/defenceplyfoamboard3.jpg",
-        "alt": "PVC Foam Board Stack",
-        "caption": "Precision calibrated stack of ultra-smooth white PVC foam boards."
+        "src": "/assets/products/white-board-samples.webp",
+        "alt": "Stacked White Board Samples",
+        "caption": "Stacked white board samples seen from an angle."
       },
       {
         "src": "/assets/products/defenceplayfoamboard4.webp",
-        "alt": "PVC Foam Architectural Wall Panel",
-        "caption": "Sculptural curved interior partition wall created with Defenseply boards."
+        "alt": "Living Room Wall Panel Application",
+        "caption": "Flat wall panels and a coordinated media wall in a residential lounge."
       }
     ],
     "traits": [
@@ -106,8 +106,8 @@
       }
     ],
     "card": {
-      "image": "/assets/products/pvcfoamboard(main).jpg",
-      "hoverImage": "/assets/products/defenceplyfoamboard3.jpg",
+      "image": "/assets/products/pvc-foam-boards-room.webp",
+      "hoverImage": "/assets/products/white-board-samples.webp",
       "label": "Defenseply"
     }
   },
@@ -129,19 +129,19 @@
     ],
     "gallery": [
       {
-        "src": "/assets/products/pvccolourboraddf6.webp",
-        "alt": "Defenseply PVC Colour Board Showcase",
-        "caption": "Architectural exhibition wall featuring curated designer color panels."
+        "src": "/assets/products/colour-board-samples.webp",
+        "alt": "Pre-coloured Board Samples",
+        "caption": "Standing board samples in white, red, navy and grey."
       },
       {
-        "src": "/assets/products/pvccolourboarddf4.jpg",
-        "alt": "PVC Colour Board Sample Stack",
-        "caption": "Stacked precision color boards showing consistent through-color formulation."
+        "src": "/assets/products/neutral-board-swatches.webp",
+        "alt": "Neutral Panel Swatches",
+        "caption": "A fan of light and dark panel finish samples."
       },
       {
-        "src": "/assets/products/3layerwpccolourboard2.jpg",
-        "alt": "Studio Material Display",
-        "caption": "Contemporary architectural color swatches with micro-finished edges."
+        "src": "/assets/products/colour-board-samples.webp",
+        "alt": "Standing Colour Samples",
+        "caption": "A row of colour samples with their edges in view."
       }
     ],
     "traits": [
@@ -224,8 +224,8 @@
       }
     ],
     "card": {
-      "image": "/assets/products/pvccolourboraddf6.webp",
-      "hoverImage": "/assets/products/pvccolourboarddf4.jpg",
+      "image": "/assets/products/colour-board-samples.webp",
+      "hoverImage": "/assets/products/neutral-board-swatches.webp",
       "label": "Defenseply"
     }
   },
@@ -248,18 +248,18 @@
     "gallery": [
       {
         "src": "/assets/products/wpcboardsdf2.webp",
-        "alt": "Defenseply WPC Board Surface Fan",
-        "caption": "Natural wood grain texture options across curated earthy tones."
+        "alt": "Brown WPC Board",
+        "caption": "A standing brown wood-polymer composite board with a light-coloured edge."
       },
       {
-        "src": "/assets/products/wpcboardsdf1.webp",
-        "alt": "WPC Core and Profile Detail",
-        "caption": "Cross-section showing dense composite wood polymer matrix."
+        "src": "/assets/products/brown-board-interior.webp",
+        "alt": "WPC Sheet in a Living Room",
+        "caption": "A WPC sheet viewed at an angle, showing the face and edge."
       },
       {
         "src": "/assets/Spaces_Outdoor_crop.jpg",
         "alt": "Outdoor Patio and Decking Application",
-        "caption": "Weather-resistant outdoor architectural decking and wall cladding."
+        "caption": "Outdoor patio and decking inspiration."
       }
     ],
     "traits": [
@@ -305,7 +305,7 @@
       {
         "title": "Outdoor Furniture & Pool Decking",
         "description": "Splinter-free, slip-resistant, barefoot-friendly surfaces for villas and resorts.",
-        "image": "/assets/products/wpc-composite-boards-inspection.webp"
+        "image": "/assets/Spaces_Outdoor_crop.jpg"
       },
       {
         "title": "Heavy Load Kitchen Cabinets",
@@ -315,7 +315,7 @@
       {
         "title": "Bathroom & Wet-Area Partitions",
         "description": "High moisture resistance ideal for shower dividers and washroom cubicles.",
-        "image": "/assets/applications/kitchen/waterproof-wpc-sink-carcass.jpg"
+        "image": "/assets/applications/interiors/vanity-detail.webp"
       }
     ],
     "highlights": [
@@ -337,8 +337,8 @@
       }
     ],
     "card": {
-      "image": "/assets/products/wpcboardsdf2.webp",
-      "hoverImage": "/assets/products/wpcboardsdf1.webp",
+      "image": "/assets/products/wpc-board-room.webp",
+      "hoverImage": "/assets/products/brown-board-interior.webp",
       "label": "Defenseply"
     }
   },
@@ -360,9 +360,9 @@
     ],
     "gallery": [
       {
-        "src": "/assets/products/wpcdoorframedfdf2.jpg",
-        "alt": "Defenseply WPC Door Frame Installed",
-        "caption": "Architectural door frame with precision mitered joint and rich woodgrain casing."
+        "src": "/assets/products/wpc-door-frame-installed.webp",
+        "alt": "Wood-grain Door and Frame",
+        "caption": "A wood-look door installed in a matching frame."
       },
       {
         "src": "/assets/products/wpcdoorframe2.webp",
@@ -370,9 +370,9 @@
         "caption": "Single-rebate and double-rebate architectural composite frame section."
       },
       {
-        "src": "/assets/products/wpcdoors(main).webp",
-        "alt": "WPC Door and Frame Assembly",
-        "caption": "Complete matched door and frame ensemble installed in luxury residence."
+        "src": "/assets/products/wpc-door-finishes.webp",
+        "alt": "Door and Frame Finish Examples",
+        "caption": "Several door and frame finishes displayed side by side."
       }
     ],
     "traits": [
@@ -413,7 +413,7 @@
       {
         "title": "Residential Luxury Villas",
         "description": "Elegant frames that never warp, swell, or allow door jamming during monsoon seasons.",
-        "image": "/assets/products/wpc-door-window-frames-collection.webp"
+        "image": "/assets/products/door-and-window-profiles.webp"
       },
       {
         "title": "Hotels & Hospitality Projects",
@@ -450,8 +450,8 @@
       }
     ],
     "card": {
-      "image": "/assets/products/wpcdoorframedfdf2.jpg",
-      "hoverImage": "/assets/products/wpcdoorframe2.webp",
+      "image": "/assets/products/wpc-door-frame-installed.webp",
+      "hoverImage": "/assets/products/wpc-door-profile-card.webp",
       "label": "Defenseply"
     }
   },
@@ -586,19 +586,19 @@
     ],
     "gallery": [
       {
-        "src": "/assets/products/wpcdoors(main).webp",
-        "alt": "Defenseply WPC Door Collection",
-        "caption": "Solid composite panel door designs across teak, walnut, and natural grains."
+        "src": "/assets/products/wpc-door-finishes.webp",
+        "alt": "Architectural Door Finish Examples",
+        "caption": "Four doors with finishes ranging from pale grey to warm wood tones."
       },
       {
-        "src": "/assets/products/wpcdoors1.jpg",
-        "alt": "Paneled WPC Door Close-up",
-        "caption": "Deep CNC routed panels showing crisp bevels and smooth finish."
+        "src": "/assets/products/wpc-routed-door.webp",
+        "alt": "Routed Door Design",
+        "caption": "A light wood-look door with routed lines and black hardware."
       },
       {
-        "src": "/assets/products/wpcdoorframedfdf2.jpg",
-        "alt": "Door and Frame Match",
-        "caption": "Seamless integration between Defenseply door shutter and matching WPC frame."
+        "src": "/assets/products/wpc-door-frame-installed.webp",
+        "alt": "Installed Wood-look Door",
+        "caption": "A wood-look door and frame installed in a residential interior."
       }
     ],
     "traits": [
@@ -640,17 +640,17 @@
       {
         "title": "Bathrooms & Wet Rooms",
         "description": "High resilience against continuous steam, humidity, and direct water contact.",
-        "image": "/assets/products/wpc-designer-doors-collection.webp"
+        "image": "/assets/products/door-colour-range.webp"
       },
       {
         "title": "Hotel Guest Rooms & Corridors",
         "description": "Superior acoustic privacy, impact resistance, and elegant luxury finishes.",
-        "image": "/assets/products/wpcdoors(main).webp"
+        "image": "/assets/products/wpc-door-finishes.webp"
       },
       {
         "title": "Main Entrance & Bedroom Doors",
         "description": "Solid, heavy architectural presence with premium mortise lock compatibility.",
-        "image": "/assets/products/wpcdoors1.jpg"
+        "image": "/assets/products/wpc-routed-door.webp"
       },
       {
         "title": "Corporate Offices & Boardrooms",
@@ -677,8 +677,8 @@
       }
     ],
     "card": {
-      "image": "/assets/products/wpcdoors(main).webp",
-      "hoverImage": "/assets/products/wpcdoors1.jpg",
+      "image": "/assets/products/wpc-door-finishes.webp",
+      "hoverImage": "/assets/products/wpc-routed-door.webp",
       "label": "Defenseply"
     }
   },
@@ -700,19 +700,19 @@
     ],
     "gallery": [
       {
-        "src": "/assets/products/3layerboard2.jpg",
-        "alt": "Defenseply 3 Layer Board Studio Display",
-        "caption": "Engineered 3-layer boards showing distinct core and hard outer skins."
+        "src": "/assets/products/white-board-interior.webp",
+        "alt": "White Board in a Living Room",
+        "caption": "A white composite board staged upright to show the board face and edge."
       },
       {
         "src": "/assets/products/3layerboards(main).jpg",
-        "alt": "Solid Surface Layer Samples",
-        "caption": "Natural grain face veneers bonded over high-density composite core."
+        "alt": "White Composite Board near a Staircase",
+        "caption": "A smooth white board with its light-coloured core edge in view."
       },
       {
-        "src": "/assets/products/3layerboards_studio_detail.jpg",
-        "alt": "Calibrated 3-Layer Composite Core",
-        "caption": "Precision-engineered 3-layer co-extruded boards with dense core and ultra-smooth white surfaces."
+        "src": "/assets/products/white-board-samples.webp",
+        "alt": "White Composite Board Samples",
+        "caption": "A stack of light-coloured board samples showing their faces and edges."
       }
     ],
     "traits": [
@@ -789,8 +789,8 @@
       }
     ],
     "card": {
-      "image": "/assets/products/3layerboard2.jpg",
-      "hoverImage": "/assets/products/3layerboards(main).jpg",
+      "image": "/assets/products/white-board-interior.webp",
+      "hoverImage": "/assets/products/three-layer-multi-board-room.webp",
       "label": "Defenseply"
     }
   },
@@ -813,18 +813,18 @@
     "gallery": [
       {
         "src": "/assets/products/3layerwpcboard_main.webp",
-        "alt": "Defenseply 3 Layer WPC Board Studio Showcase",
-        "caption": "Stacked 3-layer WPC boards with walnut and teak outer layers on travertine pedestal."
+        "alt": "Three Staggered WPC Boards",
+        "caption": "An upright stack of pale-faced boards with tan edges."
       },
       {
-        "src": "/assets/products/3layerwpcboard2.jpg",
-        "alt": "3-Layer Architecture Diagram",
-        "caption": "Technical exploded view showing outer protective skins and dense composite core."
+        "src": "/assets/products/white-board-interior.webp",
+        "alt": "White Composite Board Edge",
+        "caption": "A standing composite board with its light-coloured edge in view."
       },
       {
-        "src": "/assets/products/3layerwpcboard_lifestyle.jpg",
-        "alt": "Heavy-Duty 3-Layer WPC Structural Profile",
-        "caption": "Dense wood polymer composite core flanked by weather-resistant, scratch-proof woodgrain armor layers."
+        "src": "/assets/products/wpc-wood-grain-samples.webp",
+        "alt": "Wood-grain Finish Samples",
+        "caption": "Stacked samples showing a range of warm wood-grain finishes."
       }
     ],
     "traits": [
@@ -901,8 +901,8 @@
       }
     ],
     "card": {
-      "image": "/assets/products/3layerwpcboard_main.webp",
-      "hoverImage": "/assets/products/3layerwpcboard2.jpg",
+      "image": "/assets/products/three-layer-wpc-room.webp",
+      "hoverImage": "/assets/products/white-board-interior.webp",
       "label": "Defenseply"
     }
   },
@@ -925,18 +925,18 @@
     "gallery": [
       {
         "src": "/assets/products/3layerwpccolourboard_main.webp",
-        "alt": "Defenseply 3 Layer WPC Colour Board Showcase",
-        "caption": "Designer color palette presentation showing petrol blue, sage, terracotta, and slate on concrete plinth."
+        "alt": "Six Coloured WPC Board Samples",
+        "caption": "Standing samples in orange, yellow, blue-grey, brown, plum and navy."
       },
       {
-        "src": "/assets/products/3layerwpccolourboard2.jpg",
-        "alt": "Layered Color Samples",
-        "caption": "Precision-milled composite sample boards illustrating layered edge construction."
+        "src": "/assets/products/colour-board-samples.webp",
+        "alt": "Layered Colour Samples",
+        "caption": "Coloured panels shown at an angle, with the pale edges visible."
       },
       {
         "src": "/assets/products/3layervpccolourboard(main).jpg",
-        "alt": "Curated Designer Multi-Layer Colour Boards",
-        "caption": "Comprehensive palette of co-extruded architectural finishes showcasing chamfered edges and internal core."
+        "alt": "Coloured WPC Board Edges",
+        "caption": "A closer view of the finish colours and thin panel edges."
       }
     ],
     "traits": [
@@ -1016,8 +1016,8 @@
       }
     ],
     "card": {
-      "image": "/assets/products/3layerwpccolourboard_main.webp",
-      "hoverImage": "/assets/products/3layerwpccolourboard2.jpg",
+      "image": "/assets/products/three-layer-colour-boards-room.webp",
+      "hoverImage": "/assets/products/colour-board-samples.webp",
       "label": "Defenseply"
     }
   },
@@ -1040,18 +1040,18 @@
     "gallery": [
       {
         "src": "/assets/products/3layermultiboard(main).jpg",
-        "alt": "Defenseply 3 Layer Multi Board Veneers",
-        "caption": "Multi-board architectural sample panels with engineered multi-layer edges."
+        "alt": "White Three-layer Multi Board",
+        "caption": "A white composite board photographed beside a staircase."
       },
       {
-        "src": "/assets/products/3layermultiboard2.jpg",
-        "alt": "Detailed Layer Cross-Section",
-        "caption": "Cross-section showing hard glossy co-extruded armor layers."
+        "src": "/assets/products/white-board-samples.webp",
+        "alt": "Stacked Composite Board Samples",
+        "caption": "An angled view of light-coloured sample boards."
       },
       {
         "src": "/assets/products/3layerWpcboards(main).jpg",
-        "alt": "Multi-Layer Composite Production Stack",
-        "caption": "Industrial calibrated stack of multi-layer cellular panels with durable protective surface."
+        "alt": "White-faced Boards with Tan Edges",
+        "caption": "Three staggered boards showing the faces and edges together."
       }
     ],
     "traits": [
@@ -1091,7 +1091,7 @@
       {
         "title": "Outdoor Architectural Furnishing",
         "description": "Garden furniture, balcony storage, and semi-open patio cabinetry resistant to sun and rain.",
-        "image": "/assets/products/wpc-composite-boards-inspection.webp"
+        "image": "/assets/about/mission/quality.webp"
       },
       {
         "title": "Luxury Modular Kitchens",
@@ -1128,8 +1128,8 @@
       }
     ],
     "card": {
-      "image": "/assets/products/3layermultiboard(main).jpg",
-      "hoverImage": "/assets/products/3layermultiboard2.jpg",
+      "image": "/assets/products/three-layer-multi-board-room.webp",
+      "hoverImage": "/assets/products/white-board-samples.webp",
       "label": "Defenseply"
     }
   }

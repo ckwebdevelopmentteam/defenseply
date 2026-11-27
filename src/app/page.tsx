@@ -17,30 +17,30 @@ export default function Home() {
         {/* 2. Industrial Heritage & Enterprise Vision */}
         <WhoWeAre />
 
+        {/* 3. New Section 1: Corporate Leadership & Strategic Backing (Board of Directors + AP Group & NGH Group) */}
+        <About />
+
         <div className="mx-auto w-full px-[38px] max-md:px-5 max-phone:px-5">
           <article>
-            {/* 3. New Section 1: Corporate Leadership & Strategic Backing (Board of Directors + AP Group & NGH Group) */}
-            <About />
-
             {/* 4. Our Products (Original product cards carousel) */}
             <Products />
-
-            {/* 5. New Section 2: Corporate Center of Excellence (Simplified Quality, Strength & Testing) */}
-            <InnovationTechnology />
-
-            {/* 6. Inspiration Gallery */}
-            {/* <InspirationGallery /> */}
-
-            {/* 7. Articles & Updates */}
-            <BlogSection />
-
-            {/* 8. Client Testimonials */}
-            <Testimonials />
-
-            {/* 9. Frequently Asked Questions */}
-            {/* <FAQ /> */}
           </article>
         </div>
+
+        {/* 5. New Section 2: Corporate Center of Excellence (Simplified Quality, Strength & Testing) */}
+        <InnovationTechnology />
+
+        {/* 7. Articles & Updates */}
+        <BlogSection />
+
+        {/* 8. Client Testimonials */}
+        <Testimonials />
+
+        {/* 6. Inspiration Gallery */}
+        {/* <InspirationGallery /> */}
+
+        {/* 9. Frequently Asked Questions */}
+        {/* <FAQ /> */}
       </main>
       <FloatingActions />
     </>

@@ -14,8 +14,8 @@ export function WhoWeAre() {
       className="relative w-full overflow-hidden bg-white"
     >
       {/* Top 3-Column Layout */}
-      <div className="mx-auto w-full px-[38px] max-md:px-5 max-phone:px-5 pt-12 sm:pt-16 lg:pt-20 pb-28 sm:pb-36 lg:pb-40">
-        <div className="grid grid-cols-1 lg:grid-cols-[1.18fr_1.15fr_1.08fr] gap-8 xl:gap-14 items-stretch">
+      <div className="w-full px-[5%] max-sm:px-[4%] pt-12 sm:pt-16 lg:pt-20 pb-28 sm:pb-36 lg:pb-40">
+        <div className="mx-auto max-w-[1600px] grid grid-cols-1 lg:grid-cols-[1.12fr_1.04fr_1.22fr] gap-8 xl:gap-10 items-stretch">
           {/* Column 1: Narrative & CTA Button */}
           <div className="flex flex-col justify-between pr-0 lg:pr-4 h-auto lg:h-full">
             <div>
