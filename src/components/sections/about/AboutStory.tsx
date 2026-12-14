@@ -1,9 +1,9 @@
 const storyFacts = [
   {
     number: "01",
-    value: "2 Acres",
-    label: "Industrial Site",
-    detail: "KINFRA Park, Kuttippuram",
+    value: "KINFRA Park",
+    label: "Manufacturing Base",
+    detail: "Kuttippuram, Kerala",
   },
   {
     number: "02",
@@ -52,7 +52,7 @@ export function AboutStory() {
           <div className="group relative flex min-h-[380px] sm:min-h-[440px] lg:min-h-[500px] w-full flex-col justify-between overflow-hidden rounded-[4px] border border-black/10 bg-[#181818]">
             <img
               src="/assets/about/apgroupimage1.png"
-              alt="DEFENSEPLY 2-acre industrial manufacturing facility at KINFRA Park, Kuttippuram"
+              alt="DEFENSEPLY manufacturing facility at KINFRA Park, Kuttippuram"
               loading="lazy"
               className="absolute inset-0 size-full object-cover object-center grayscale-[12%] contrast-[0.98] transition-transform duration-700 ease-out group-hover:scale-[1.02]"
             />
@@ -78,14 +78,6 @@ export function AboutStory() {
                     KINFRA Park · NH66 Corridor
                   </span>
                 </div>
-                <div className="text-right max-[520px]:text-left">
-                  <span className="block text-[9.5px] font-medium tracking-[0.22em] uppercase text-[#a3d9a5]">
-                    Industrial Scale
-                  </span>
-                  <span className="mt-0.5 block text-[12px] font-light tracking-[0.06em] uppercase text-white/95">
-                    2-Acre Infrastructure
-                  </span>
-                </div>
               </div>
             </div>
           </div>
@@ -104,9 +96,9 @@ export function AboutStory() {
                   Strategic Logistics & Reach
                 </span>
                 <p className="text-[14.5px] sm:text-[15px] leading-[1.75] text-[#555552]">
-                  Operating on a{" "}
+                  Located along{" "}
                   <strong className="font-medium text-[#1a1a1a]">
-                    2-acre industrial site along National Highway 66 (NH66)
+                    National Highway 66 (NH66)
                   </strong>
                   , our facility is engineered to support nationwide distribution and long-term expansion. Our strategic location along the Panvel–Kochi–Kanyakumari National Highway provides seamless raw material intake and product delivery connectivity across India.
                 </p>

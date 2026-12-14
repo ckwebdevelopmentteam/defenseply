@@ -1,9 +1,9 @@
 const facts = [
   {
-    value: "45,000 sq. ft.",
-    label: "Manufacturing Facility",
+    value: "Precision Extrusion",
+    label: "Manufacturing Technology",
     image: "/assets/about/apgroupimage1.png",
-    alt: "45,000 sq. ft. manufacturing facility",
+    alt: "Manufacturing facility",
   },
   {
     value: "WPC & PVC",
@@ -18,10 +18,10 @@ const facts = [
     alt: "KINFRA Industrial Park Kuttippuram Kerala facility",
   },
   {
-    value: "AP Group & NGH Group",
+    value: "AP Group & NH Group",
     label: "Strategic Backing",
     image: "/assets/who-we-are/ap-group-building.jpg",
-    alt: "Industrial infrastructure supporting the AP Group and NGH Group backing",
+    alt: "Industrial infrastructure supporting the AP Group and NH Group backing",
   },
 ];
 
@@ -53,9 +53,10 @@ export function AboutWho() {
               DEFENSEPLY INTERNATIONAL LLP
             </strong>{" "}
             is a new WPC manufacturing venture backed by the{" "}
-            <strong className="font-medium text-[#1a1a1a]">AP Group and NGH Group</strong>
+            <strong className="font-medium text-[#1a1a1a]">AP Group and NH Group</strong>
             , representing a strategic expansion into advanced composite
-            building materials. NGH Group brings 40 years of experience in architectural product manufacturing and distribution, primarily plywood.
+            building materials. AP Group has 35 years of experience across Asia,
+            Europe, and Africa. NH Group has 40 years of experience.
           </p>
 
           {/* Two-Column Editorial Company Description */}
@@ -75,11 +76,7 @@ export function AboutWho() {
               damage, termite degradation, and warping.
             </p>
             <p>
-              Headquartered at our{" "}
-              <strong className="font-medium text-[#1a1a1a]">
-                45,000 sq. ft. facility
-              </strong>{" "}
-              within{" "}
+              Headquartered at{" "}
               <strong className="font-medium text-[#1a1a1a]">
                 KINFRA Industrial Park, Kuttippuram, Kerala
               </strong>

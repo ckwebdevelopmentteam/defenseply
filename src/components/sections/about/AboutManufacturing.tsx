@@ -1,4 +1,4 @@
-import { facilityStats, travelConnections, gccExportPlan } from "@/data/business";
+import { travelConnections, gccExportPlan } from "@/data/business";
 
 export function AboutManufacturing() {
   return (
@@ -22,23 +22,7 @@ export function AboutManufacturing() {
           </p>
         </div>
 
-        {/* Stats grid */}
-        <div className="grid grid-cols-4 gap-px bg-white/10 border border-white/10 overflow-hidden rounded-[4px] max-[1024px]:grid-cols-2 max-[520px]:grid-cols-1">
-          {facilityStats.map((stat) => (
-            <div
-              key={stat.label}
-              className="flex flex-col justify-between bg-[#1c1c1e] px-7 py-8 max-[768px]:px-5 max-[768px]:py-6"
-            >
-              <span className="mb-3 block text-[clamp(18px,1.5vw,26px)] leading-[1.2] font-light text-white">
-                {stat.value}
-              </span>
-              <span className="text-[11px] font-medium tracking-[.1em] uppercase text-white/45">
-                {stat.label}
-              </span>
-            </div>
-          ))}
-        </div>
-        <div className="mt-12 grid gap-10 lg:grid-cols-[1.5fr_1fr]">
+        <div className="grid gap-10 lg:grid-cols-[1.5fr_1fr]">
           <div>
             <h3 className="mb-5 text-xl font-medium">Connections from Kuttippuram</h3>
             <dl className="grid gap-x-8 gap-y-4 sm:grid-cols-2">

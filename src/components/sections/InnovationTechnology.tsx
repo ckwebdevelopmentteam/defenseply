@@ -132,13 +132,13 @@ export function InnovationTechnology() {
           </span>
           <div>
             <div className="text-[clamp(30px,3.2vw,48px)] font-bold tracking-tight text-white leading-none font-sans">
-              110K+
+              Uniform Density
             </div>
             <p className="text-[12.5px] sm:text-[13.5px] font-semibold text-white mt-2 sm:mt-3 leading-snug font-sans">
-              Annual calibrated capacity
+              Precision extrusion
             </p>
             <p className="text-[11px] sm:text-[12px] text-white/85 font-sans mt-1.5 sm:mt-2 leading-[1.45] sm:leading-[1.55] font-light">
-              Automated extrusion line delivers uniform density, high screw-holding power, and continuous supply.
+              Automated extrusion produces boards with consistent thickness and high screw-holding power.
             </p>
           </div>
         </motion.div>
@@ -169,7 +169,7 @@ export function InnovationTechnology() {
       <div className="mt-10 sm:mt-12 pt-6 border-t border-black/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         {/* Left Certification Strip */}
         <p className="text-[11.5px] sm:text-[12px] text-[#6E685E] font-mono tracking-[0.04em]">
-          Certified: ISO 9001:2015 · ISO 14001:2015 · ISO 45001:2018 · 100% Lead-Free &amp; Recyclable
+          Certified: ISO 9001:2015 · ISO 14001:2015 · ISO 45001:2018 · Lead-Free
         </p>
 
         {/* Right Our Story Button going to /about */}

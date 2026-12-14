@@ -12,7 +12,6 @@ const esgPillars = [
     items: [
       "100% Lead-Free Calcium-Zinc polymer formulations.",
       "Zero hazardous emissions and eco-conscious closed resource loops.",
-      "100% recyclable composite matrix eliminating timber deforestation.",
       "Energy-efficient automated extrusion reducing carbon intensity.",
     ],
   },

@@ -55,9 +55,9 @@ export function ApplicationMaterials({
                     className="aspect-[16/10] w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none"
                   />
                 </div>
-                {product.specs?.thickness && (
+                {(product.specs?.dimensions ?? product.specs?.thickness) && (
                   <p className="mt-3 text-[11px] font-mono uppercase tracking-wider text-muted">
-                    Available: {product.specs.thickness}
+                    Available: {product.specs.dimensions ?? product.specs.thickness}
                   </p>
                 )}
               </div>

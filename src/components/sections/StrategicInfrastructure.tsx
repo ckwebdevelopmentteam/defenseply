@@ -15,7 +15,7 @@ const transitHubs = travelConnections.map((connection) => ({
 const infrastructurePillars = [
   {
     icon: Building2,
-    stat: "45,000 Sq. Ft.",
+    stat: "Precision Extrusion",
     label: "Advanced Extrusion Facility",
     description: "State-of-the-art multi-line automated polymer compounding and calibrated board extrusion.",
   },
@@ -29,7 +29,7 @@ const infrastructurePillars = [
     icon: ShieldCheck,
     stat: "Government-Backed",
     label: "KINFRA Industrial Park Ecosystem",
-    description: "Institutional zoning, statutory environmental clearances, and rapid multi-acre scalability.",
+    description: "Institutional zoning and statutory environmental clearances.",
   },
 ];
 

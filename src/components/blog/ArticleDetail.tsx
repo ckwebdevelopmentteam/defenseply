@@ -73,7 +73,7 @@ export function ArticleDetail({
 
       {/* HTML Content */}
       <div
-        className="prose prose-neutral max-w-none text-base leading-[1.8] font-normal text-[#333] space-y-4 font-sans [&_h3]:pt-4 [&_h3]:text-xl [&_h3]:font-medium [&_h3]:leading-snug"
+        className="prose prose-neutral max-w-none text-base leading-[1.8] font-normal text-[#333] space-y-4 font-sans [&_h3]:pt-4 [&_h3]:text-xl [&_h3]:font-medium [&_h3]:leading-snug [&_a]:text-[#1c3f21] [&_a]:underline"
         dangerouslySetInnerHTML={{ __html: article.content }}
       />
 

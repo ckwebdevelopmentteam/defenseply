@@ -17,10 +17,10 @@ export function FAQ({ items = faqData }: { items?: typeof faqData }) {
     <section
       data-section="faq"
       id="faq"
-      className="mb-30 max-md:mb-16 max-phone:mb-12"
+      className="w-full px-[5%] max-sm:px-[4%] mb-30 max-md:mb-16 max-phone:mb-12"
       aria-label="Frequently Asked Questions"
     >
-      <div className="grid grid-cols-[1fr_1.4fr] items-start gap-14 max-desktop:grid-cols-1 max-desktop:gap-8 max-phone:gap-3">
+      <div className="mx-auto grid w-full max-w-[1600px] grid-cols-[1fr_1.4fr] items-start gap-14 max-desktop:grid-cols-1 max-desktop:gap-8 max-phone:gap-3">
         {/* Left Column: Heading & Support Callout */}
         <div className="flex flex-col justify-between h-full">
           <div className="flex flex-col items-start max-phone:items-center max-phone:text-center">
@@ -29,7 +29,7 @@ export function FAQ({ items = faqData }: { items?: typeof faqData }) {
             </h2>
             <p className="max-w-[460px] text-base font-light leading-relaxed text-[#55534e] text-left max-phone:text-center mx-0 max-phone:mx-auto mb-8 max-phone:mb-3">
               Everything you need to know about specifying, machining, and
-              installing Defenseply cellular composite boards and profiles.
+              installing our cellular composite boards and profiles.
             </p>
           </div>
 

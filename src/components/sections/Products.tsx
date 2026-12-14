@@ -2,6 +2,7 @@
 
 import { ArrowRight } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 import { productCards } from "@/data/products";
 import { Carousel, Arrow } from "@/components/ui/Carousel";
 
@@ -29,7 +30,7 @@ export function Products({
     <section
       id="products"
       data-section="products"
-      className="page-bleed relative mb-30 max-md:mb-16 max-phone:mb-12 overflow-hidden border-y border-black/8 bg-[#f5f3ee] px-[38px] pt-12 pb-14 max-phone:px-5 max-phone:pt-8 max-phone:pb-10 max-md:px-5"
+      className="page-bleed relative mb-30 max-md:mb-16 max-phone:mb-12 overflow-hidden border-b border-black/8 bg-[#f5f3ee] px-[38px] pt-12 pb-14 max-phone:px-5 max-phone:pt-8 max-phone:pb-10 max-md:px-5"
       aria-label="Our Products"
     >
       {/* Background Texture Image Layer */}
@@ -53,10 +54,10 @@ export function Products({
 
       {/* Centered Heading with Description */}
       <div className="relative z-10 mx-auto mb-10 flex max-w-[840px] flex-col items-center text-center max-phone:mb-6">
-        <h2 className="text-display font-semibold uppercase antialiased tracking-tight text-ink mb-3 max-phone:mb-2 text-center">
+        <h2 className="text-[clamp(32px,2.2vw,40px)] leading-[1.12] font-semibold uppercase antialiased tracking-tight text-ink mb-3 max-phone:mb-2 text-center">
           Our Products
         </h2>
-        <p className="max-w-[700px] text-fluid font-light leading-[1.6] text-[#55534e] text-center mx-auto max-sm:text-[13.5px] max-sm:leading-[1.35] max-phone:text-[13px] max-phone:leading-[1.35] max-phone:max-w-[340px]">
+        <p className="max-w-[780px] text-[clamp(18px,1.16vw,34px)] max-lg:text-[clamp(18px,2.2vw,34px)] font-light leading-[1.6] text-[#55534e] text-center mx-auto max-sm:text-[15px] max-sm:leading-[1.35] max-phone:text-[14px] max-phone:leading-[1.35] max-phone:max-w-[340px]">
           Calibrated cellular composite boards, moisture-resistant formulations, and precision-moulded architectural profiles engineered for dimensional stability in demanding interior and commercial applications.
         </p>
       </div>
@@ -179,6 +180,16 @@ export function Products({
           );
         })}
       </Carousel>
+
+      <div className="relative z-10 mt-8 flex justify-center sm:mt-10">
+        <Link
+          href="/products/"
+          className="inline-flex min-h-12 items-center gap-3 rounded-sm bg-[#1c3f21] px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-[#15321b] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1c3f21]"
+        >
+          Explore Products
+          <ArrowRight size={16} aria-hidden="true" />
+        </Link>
+      </div>
     </section>
   );
 }

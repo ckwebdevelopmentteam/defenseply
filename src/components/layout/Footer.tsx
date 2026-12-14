@@ -169,10 +169,6 @@ export function Footer() {
               OUR BACKING PARTNERS
             </h4>
 
-            <p className="text-[11px] sm:text-[11.5px] text-white/55 leading-relaxed mb-3.5">
-              Backed by AP Group and NGH Group. NGH Group brings 40 years of experience in architectural product manufacturing and distribution, primarily plywood.
-            </p>
-
             {/* Badges / Entity buttons matching reference */}
             <div className="w-full flex flex-col gap-2">
               <div className="grid grid-cols-2 gap-2">
@@ -180,7 +176,7 @@ export function Footer() {
                   AP Group
                 </div>
                 <div className="py-1.5 px-3 rounded-[3px] border border-white/15 bg-white/[0.02] text-center text-[11.5px] font-medium text-white/80 hover:text-white hover:border-white/30 transition-colors cursor-default">
-                  NGH Group
+                  NH Group
                 </div>
               </div>
 

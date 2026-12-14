@@ -14,7 +14,8 @@ export interface ProductDetail {
   }[];
   traits: string[];
   specs: {
-    thickness: string;
+    thickness?: string;
+    dimensions?: string;
     density: string;
     standardSize: string;
     finishes: string[];
