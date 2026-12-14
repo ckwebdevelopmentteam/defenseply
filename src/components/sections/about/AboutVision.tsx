@@ -62,7 +62,7 @@ export function AboutVision() {
       )}
 
       {/* Foreground Content in Normal Document Flow */}
-      <div className="relative z-10 w-full max-w-[1680px] mx-auto px-[20px] md:px-[36px] min-[1200px]:px-[64px] box-border flex flex-col items-center text-center">
+      <div className="reveal-on-scroll relative z-10 w-full max-w-[1680px] mx-auto px-[20px] md:px-[36px] min-[1200px]:px-[64px] box-border flex flex-col items-center text-center">
         {/* 1. Eyebrow */}
         <p className="text-[12px] font-medium tracking-[0.18em] leading-[1.5] text-[#D1D3CC] uppercase">
           {data.vision.label}

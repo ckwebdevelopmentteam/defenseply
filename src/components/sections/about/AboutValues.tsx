@@ -29,7 +29,7 @@ export function AboutValues() {
       className="w-full bg-[#f4f3ef] px-[5%] max-sm:px-[4%] py-24 max-[768px]:py-16"
     >
       <div className="mx-auto w-full max-w-[1600px]">
-        <div className="mb-12 flex items-end justify-between gap-6 max-[768px]:flex-col max-[768px]:items-start max-[768px]:gap-4">
+        <div className="reveal-on-scroll mb-12 flex items-end justify-between gap-6 max-[768px]:flex-col max-[768px]:items-start max-[768px]:gap-4">
           <div>
             <p className="mb-4 text-[10px] font-medium tracking-[.22em] uppercase text-[#979793]">
               Core Values
@@ -40,7 +40,7 @@ export function AboutValues() {
           </div>
         </div>
 
-        <div className="grid grid-cols-4 gap-5 max-[1024px]:grid-cols-2 max-[520px]:grid-cols-1">
+        <div className="reveal-on-scroll grid grid-cols-4 gap-5 max-[1024px]:grid-cols-2 max-[520px]:grid-cols-1">
           {values.map((value, i) => (
             <article
               key={value.title}

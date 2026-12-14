@@ -34,7 +34,7 @@ export function AboutStory() {
     >
       <div className="mx-auto w-full max-w-[1600px]">
         {/* Header: Left-aligned editorial title and headline */}
-        <div className="mb-12 lg:mb-16 flex w-full max-w-[1020px] flex-col gap-3.5 sm:gap-5 text-left items-start max-[768px]:mb-10 max-phone:mb-8">
+        <div className="reveal-on-scroll mb-12 lg:mb-16 flex w-full max-w-[1020px] flex-col gap-3.5 sm:gap-5 text-left items-start max-[768px]:mb-10 max-phone:mb-8">
           <div className="flex items-center gap-2.5">
             <span className="h-px w-5 bg-[#1c3f21]" aria-hidden="true" />
             <p className="text-fluid text-left">
@@ -47,7 +47,7 @@ export function AboutStory() {
         </div>
 
         {/* Two-Column Editorial Layout: Image / Facility Visual + Structured Narrative */}
-        <div className="grid grid-cols-[1.08fr_1fr] items-stretch gap-12 lg:gap-16 max-[960px]:grid-cols-1 max-[960px]:gap-10">
+        <div className="reveal-on-scroll grid grid-cols-[1.08fr_1fr] items-stretch gap-12 lg:gap-16 max-[960px]:grid-cols-1 max-[960px]:gap-10">
           {/* Left: Architectural Media Feature with Integrated Metadata */}
           <div className="group relative flex min-h-[380px] sm:min-h-[440px] lg:min-h-[500px] w-full flex-col justify-between overflow-hidden rounded-[4px] border border-black/10 bg-[#181818]">
             <img
@@ -129,7 +129,7 @@ export function AboutStory() {
         </div>
 
         {/* Four Story Markers / Facts — Integrated Editorial Information Strip */}
-        <div className="mt-14 lg:mt-18 border-t border-black/10 pt-10 lg:pt-12">
+        <div className="reveal-on-scroll mt-14 lg:mt-18 border-t border-black/10 pt-10 lg:pt-12">
           <div className="grid grid-cols-4 gap-6 lg:gap-8 max-[1024px]:grid-cols-2 max-[520px]:grid-cols-1">
             {storyFacts.map((fact) => (
               <div

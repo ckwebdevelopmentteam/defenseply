@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ScrollReveal } from "@/components/ui/ScrollReveal";
 import { AboutHero } from "@/components/sections/about/AboutHero";
 import { AboutWho } from "@/components/sections/about/AboutWho";
 import { About } from "@/components/sections/About";
@@ -18,8 +19,9 @@ export default function AboutPage() {
   return (
     <main
       id="main-content"
-      className="overflow-x-clip"
+      className="about-page overflow-x-clip"
     >
+      <ScrollReveal />
       <AboutHero />
       <AboutWho />
       <AboutStory />

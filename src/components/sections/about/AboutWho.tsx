@@ -34,7 +34,7 @@ export function AboutWho() {
     >
       <div className="mx-auto w-full max-w-[1600px]">
         {/* Header: Centered on desktop, left-aligned on mobile */}
-        <div className="mx-auto mb-14 flex w-full max-w-[920px] flex-col gap-4 sm:gap-[25px] px-2.5 text-center max-[768px]:mb-10 max-phone:mb-8 max-phone:items-start max-phone:text-left max-phone:px-0 max-phone:max-w-full sm:items-center sm:text-center">
+        <div className="reveal-on-scroll mx-auto mb-14 flex w-full max-w-[920px] flex-col gap-4 sm:gap-[25px] px-2.5 text-center max-[768px]:mb-10 max-phone:mb-8 max-phone:items-start max-phone:text-left max-phone:px-0 max-phone:max-w-full sm:items-center sm:text-center">
           <p className="text-fluid text-center max-phone:text-left">
             Who We Are
           </p>
@@ -46,7 +46,7 @@ export function AboutWho() {
         </div>
 
         {/* Editorial Description Block (900-1050px, Centered Container, Left-Aligned Text) */}
-        <div className="mx-auto mb-16 lg:mb-20 max-w-[1000px] text-left max-[768px]:mb-12">
+        <div className="reveal-on-scroll mx-auto mb-16 lg:mb-20 max-w-[1000px] text-left max-[768px]:mb-12">
           {/* Lead Introductory Statement */}
           <p className="mb-8 text-[17.5px] leading-[1.68] font-normal text-[#242423] sm:text-[18.5px] max-[768px]:mb-6">
             <strong className="font-medium text-[#1a1a1a]">
@@ -88,7 +88,7 @@ export function AboutWho() {
         </div>
 
         {/* Architectural Specification Panels in 1 Horizontal Row */}
-        <div className="grid grid-cols-4 gap-4 lg:gap-5 max-[1024px]:grid-cols-2 max-[520px]:grid-cols-1">
+        <div className="reveal-on-scroll grid grid-cols-4 gap-4 lg:gap-5 max-[1024px]:grid-cols-2 max-[520px]:grid-cols-1">
           {facts.map((fact) => (
             <div
               key={fact.label}

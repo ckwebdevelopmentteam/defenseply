@@ -11,7 +11,7 @@ export function AboutManufacturing() {
         <p className="mb-4 text-[10px] font-medium tracking-[.22em] uppercase text-white/50">
           Manufacturing Infrastructure
         </p>
-        <div className="mb-14 grid grid-cols-[1fr_1fr] items-end gap-10 max-[768px]:grid-cols-1 max-[768px]:gap-6 max-[768px]:mb-10">
+        <div className="reveal-on-scroll mb-14 grid grid-cols-[1fr_1fr] items-end gap-10 max-[768px]:grid-cols-1 max-[768px]:gap-6 max-[768px]:mb-10">
           <h2 className="text-[clamp(28px,2.5vw,44px)] leading-[1.14] font-light uppercase text-white">
             Built to Scale. Engineered to Perform.
           </h2>
@@ -22,7 +22,7 @@ export function AboutManufacturing() {
           </p>
         </div>
 
-        <div className="grid gap-10 lg:grid-cols-[1.5fr_1fr]">
+        <div className="reveal-on-scroll grid gap-10 lg:grid-cols-[1.5fr_1fr]">
           <div>
             <h3 className="mb-5 text-xl font-medium">Connections from Kuttippuram</h3>
             <dl className="grid gap-x-8 gap-y-4 sm:grid-cols-2">
