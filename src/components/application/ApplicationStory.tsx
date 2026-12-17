@@ -41,7 +41,7 @@ export function ApplicationStory({
           <p className="mb-3 text-xs tracking-[.2em] uppercase text-muted font-medium">
             Materials meet possibility
           </p>
-          <h2 className="text-[clamp(26px,2.6vw,42px)] leading-[1.18] font-light text-ink tracking-tight uppercase">
+          <h2 className="text-[clamp(26px,2.6vw,42px)] leading-[1.18] text-ink tracking-tight font-sans font-semibold">
             {application.storyTitle}
           </h2>
           <p className="mt-5 text-base font-light leading-relaxed text-ink/85">
@@ -70,7 +70,7 @@ export function ApplicationStory({
                   <div className="mb-3 flex size-8 items-center justify-center rounded-xs bg-ink/5 text-ink transition-colors group-hover:bg-ink group-hover:text-white">
                     <Icon className="size-4" strokeWidth={1.8} />
                   </div>
-                  <h3 className="text-sm font-normal text-ink tracking-tight">
+                  <h3 className="text-sm text-ink tracking-tight font-sans font-semibold">
                     {pillar.title}
                   </h3>
                   <p className="mt-1.5 text-xs font-light leading-relaxed text-muted">

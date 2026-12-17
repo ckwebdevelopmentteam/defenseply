@@ -74,7 +74,7 @@ const HoverRevealCards: React.FC<HoverRevealCardsProps> = ({
             <p className="text-xs font-light uppercase tracking-widest opacity-80">
               {item.subtitle}
             </p>
-            <h3 className="mt-1 text-xl font-semibold leading-snug tracking-wide text-white">
+            <h3 className="mt-1 text-xl font-semibold leading-snug text-white font-sans tracking-tight">
               {item.title}
             </h3>
             {item.description && (

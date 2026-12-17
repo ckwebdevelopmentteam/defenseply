@@ -62,7 +62,7 @@ export function ApplicationMaterials({
                 )}
               </div>
               <div className="mt-4 flex items-center justify-between gap-4 border-t border-line/60 pt-3.5">
-                <h3 className="text-base font-normal uppercase tracking-tight text-ink group-hover:text-black">
+                <h3 className="text-base tracking-tight text-ink group-hover:text-black font-sans font-semibold">
                   {product.title}
                 </h3>
                 <ArrowIcon />

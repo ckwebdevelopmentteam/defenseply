@@ -32,7 +32,7 @@ export function ApplicationCard({
 
       {/* Content positioned at the bottom of the image card */}
       <div className="relative z-10 mt-auto flex flex-col p-5 md:p-6 text-white">
-        <h3 className="text-xl md:text-[22px] font-bold text-white tracking-tight leading-snug drop-shadow-sm">
+        <h3 className="text-xl md:text-[22px] text-white tracking-tight leading-snug drop-shadow-sm font-sans font-semibold">
           {image.title}
         </h3>
 

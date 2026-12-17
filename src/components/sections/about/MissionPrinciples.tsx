@@ -31,7 +31,7 @@ function MissionIntro({ mode }: { mode: "pinned" | "normal" }) {
       >
         <h3
           id="mission-statement-heading"
-          className={`font-light leading-[1.08] tracking-[-0.02em] text-[#252725] uppercase ${
+          className={`font-sans font-semibold leading-[1.08] tracking-tight text-[#252725] ${
             isPinned
               ? "text-[clamp(32px,2.5vw,46px)]"
               : "text-[clamp(30px,8vw,38px)] md:text-[40px] min-[1100px]:text-[clamp(32px,2.5vw,46px)]"
@@ -316,7 +316,7 @@ export function MissionPrinciples({
                         </div>
 
                         {/* Heading */}
-                        <h4 className="mt-[20px] text-[clamp(34px,3vw,50px)] font-light leading-[1.08] tracking-[-0.025em] text-[#252725]">
+                        <h4 className="mt-[20px] text-[clamp(34px,3vw,50px)] leading-[1.08] text-[#252725] font-sans font-semibold tracking-tight">
                           <span className="block">{item.headingLines[0]}</span>
                           <span className="block">{item.headingLines[1]}</span>
                         </h4>
@@ -438,7 +438,7 @@ export function MissionPrinciples({
                   </div>
 
                   {/* Heading */}
-                  <h4 className="mt-[24px] text-[32px] md:text-[38px] font-light leading-[1.08] tracking-[-0.025em] text-[#252725]">
+                  <h4 className="mt-[24px] text-[32px] md:text-[38px] leading-[1.08] text-[#252725] font-sans font-semibold tracking-tight">
                     <span className="block">{item.headingLines[0]}</span>
                     <span className="block">{item.headingLines[1]}</span>
                   </h4>

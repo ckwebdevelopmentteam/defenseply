@@ -5,7 +5,7 @@ const values = [
       "Committed to preserving forest timber resources, lower carbon footprints, and recyclable composite product lifecycles.",
   },
   {
-    title: "Precision & Quality",
+    title: "Precision & quality",
     description:
       "Rigorous quality control at every stage of extrusion, blending, and surface finishing.",
   },
@@ -15,7 +15,7 @@ const values = [
       "Transparent commercial practices, reliable delivery, and long-term partnerships with dealers and clients.",
   },
   {
-    title: "Customer-Centric Innovation",
+    title: "Customer-centric innovation",
     description:
       "Developing continuous solutions tailored to modern architectural demands, custom textures, and precise specifications.",
   },
@@ -34,8 +34,8 @@ export function AboutValues() {
             <p className="mb-4 text-[10px] font-medium tracking-[.22em] uppercase text-[#979793]">
               Core Values
             </p>
-            <h2 className="text-[clamp(28px,2.5vw,44px)] leading-[1.14] font-light uppercase text-[#1a1a1a]">
-              What We Stand For
+            <h2 className="text-[clamp(28px,2.5vw,44px)] leading-[1.14] text-[#1a1a1a] font-sans font-semibold tracking-tight">
+              What we stand for
             </h2>
           </div>
         </div>
@@ -50,7 +50,7 @@ export function AboutValues() {
               <span className="mb-6 block text-[10px] font-medium tracking-[.2em] uppercase text-[#979793]">
                 0{i + 1}
               </span>
-              <h3 className="mb-4 text-[13px] font-medium uppercase tracking-[.05em] text-[#1a1a1a]">
+              <h3 className="mb-4 text-[13px] text-[#1a1a1a] font-sans font-semibold tracking-tight">
                 {value.title}
               </h3>
               <p className="mt-auto text-[13px] leading-[1.7] text-[#666]">

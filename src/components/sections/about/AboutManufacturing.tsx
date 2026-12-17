@@ -12,8 +12,8 @@ export function AboutManufacturing() {
           Manufacturing Infrastructure
         </p>
         <div className="reveal-on-scroll mb-14 grid grid-cols-[1fr_1fr] items-end gap-10 max-[768px]:grid-cols-1 max-[768px]:gap-6 max-[768px]:mb-10">
-          <h2 className="text-[clamp(28px,2.5vw,44px)] leading-[1.14] font-light uppercase text-white">
-            Built to Scale. Engineered to Perform.
+          <h2 className="text-[clamp(28px,2.5vw,44px)] leading-[1.14] text-white font-sans font-semibold tracking-tight">
+            Built to scale. Engineered to perform.
           </h2>
           <p className="text-[15px] leading-[1.7] text-white/60 max-[768px]:max-w-none">
             Our plant at KINFRA Industrial Park,
@@ -24,7 +24,7 @@ export function AboutManufacturing() {
 
         <div className="reveal-on-scroll grid gap-10 lg:grid-cols-[1.5fr_1fr]">
           <div>
-            <h3 className="mb-5 text-xl font-medium">Connections from Kuttippuram</h3>
+            <h3 className="mb-5 text-xl font-sans font-semibold tracking-tight">Connections from Kuttippuram</h3>
             <dl className="grid gap-x-8 gap-y-4 sm:grid-cols-2">
               {travelConnections.map((connection) => (
                 <div key={connection.destination} className="border-t border-white/15 pt-4">
@@ -38,7 +38,7 @@ export function AboutManufacturing() {
             <p className="mt-5 text-sm text-white/60">Travel times are approximate and vary with route and traffic.</p>
           </div>
           <div id="gcc-export-plans" className="rounded border border-white/15 p-6">
-            <h3 className="mb-3 text-xl font-medium">GCC export plans</h3>
+            <h3 className="mb-3 text-xl font-sans font-semibold tracking-tight">GCC export plans</h3>
             <p className="text-base leading-relaxed text-white/75">{gccExportPlan}</p>
           </div>
         </div>

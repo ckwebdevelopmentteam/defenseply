@@ -62,7 +62,7 @@ export function ProductSpecifications({ product }: { product: ProductDetail }) {
   return (
     <ProductSection aria-label="Technical Specifications">
       <ProductSectionHeading eyebrow="Technical Parameters">
-        Fits Into Your Vision
+        Fits into your vision
       </ProductSectionHeading>
 
       <div className="bg-white border border-[#ebe8e2] rounded overflow-hidden shadow-[0_4px_20px_rgba(0,0,0,0.02)] reveal-on-scroll">

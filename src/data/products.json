@@ -123,19 +123,14 @@
     ],
     "gallery": [
       {
-        "src": "/assets/products/colour-board-samples.webp",
-        "alt": "Pre-coloured Board Samples",
-        "caption": "Standing board samples in white, red, navy and grey."
+        "src": "/assets/products/three-layer-colour-boards-room.webp",
+        "alt": "Six PVC Colour Board samples",
+        "caption": "Standing samples in orange, yellow, blue-grey, brown, plum and navy."
       },
       {
         "src": "/assets/products/neutral-board-swatches.webp",
         "alt": "Neutral Panel Swatches",
         "caption": "A fan of light and dark panel finish samples."
-      },
-      {
-        "src": "/assets/products/colour-board-samples.webp",
-        "alt": "Standing Colour Samples",
-        "caption": "A row of colour samples with their edges in view."
       }
     ],
     "traits": [
@@ -212,7 +207,7 @@
       }
     ],
     "card": {
-      "image": "/assets/products/colour-board-samples.webp",
+      "image": "/assets/products/three-layer-colour-boards-room.webp",
       "hoverImage": "/assets/products/neutral-board-swatches.webp",
       "label": "Defenseply"
     }
@@ -868,19 +863,9 @@
     ],
     "gallery": [
       {
-        "src": "/assets/products/3layerwpccolourboard_main.webp",
-        "alt": "Six Coloured WPC Board Samples",
-        "caption": "Standing samples in orange, yellow, blue-grey, brown, plum and navy."
-      },
-      {
         "src": "/assets/products/colour-board-samples.webp",
-        "alt": "Layered Colour Samples",
-        "caption": "Coloured panels shown at an angle, with the pale edges visible."
-      },
-      {
-        "src": "/assets/products/3layervpccolourboard(main).jpg",
-        "alt": "Coloured WPC Board Edges",
-        "caption": "A closer view of the finish colours and thin panel edges."
+        "alt": "3 Layer WPC Colour Board samples with pale cores",
+        "caption": "Coloured faces and pale board edges shown at an angle."
       }
     ],
     "traits": [
@@ -954,8 +939,7 @@
       }
     ],
     "card": {
-      "image": "/assets/products/three-layer-colour-boards-room.webp",
-      "hoverImage": "/assets/products/colour-board-samples.webp",
+      "image": "/assets/products/colour-board-samples.webp",
       "label": "Defenseply"
     }
   }

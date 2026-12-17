@@ -41,8 +41,8 @@ export function AboutStory() {
               Our Story
             </p>
           </div>
-          <h2 className="max-w-[1020px] text-left text-[clamp(28px,2.8vw,46px)] font-light leading-[1.12] tracking-[-0.02em] uppercase text-[#1a1a1a]">
-            Founded to Meet the Accelerating Demand for Sustainable Construction Alternatives
+          <h2 className="max-w-[1020px] text-left text-[clamp(28px,2.8vw,46px)] leading-[1.12] text-[#1a1a1a] font-sans font-semibold tracking-tight">
+            Founded to meet the accelerating demand for sustainable construction alternatives
           </h2>
         </div>
 

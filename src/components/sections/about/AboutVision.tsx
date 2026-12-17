@@ -71,13 +71,13 @@ export function AboutVision() {
         {/* 2. Main Statement */}
         <h3
           id="vision-statement-heading"
-          className="mt-[24px] md:mt-[32px] text-[clamp(32px,8.8vw,44px)] md:text-[48px] min-[1200px]:text-[clamp(48px,4.3vw,72px)] font-light leading-[1.08] tracking-[-0.025em] text-[#F5F4EF] max-w-[1180px] mx-auto [text-wrap:balance] uppercase"
+          className="mt-[24px] md:mt-[32px] text-[clamp(32px,8.8vw,44px)] md:text-[48px] min-[1200px]:text-[clamp(48px,4.3vw,72px)] leading-[1.08] text-[#F5F4EF] max-w-[1180px] mx-auto [text-wrap:balance] font-sans font-semibold tracking-tight"
         >
           <span className="block">{data.vision.headingLines[0]}</span>
           <span className="block">
-            BETTER POSSIBILITIES{" "}
+            Better possibilities{" "}
             <span className="underline decoration-1 underline-offset-[0.13em] decoration-[#F5F4EF]/65">
-              TOMORROW.
+              tomorrow.
             </span>
           </span>
         </h3>

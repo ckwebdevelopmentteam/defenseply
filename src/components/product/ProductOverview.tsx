@@ -29,7 +29,7 @@ export function ProductOverview({ product }: { product: ProductDetail }) {
         <span className="text-[11px] tracking-[2px] uppercase text-[#8c827a] mb-2 font-medium font-sans">
           {product.category}
         </span>
-        <h1 className="text-[clamp(28px,3.2vw,44px)] leading-[1.12] font-light tracking-[1px] uppercase text-[#1a1a1a] m-0 mb-4 font-sans max-sm:text-[clamp(20px,5.5vw,30px)] max-sm:tracking-[0.5px] max-sm:mb-3 max-[390px]:text-[19px]">
+        <h1 className="text-[clamp(28px,3.2vw,44px)] leading-[1.12] text-[#1a1a1a] m-0 mb-4 font-sans max-sm:text-[clamp(20px,5.5vw,30px)] max-sm:mb-3 max-[390px]:text-[19px] font-semibold tracking-tight">
           {product.title}
         </h1>
         <p className="text-base leading-[1.6] text-[#4a4846] mb-6 font-normal max-sm:text-sm max-sm:mb-4">
@@ -65,8 +65,8 @@ export function ProductOverview({ product }: { product: ProductDetail }) {
 
         {/* Key Traits Checklist */}
         <div className="mb-8 max-sm:mb-[22px]">
-          <h2 className="text-[13px] uppercase tracking-[1.5px] font-semibold mb-3 text-[#1a1a1a] font-sans">
-            Key Performance Highlights
+          <h2 className="text-[13px] font-semibold mb-3 text-[#1a1a1a] font-sans tracking-tight">
+            Key performance highlights
           </h2>
           <ul className="list-none p-0 m-0 flex flex-col gap-2.5">
             {product.traits.map((trait, idx) => (

@@ -9,7 +9,7 @@ export function RelatedProducts({
   return (
     <ApplicationMaterials
       products={relatedProducts}
-      title="Explore Related Surfaces"
+      title="Explore related surfaces"
       description="Discover complementary composite grades, moisture-resistant boards, and specialized profiles engineered for seamless architectural coordination."
     />
   );

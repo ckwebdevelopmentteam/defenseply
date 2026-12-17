@@ -51,7 +51,7 @@ export function ArticleCard({
               {subtitle}
             </span>
           )}
-          <h4 className="text-[17px] font-sans font-medium uppercase leading-snug text-white line-clamp-2">
+          <h4 className="text-[17px] font-sans leading-snug text-white line-clamp-2 font-semibold tracking-tight">
             {article.title}
           </h4>
         </div>
@@ -65,7 +65,7 @@ export function ArticleCard({
                   {subtitle}
                 </span>
               )}
-              <h4 className="text-[17px] font-sans font-semibold leading-snug uppercase text-white line-clamp-2">
+              <h4 className="text-[17px] font-sans font-semibold leading-snug text-white line-clamp-2 tracking-tight">
                 {article.title}
               </h4>
             </div>

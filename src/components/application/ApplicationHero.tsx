@@ -29,7 +29,7 @@ export function ApplicationHero({ application }: { application: Application }) {
           <p className="mb-4 text-xs tracking-[.18em] uppercase">
             Defenseply / Applications
           </p>
-          <h1 className="text-[clamp(48px,7vw,112px)] leading-none font-light uppercase">
+          <h1 className="text-[clamp(40px,6vw,64px)] leading-none font-sans font-semibold tracking-tight">
             {application.title}
           </h1>
           <p className="mt-5 max-w-xl text-[clamp(18px,2vw,28px)] font-light">

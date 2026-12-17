@@ -62,7 +62,7 @@ export default function ProductsPage() {
               <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.24em] text-[#55ba6a]">
                 Defenseply Architectural Composites Catalog
               </p>
-              <h1 className="text-[clamp(30px,3.6vw,52px)] font-light tracking-tight text-white leading-[1.12]">
+              <h1 className="text-[clamp(30px,3.6vw,52px)] tracking-tight text-white leading-[1.12] font-sans font-semibold">
                 Engineered for enduring performance, crafted for architectural perfection.
               </h1>
               <p className="mt-6 text-base md:text-lg leading-relaxed text-white/80 font-normal">
@@ -182,7 +182,7 @@ export default function ProductsPage() {
                     } lg:col-span-5`}
                   >
                     <div className="min-w-0">
-                      <h2 className="text-2xl sm:text-4xl lg:text-[clamp(38px,3.5vw,56px)] font-extralight uppercase tracking-[0.03em] text-neutral-900 leading-[1.1] break-words">
+                      <h2 className="text-2xl sm:text-4xl lg:text-[clamp(38px,3.5vw,56px)] text-neutral-900 leading-[1.1] break-words font-sans font-semibold tracking-tight">
                         {product.title}
                       </h2>
 
@@ -289,7 +289,7 @@ export default function ProductsPage() {
               <p className="mb-2 sm:mb-3 text-[10px] sm:text-[11px] uppercase tracking-[0.2em] sm:tracking-[0.22em] text-[#1c3f21] font-semibold">
                 Technical Consultation & Custom Fabrication
               </p>
-              <h2 className="text-2xl sm:text-3xl md:text-4xl font-light tracking-tight text-neutral-900 leading-snug">
+              <h2 className="text-2xl sm:text-3xl md:text-4xl tracking-tight text-neutral-900 leading-snug font-sans font-semibold">
                 Need custom board thicknesses, densities, or volume procurement?
               </h2>
               <p className="mt-3 sm:mt-4 text-xs sm:text-sm md:text-base leading-relaxed text-neutral-600 font-light">

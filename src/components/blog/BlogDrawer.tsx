@@ -256,7 +256,7 @@ export default function BlogDrawer({
         className={`mx-auto max-w-[1600px] w-full ${detailOpen ? "pointer-events-none" : "pointer-events-auto"}`}
       >
         {/* Centered Editorial Header matching theme */}
-        <div className="flex flex-col items-center text-center mb-12 sm:mb-14 max-phone:mb-8 max-w-[920px] mx-auto px-4">
+        <div className="flex flex-col items-center text-center mb-12 sm:mb-14 max-phone:mb-8 max-w-[1160px] mx-auto px-4">
           {eyebrow && (
             <p className="text-[11px] sm:text-[11.5px] font-mono tracking-[0.22em] uppercase text-[#9E7B5A] font-semibold mb-3 sm:mb-3.5 select-none">
               {eyebrow}
@@ -267,7 +267,7 @@ export default function BlogDrawer({
               {badge}
             </span>
           )}
-          <h2 className="text-[clamp(28px,2.9vw,46px)] leading-[1.14] font-light tracking-[-0.018em] uppercase text-[#111111] mb-4 max-phone:mb-3 text-center font-sans">
+          <h2 className="mb-4 text-center font-sans text-[clamp(2.25rem,5vw,3.5rem)] font-semibold leading-tight tracking-tight text-[#163326] max-phone:mb-3 md:whitespace-pre-line">
             {title}
           </h2>
           {description && (

@@ -14,7 +14,7 @@ export function ProductApplications({ product }: { product: ProductDetail }) {
   return (
     <ProductSection aria-label="Architectural Applications">
       <ProductSectionHeading eyebrow="Versatile Applications">
-        Where {product.title} Excels
+        Where {product.title} excels
       </ProductSectionHeading>
 
       <div className="w-full reveal-on-scroll">

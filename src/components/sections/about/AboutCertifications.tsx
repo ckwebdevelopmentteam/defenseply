@@ -29,9 +29,9 @@ export function AboutCertifications() {
         <header className="reveal-on-scroll mx-auto mb-9 max-w-[640px] text-center sm:mb-12">
           <h2
             id="about-certifications-heading"
-            className="text-[clamp(28px,2.5vw,44px)] font-light uppercase leading-[1.14] tracking-tight text-[#1a1a1a]"
+            className="text-[clamp(28px,2.5vw,44px)] leading-[1.14] tracking-tight text-[#1a1a1a] font-sans font-semibold"
           >
-            Certifications &amp; Compliance
+            Certifications &amp; compliance
           </h2>
           <p className="mx-auto mt-4 max-w-[560px] text-[14px] leading-[1.65] text-[#666] sm:text-[15px]">
             DEFENSEPLY INTERNATIONAL LLP operates in compliance with
@@ -45,7 +45,7 @@ export function AboutCertifications() {
         </div>
 
         <div className="reveal-on-scroll">
-          <h3 className="mb-4 text-center text-[11px] font-semibold uppercase tracking-[0.16em] text-[#706656]">
+          <h3 className="mb-4 text-center text-[11px] font-semibold text-[#706656] font-sans tracking-tight">
             Additional certifications
           </h3>
           <div className="grid gap-4 md:grid-cols-3">
@@ -58,7 +58,7 @@ export function AboutCertifications() {
                   <span className="text-[9.5px] font-semibold tracking-[0.16em] uppercase text-[#9E7B5A]">
                     {cert.subtitle}
                   </span>
-                  <h4 className="mt-1 mb-2 text-[16px] font-semibold tracking-[-0.01em] text-[#161513]">
+                  <h4 className="mt-1 mb-2 text-[16px] font-semibold text-[#161513] font-sans tracking-tight">
                     {cert.title}
                   </h4>
                   <p className="text-[12px] leading-[1.6] text-[#555047]">

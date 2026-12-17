@@ -41,7 +41,7 @@ export function About({ data = content }: { data?: typeof content }) {
     >
       <div className="mx-auto max-w-[1600px]">
       <header id="about-leadership" className="reveal-on-scroll mb-14 flex flex-col items-start gap-4 max-desktop:mb-10 max-phone:mb-6 desktop:grid desktop:grid-cols-[1fr_auto] desktop:items-end desktop:gap-8">
-        <h2 className="max-w-[1500px] text-[clamp(28px,2.5vw,48px)] leading-[1.18] font-light tracking-[-.01em] uppercase text-[#1a1a1a] max-md:text-[20px] max-md:leading-[1.28] max-phone:text-[clamp(15.5px,4.4vw,17.5px)] max-phone:leading-[1.32]">
+        <h2 className="max-w-[1500px] text-[clamp(28px,2.5vw,48px)] leading-[1.18] text-[#1a1a1a] max-md:text-[20px] max-md:leading-[1.28] max-phone:text-[clamp(15.5px,4.4vw,17.5px)] max-phone:leading-[1.32] font-sans font-semibold tracking-tight">
           {(data.headline || "").split("\n").map((line, idx) => (
             <span
               key={idx}
@@ -116,7 +116,7 @@ export function About({ data = content }: { data?: typeof content }) {
         </AboutCard>
         <AboutCard className="min-h-[420px] px-8 py-9 text-[#333]">
           <p className="mb-3 text-sm uppercase tracking-widest text-[#6B655B]">Executive leadership</p>
-          <h3 className="mb-7 text-[26px] leading-tight font-normal text-[#1a1a1a]">{data.hero.title}</h3>
+          <h3 className="mb-7 text-[26px] leading-tight text-[#1a1a1a] font-sans font-semibold tracking-tight">{data.hero.title}</h3>
           <ul className="divide-y divide-black/7">
             {leaders.map((person) => (
               <li key={person.name} className="py-4 first:pt-0 last:pb-0">

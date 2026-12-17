@@ -48,7 +48,7 @@ export function InnovationTechnology() {
 
         {/* Right Large Headline: spans Columns 2-5 (starts above 2nd card and covers full remaining width) */}
         <div className="lg:col-span-4">
-          <h2 className="text-[clamp(26px,2.5vw,44px)] leading-[1.2] font-light tracking-[-.01em] uppercase text-[#1a1a1a] max-md:text-[20px] max-md:leading-[1.28] max-phone:text-[clamp(15.5px,4.4vw,17.5px)] max-phone:leading-[1.32] font-sans">
+          <h2 className="text-[clamp(26px,2.5vw,44px)] leading-[1.2] text-[#1a1a1a] max-md:text-[20px] max-md:leading-[1.28] max-phone:text-[clamp(15.5px,4.4vw,17.5px)] max-phone:leading-[1.32] font-sans font-semibold tracking-tight">
             Built for strength and tested for life. Every Defenseply composite board is rigorously verified in our in-house testing laboratory — guaranteeing 100% waterproof performance, heavy load strength, zero wood rot, and safe lead-free living.
           </h2>
         </div>

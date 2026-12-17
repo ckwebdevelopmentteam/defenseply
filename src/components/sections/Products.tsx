@@ -54,8 +54,8 @@ export function Products({
 
       {/* Centered Heading with Description */}
       <div className="relative z-10 mx-auto mb-10 flex max-w-[840px] flex-col items-center text-center max-phone:mb-6">
-        <h2 className="text-[clamp(32px,2.2vw,40px)] leading-[1.12] font-semibold uppercase antialiased tracking-tight text-ink mb-3 max-phone:mb-2 text-center">
-          Our Products
+        <h2 className="mb-3 text-center font-sans text-[clamp(2.25rem,5vw,3.5rem)] font-semibold leading-tight tracking-tight text-[#163326] max-phone:mb-2">
+          Our products
         </h2>
         <p className="max-w-[780px] text-[clamp(18px,1.16vw,34px)] max-lg:text-[clamp(18px,2.2vw,34px)] font-light leading-[1.6] text-[#55534e] text-center mx-auto max-sm:text-[15px] max-sm:leading-[1.35] max-phone:text-[14px] max-phone:leading-[1.35] max-phone:max-w-[340px]">
           Calibrated cellular composite boards, moisture-resistant formulations, and precision-moulded architectural profiles engineered for dimensional stability in demanding interior and commercial applications.
@@ -159,7 +159,7 @@ export function Products({
                       Defenseply
                     </span>
                     <span className="mt-1.5 mb-3 block h-[1px] w-6 bg-white/60" aria-hidden="true" />
-                    <h3 className="text-[20px] max-phone:text-[18px] font-medium uppercase tracking-[0.5px] text-white leading-tight font-sans">
+                    <h3 className="text-[20px] max-phone:text-[18px] text-white leading-tight font-sans font-semibold tracking-tight">
                       {item.title}
                     </h3>
                     <p className="mt-2.5 max-w-[85%] text-[13px] leading-[1.5] text-white/80 font-normal font-sans">

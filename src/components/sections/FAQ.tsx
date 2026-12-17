@@ -24,8 +24,8 @@ export function FAQ({ items = faqData }: { items?: typeof faqData }) {
         {/* Left Column: Heading & Support Callout */}
         <div className="flex flex-col justify-between h-full">
           <div className="flex flex-col items-start max-phone:items-center max-phone:text-center">
-            <h2 className="text-display font-semibold uppercase antialiased tracking-tight text-ink mb-3 max-phone:mb-2 text-left max-phone:text-center">
-              Frequently Asked Questions
+            <h2 className="mb-3 text-left font-sans text-[clamp(2.25rem,5vw,3.5rem)] font-semibold leading-tight tracking-tight text-[#163326] max-phone:mb-2 max-phone:text-center">
+              Frequently asked questions
             </h2>
             <p className="max-w-[460px] text-base font-light leading-relaxed text-[#55534e] text-left max-phone:text-center mx-0 max-phone:mx-auto mb-8 max-phone:mb-3">
               Everything you need to know about specifying, machining, and
@@ -35,8 +35,8 @@ export function FAQ({ items = faqData }: { items?: typeof faqData }) {
 
           {/* Quick Technical Help Box */}
           <div className="overflow-hidden rounded-[4px] border border-black/8 bg-[#fafaf8] p-7 max-phone:hidden max-md:hidden">
-            <h4 className="mb-2 text-[15px] font-medium uppercase tracking-[0.5px] text-[#1a1a1a]">
-              Have a Custom Architectural Spec?
+            <h4 className="mb-2 text-[15px] text-[#1a1a1a] font-sans font-semibold tracking-tight">
+              Have a custom architectural spec?
             </h4>
             <p className="mb-5 text-[13.5px] leading-[1.6] text-[#6d6b67]">
               Our technical team assists with material specifications, custom

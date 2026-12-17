@@ -5,6 +5,7 @@ import { InnovationTechnology } from "@/components/sections/InnovationTechnology
 import { BlogSection } from "@/components/sections/BlogSection";
 import { FloatingActions } from "@/components/ui/FloatingActions";
 import { FAQ } from "@/components/sections/FAQ";
+import WhyChooseDefenseply from "@/components/ui/about-us-section";
 
 export default function Home() {
   return (
@@ -15,6 +16,7 @@ export default function Home() {
 
         {/* 2. Industrial Heritage & Enterprise Vision */}
         <WhoWeAre />
+        <WhyChooseDefenseply />
 
         <div className="mx-auto w-full px-[38px] max-md:px-5 max-phone:px-5">
           <article>

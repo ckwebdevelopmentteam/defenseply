@@ -38,10 +38,10 @@ export function AboutWho() {
           <p className="text-fluid text-center max-phone:text-left">
             Who We Are
           </p>
-          <h2 className="mx-auto max-w-[860px] text-center text-[clamp(28px,2.6vw,46px)] font-light leading-[1.12] tracking-[-0.02em] uppercase text-[#1a1a1a] max-phone:mx-0 max-phone:text-left">
-            Redefining Building Materials
+          <h2 className="mx-auto max-w-[860px] text-center text-[clamp(28px,2.6vw,46px)] leading-[1.12] text-[#1a1a1a] max-phone:mx-0 max-phone:text-left font-sans font-semibold tracking-tight">
+            Redefining building materials
             <br className="hidden sm:inline" />
-            {" "}Through Sustainable Innovation
+            {" "}through sustainable innovation
           </h2>
         </div>
 

@@ -56,7 +56,7 @@ export function ArticleDetail({
       </div>
 
       {/* Article Title */}
-      <h2 className="text-[clamp(24px,2.8vw,38px)] uppercase tracking-tight text-[#111] font-sans leading-[1.15] mt-4 mb-6">
+      <h2 className="text-[clamp(24px,2.8vw,38px)] tracking-tight text-[#111] font-sans leading-[1.15] mt-4 mb-6 font-semibold">
         {article.title}
       </h2>
 
@@ -79,7 +79,7 @@ export function ArticleDetail({
 
       {/* Architectural Takeaways Box */}
       <div className="mt-8 rounded-[4px] bg-[#f7f7f5] p-6 border border-black/8">
-        <h3 className="text-xs font-mono uppercase tracking-wider text-[#777] mb-3">
+        <h3 className="text-xs text-[#777] mb-3 font-sans font-semibold tracking-tight">
           Key takeaways
         </h3>
         <ul className="text-sm text-[#333] space-y-2 list-disc pl-5">
