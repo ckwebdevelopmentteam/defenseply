@@ -1,11 +1,11 @@
 import { Hero } from "@/components/sections/Hero";
 import { WhoWeAre } from "@/components/sections/WhoWeAre";
-import { About } from "@/components/sections/About";
 import { Products } from "@/components/sections/Products";
 import { InnovationTechnology } from "@/components/sections/InnovationTechnology";
 import { BlogSection } from "@/components/sections/BlogSection";
 import { FloatingActions } from "@/components/ui/FloatingActions";
 import { FAQ } from "@/components/sections/FAQ";
+import WhyChooseDefenseply from "@/components/ui/about-us-section";
 
 export default function Home() {
   return (
@@ -16,9 +16,7 @@ export default function Home() {
 
         {/* 2. Industrial Heritage & Enterprise Vision */}
         <WhoWeAre />
-
-        {/* 3. New Section 1: Corporate Leadership & Strategic Backing (Board of Directors + AP Group & NGH Group) */}
-        <About />
+        <WhyChooseDefenseply />
 
         <div className="mx-auto w-full px-[38px] max-md:px-5 max-phone:px-5">
           <article>
@@ -36,9 +34,7 @@ export default function Home() {
         {/* 6. Inspiration Gallery */}
         {/* <InspirationGallery /> */}
 
-        <div className="mx-auto w-full max-w-[1600px] px-[5%] max-sm:px-[4%]">
-          <FAQ />
-        </div>
+        <FAQ />
       </main>
       <FloatingActions />
     </>

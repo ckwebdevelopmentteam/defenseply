@@ -42,7 +42,7 @@ export function Footer() {
         {/* ── Middle: 5 Columns with Vertical Dividers ── */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-y-10 lg:gap-y-0 items-stretch">
           
-          {/* 1. Brand, Overview & Corporate Headquarters (3 cols) */}
+          {/* 1. Brand, Overview & Corporate headquarters (3 cols) */}
           <div className="lg:col-span-3 lg:border-r lg:border-white/10 lg:pr-7 xl:pr-8 flex flex-col items-start">
             <Link href="/" aria-label={`${company.name} home`} className="block mb-5">
               <img
@@ -56,7 +56,7 @@ export function Footer() {
               Advanced WPC and cellular PVC composite solutions engineered for sustainable modern architecture.
             </p>
 
-            <h4 className="text-[13px] font-semibold text-white mb-1.5">
+            <h4 className="text-[13px] font-semibold text-white mb-1.5 font-sans tracking-tight">
               Corporate Headquarters
             </h4>
 
@@ -91,7 +91,7 @@ export function Footer() {
           {/* 2. Corporate (2 cols) */}
           <div className="lg:col-span-2 lg:border-r lg:border-white/10 lg:px-6 xl:px-7 flex flex-col items-start">
             <div className="w-5 h-[2px] bg-[#d4af37] mb-2.5" />
-            <h3 className="text-[14.5px] font-semibold text-white tracking-tight mb-5">
+            <h3 className="text-[14.5px] font-semibold text-white tracking-tight mb-5 font-sans">
               Corporate
             </h3>
             <ul className="flex flex-col gap-3">
@@ -116,8 +116,8 @@ export function Footer() {
           {/* 3. Divisions & Media (2 cols) */}
           <div className="lg:col-span-2 lg:border-r lg:border-white/10 lg:px-6 xl:px-7 flex flex-col items-start">
             <div className="w-5 h-[2px] bg-[#d4af37] mb-2.5" />
-            <h3 className="text-[14.5px] font-semibold text-white tracking-tight mb-5">
-              Divisions &amp; Media
+            <h3 className="text-[14.5px] font-semibold text-white tracking-tight mb-5 font-sans">
+              Divisions &amp; media
             </h3>
             <ul className="flex flex-col gap-3">
               {[
@@ -141,7 +141,7 @@ export function Footer() {
           {/* 4. Infrastructure (2 cols) */}
           <div className="lg:col-span-2 lg:border-r lg:border-white/10 lg:px-6 xl:px-7 flex flex-col items-start">
             <div className="w-5 h-[2px] bg-[#d4af37] mb-2.5" />
-            <h3 className="text-[14.5px] font-semibold text-white tracking-tight mb-5">
+            <h3 className="text-[14.5px] font-semibold text-white tracking-tight mb-5 font-sans">
               Infrastructure
             </h3>
             <ul className="flex flex-col gap-3">
@@ -165,13 +165,9 @@ export function Footer() {
 
           {/* 5. Backing partners (3 cols) */}
           <div className="lg:col-span-3 lg:pl-7 xl:pl-8 flex flex-col items-start w-full">
-            <h4 className="text-[10px] sm:text-[10.5px] font-mono tracking-[0.12em] font-semibold text-white uppercase mb-2">
-              OUR BACKING PARTNERS
+            <h4 className="text-[10px] sm:text-[10.5px] font-semibold text-white mb-2 font-sans tracking-tight">
+              Our backing partners
             </h4>
-
-            <p className="text-[11px] sm:text-[11.5px] text-white/55 leading-relaxed mb-3.5">
-              Backed by AP Group and NGH Group. NGH Group brings 40 years of experience in architectural product manufacturing and distribution, primarily plywood.
-            </p>
 
             {/* Badges / Entity buttons matching reference */}
             <div className="w-full flex flex-col gap-2">
@@ -180,7 +176,7 @@ export function Footer() {
                   AP Group
                 </div>
                 <div className="py-1.5 px-3 rounded-[3px] border border-white/15 bg-white/[0.02] text-center text-[11.5px] font-medium text-white/80 hover:text-white hover:border-white/30 transition-colors cursor-default">
-                  NGH Group
+                  NH Group
                 </div>
               </div>
 

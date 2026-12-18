@@ -5,7 +5,7 @@ export function ProductNarrative({ product }: { product: ProductDetail }) {
   return (
     <ProductSection aria-label="Engineering & Specifications">
       <ProductSectionHeading eyebrow="Engineering Excellence">
-        Designed for Architectural Permanence
+        Designed for architectural permanence
       </ProductSectionHeading>
 
       <div className="bg-white border border-[#ebe8e2] rounded p-11 shadow-[0_4px_20px_rgba(0,0,0,0.02)] max-[860px]:p-7 max-[860px]:px-6 max-sm:py-[18px] max-sm:px-4 reveal-on-scroll">
@@ -41,7 +41,7 @@ export function ProductNarrative({ product }: { product: ProductDetail }) {
             </div>
           </div>
           <div className="flex flex-col">
-            <h3 className="text-[19px] font-medium m-0 mb-2.5 text-white font-sans tracking-[0.5px] uppercase max-sm:text-base">
+            <h3 className="text-[19px] m-0 mb-2.5 text-white font-sans max-sm:text-base font-semibold tracking-tight">
               {product.industryInsight.headline}
             </h3>
             <p className="text-[15px] leading-[1.6] text-[#c4c1bd] m-0 mb-3">

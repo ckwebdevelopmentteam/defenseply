@@ -23,7 +23,7 @@ export const ISO_STANDARDS: IsoStandard[] = [
     code: "14001:2015",
     category: "ENVIRONMENTAL MANAGEMENT",
     description:
-      "100% recyclable, lead-free formulations manufactured with zero harmful emissions and eco-conscious resource cycles.",
+      "Lead-free formulations manufactured with zero harmful emissions and eco-conscious resource cycles.",
   },
   {
     image: "/assets/certifications/worksite-safety.webp",
@@ -42,10 +42,10 @@ export function IsoCertificationCard({
 }) {
   return (
     <div
-      className={`rounded-[2px] border border-[#E8E2D8] bg-[#FAF8F5] p-5 sm:p-6 shadow-[0_8px_30px_rgba(0,0,0,0.03)] transition-[box-shadow,border-color] duration-300 hover:border-[#DCD4C8] hover:shadow-[0_12px_36px_rgba(0,0,0,0.05)] ${className}`}
+      className={`flex flex-col rounded-[2px] border border-[#E8E2D8] bg-[#FAF8F5] p-5 sm:p-6 shadow-[0_8px_30px_rgba(0,0,0,0.03)] transition-[box-shadow,border-color] duration-300 hover:border-[#DCD4C8] hover:shadow-[0_12px_36px_rgba(0,0,0,0.05)] ${className}`}
     >
       {/* Top Header */}
-      <div className="flex items-center justify-between pb-3 sm:pb-4 border-b border-[#E8E2D8]">
+      <div className="flex shrink-0 items-center justify-between pb-3 sm:pb-4 border-b border-[#E8E2D8]">
         <p className="text-[10px] sm:text-[10.5px] font-semibold tracking-[0.2em] uppercase text-[#9E7B5A]">
           GLOBAL OPERATIONAL BENCHMARKS
         </p>
@@ -55,11 +55,11 @@ export function IsoCertificationCard({
       </div>
 
       {/* Rows Container */}
-      <div className="divide-y divide-[#E8E2D8]">
+      <div className="flex flex-1 flex-col divide-y divide-[#E8E2D8]">
         {ISO_STANDARDS.map((item) => (
           <div
             key={item.code}
-            className="py-4 sm:py-5 first:pt-4 last:pb-1 flex flex-col sm:flex-row sm:items-center gap-3.5 sm:gap-4 items-stretch"
+            className="flex-auto py-4 sm:py-5 first:pt-4 last:pb-1 flex flex-col sm:flex-row sm:items-center gap-3.5 sm:gap-4 items-stretch"
           >
             {/* Top row on mobile, Left item on sm+: Image Thumbnail */}
             <div className="flex items-center gap-3.5 sm:contents">

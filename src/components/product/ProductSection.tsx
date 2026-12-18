@@ -29,7 +29,7 @@ export function ProductSectionHeading({
       <span className="block text-[11px] tracking-[2.5px] uppercase text-[#8c827a] mb-2 font-medium font-sans">
         {eyebrow}
       </span>
-      <h2 className="text-[clamp(24px,2.4vw,36px)] leading-[1.15] font-light tracking-[1px] uppercase text-[#1a1a1a] m-0 font-sans max-sm:text-[clamp(19px,5vw,26px)]">
+      <h2 className="text-[clamp(24px,2.4vw,36px)] leading-[1.15] text-[#1a1a1a] m-0 font-sans max-sm:text-[clamp(19px,5vw,26px)] font-semibold tracking-tight">
         {children}
       </h2>
     </div>

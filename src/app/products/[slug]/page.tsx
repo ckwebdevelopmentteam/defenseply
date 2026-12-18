@@ -6,7 +6,7 @@ import {
   getProductBySlug,
   getAllProductSlugs,
 } from "@/data/products";
-import { ProductPageAnimations } from "@/components/product/ProductPageAnimations";
+import { ScrollReveal } from "@/components/ui/ScrollReveal";
 import { ProductOverview } from "@/components/product/ProductOverview";
 import { ProductNarrative } from "@/components/product/ProductNarrative";
 import { ProductSpecifications } from "@/components/product/ProductSpecifications";
@@ -60,7 +60,7 @@ export default async function ProductDetailPage({ params }: PageProps) {
 
   return (
     <>
-      <ProductPageAnimations key={product.slug} />
+      <ScrollReveal key={product.slug} />
       <main
         className="bg-[#f7f7f6] text-[#1a1a1a] min-h-screen overflow-hidden"
         id="main-content"

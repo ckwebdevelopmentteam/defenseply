@@ -1,9 +1,9 @@
 const facts = [
   {
-    value: "45,000 sq. ft.",
-    label: "Manufacturing Facility",
+    value: "Precision Extrusion",
+    label: "Manufacturing Technology",
     image: "/assets/about/apgroupimage1.png",
-    alt: "45,000 sq. ft. manufacturing facility",
+    alt: "Manufacturing facility",
   },
   {
     value: "WPC & PVC",
@@ -18,10 +18,10 @@ const facts = [
     alt: "KINFRA Industrial Park Kuttippuram Kerala facility",
   },
   {
-    value: "AP Group & NGH Group",
+    value: "AP Group & NH Group",
     label: "Strategic Backing",
     image: "/assets/who-we-are/ap-group-building.jpg",
-    alt: "Industrial infrastructure supporting the AP Group and NGH Group backing",
+    alt: "Industrial infrastructure supporting the AP Group and NH Group backing",
   },
 ];
 
@@ -34,28 +34,29 @@ export function AboutWho() {
     >
       <div className="mx-auto w-full max-w-[1600px]">
         {/* Header: Centered on desktop, left-aligned on mobile */}
-        <div className="mx-auto mb-14 flex w-full max-w-[920px] flex-col gap-4 sm:gap-[25px] px-2.5 text-center max-[768px]:mb-10 max-phone:mb-8 max-phone:items-start max-phone:text-left max-phone:px-0 max-phone:max-w-full sm:items-center sm:text-center">
+        <div className="reveal-on-scroll mx-auto mb-14 flex w-full max-w-[920px] flex-col gap-4 sm:gap-[25px] px-2.5 text-center max-[768px]:mb-10 max-phone:mb-8 max-phone:items-start max-phone:text-left max-phone:px-0 max-phone:max-w-full sm:items-center sm:text-center">
           <p className="text-fluid text-center max-phone:text-left">
             Who We Are
           </p>
-          <h2 className="mx-auto max-w-[860px] text-center text-[clamp(28px,2.6vw,46px)] font-light leading-[1.12] tracking-[-0.02em] uppercase text-[#1a1a1a] max-phone:mx-0 max-phone:text-left">
-            Redefining Building Materials
+          <h2 className="mx-auto max-w-[860px] text-center text-[clamp(28px,2.6vw,46px)] leading-[1.12] text-[#1a1a1a] max-phone:mx-0 max-phone:text-left font-sans font-semibold tracking-tight">
+            Redefining building materials
             <br className="hidden sm:inline" />
-            {" "}Through Sustainable Innovation
+            {" "}through sustainable innovation
           </h2>
         </div>
 
         {/* Editorial Description Block (900-1050px, Centered Container, Left-Aligned Text) */}
-        <div className="mx-auto mb-16 lg:mb-20 max-w-[1000px] text-left max-[768px]:mb-12">
+        <div className="reveal-on-scroll mx-auto mb-16 lg:mb-20 max-w-[1000px] text-left max-[768px]:mb-12">
           {/* Lead Introductory Statement */}
           <p className="mb-8 text-[17.5px] leading-[1.68] font-normal text-[#242423] sm:text-[18.5px] max-[768px]:mb-6">
             <strong className="font-medium text-[#1a1a1a]">
               DEFENSEPLY INTERNATIONAL LLP
             </strong>{" "}
             is a new WPC manufacturing venture backed by the{" "}
-            <strong className="font-medium text-[#1a1a1a]">AP Group and NGH Group</strong>
+            <strong className="font-medium text-[#1a1a1a]">AP Group and NH Group</strong>
             , representing a strategic expansion into advanced composite
-            building materials. NGH Group brings 40 years of experience in architectural product manufacturing and distribution, primarily plywood.
+            building materials. AP Group has 35 years of experience across Asia,
+            Europe, and Africa. NH Group has 40 years of experience.
           </p>
 
           {/* Two-Column Editorial Company Description */}
@@ -75,11 +76,7 @@ export function AboutWho() {
               damage, termite degradation, and warping.
             </p>
             <p>
-              Headquartered at our{" "}
-              <strong className="font-medium text-[#1a1a1a]">
-                45,000 sq. ft. facility
-              </strong>{" "}
-              within{" "}
+              Headquartered at{" "}
               <strong className="font-medium text-[#1a1a1a]">
                 KINFRA Industrial Park, Kuttippuram, Kerala
               </strong>
@@ -91,7 +88,7 @@ export function AboutWho() {
         </div>
 
         {/* Architectural Specification Panels in 1 Horizontal Row */}
-        <div className="grid grid-cols-4 gap-4 lg:gap-5 max-[1024px]:grid-cols-2 max-[520px]:grid-cols-1">
+        <div className="reveal-on-scroll grid grid-cols-4 gap-4 lg:gap-5 max-[1024px]:grid-cols-2 max-[520px]:grid-cols-1">
           {facts.map((fact) => (
             <div
               key={fact.label}

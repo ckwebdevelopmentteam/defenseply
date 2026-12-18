@@ -131,9 +131,9 @@ export function ProductStoryRow({
             {/* Technical Specifications Quick Cards */}
             <div className="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-2.5">
               <div className="rounded-xl border border-[#EAE7DF] bg-[#FAF9F5] p-2.5 text-center">
-                <span className="text-[10px] uppercase tracking-wider text-[#777] block">Thickness</span>
-                <strong className="text-xs font-bold text-[#163326] truncate block mt-0.5">
-                  {product.specs.thickness}
+                <span className="text-[10px] uppercase tracking-wider text-[#777] block">{product.specs.dimensions ? "Dimensions" : "Thickness"}</span>
+                <strong className="text-xs font-bold text-[#163326] block mt-0.5">
+                  {product.specs.dimensions ?? product.specs.thickness}
                 </strong>
               </div>
               <div className="rounded-xl border border-[#EAE7DF] bg-[#FAF9F5] p-2.5 text-center">

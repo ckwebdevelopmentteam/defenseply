@@ -2,9 +2,14 @@
 
 import { useEffect } from "react";
 
-export function ProductPageAnimations() {
+export function ScrollReveal() {
   useEffect(() => {
-    // Reveal elements on scroll using IntersectionObserver
+    if (
+      !("IntersectionObserver" in window) ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) {
+      return;
+    }
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {

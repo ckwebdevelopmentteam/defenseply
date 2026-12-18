@@ -48,7 +48,7 @@ export function InnovationTechnology() {
 
         {/* Right Large Headline: spans Columns 2-5 (starts above 2nd card and covers full remaining width) */}
         <div className="lg:col-span-4">
-          <h2 className="text-[clamp(26px,2.5vw,44px)] leading-[1.2] font-light tracking-[-.01em] uppercase text-[#1a1a1a] max-md:text-[20px] max-md:leading-[1.28] max-phone:text-[clamp(15.5px,4.4vw,17.5px)] max-phone:leading-[1.32] font-sans">
+          <h2 className="text-[clamp(26px,2.5vw,44px)] leading-[1.2] text-[#1a1a1a] max-md:text-[20px] max-md:leading-[1.28] max-phone:text-[clamp(15.5px,4.4vw,17.5px)] max-phone:leading-[1.32] font-sans font-semibold tracking-tight">
             Built for strength and tested for life. Every Defenseply composite board is rigorously verified in our in-house testing laboratory — guaranteeing 100% waterproof performance, heavy load strength, zero wood rot, and safe lead-free living.
           </h2>
         </div>
@@ -132,13 +132,13 @@ export function InnovationTechnology() {
           </span>
           <div>
             <div className="text-[clamp(30px,3.2vw,48px)] font-bold tracking-tight text-white leading-none font-sans">
-              110K+
+              Uniform Density
             </div>
             <p className="text-[12.5px] sm:text-[13.5px] font-semibold text-white mt-2 sm:mt-3 leading-snug font-sans">
-              Annual calibrated capacity
+              Precision extrusion
             </p>
             <p className="text-[11px] sm:text-[12px] text-white/85 font-sans mt-1.5 sm:mt-2 leading-[1.45] sm:leading-[1.55] font-light">
-              Automated extrusion line delivers uniform density, high screw-holding power, and continuous supply.
+              Automated extrusion produces boards with consistent thickness and high screw-holding power.
             </p>
           </div>
         </motion.div>
@@ -169,7 +169,7 @@ export function InnovationTechnology() {
       <div className="mt-10 sm:mt-12 pt-6 border-t border-black/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         {/* Left Certification Strip */}
         <p className="text-[11.5px] sm:text-[12px] text-[#6E685E] font-mono tracking-[0.04em]">
-          Certified: ISO 9001:2015 · ISO 14001:2015 · ISO 45001:2018 · 100% Lead-Free &amp; Recyclable
+          Certified: ISO 9001:2015 · ISO 14001:2015 · ISO 45001:2018 · Lead-Free
         </p>
 
         {/* Right Our Story Button going to /about */}

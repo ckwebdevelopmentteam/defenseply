@@ -6,15 +6,12 @@ export function AboutHero() {
       className="relative flex h-[80vh] w-full flex-col justify-end overflow-hidden bg-[#111]"
     >
       {/* Background image */}
-      <picture className="absolute inset-0 size-full">
-        <source srcSet="/assets/about/about-hero-facility.webp" type="image/webp" />
-        <img
-          src="/811bae52-f843-43a1-9dab-0a2b815dda3a.png"
-          alt="DEFENSEPLY Advanced WPC & PVC Manufacturing Facility"
-          className="size-full object-cover opacity-70 object-center"
-          loading="eager"
-        />
-      </picture>
+      <img
+        src="/assets/about/about-hero-defenseply.webp"
+        alt="Rendering of the Defenseply WPC and PVC manufacturing facility"
+        className="absolute inset-0 size-full object-cover opacity-70 object-center"
+        loading="eager"
+      />
       {/* Top vignette gradient for transparent header contrast */}
       <div className="pointer-events-none absolute inset-x-0 top-0 z-[2] h-40 bg-gradient-to-b from-black/80 via-black/40 to-transparent" />
       {/* Gradient overlay */}
@@ -26,14 +23,13 @@ export function AboutHero() {
           <p className="mb-5 text-[10px] font-medium tracking-[.22em] uppercase text-white/60">
             About Defenseply
           </p>
-          <h1 className="max-w-[1020px] text-[clamp(38px,4.5vw,80px)] leading-[1.04] font-light uppercase text-white max-[768px]:max-w-full">
-            Building a Better Future with Advanced Composite Materials
+          <h1 className="max-w-[1020px] text-[clamp(36px,4.5vw,64px)] leading-[1.04] text-white max-[768px]:max-w-full font-sans font-semibold tracking-tight">
+            Building a better future with advanced composite materials
           </h1>
           <p className="mt-7 max-w-[560px] text-[15px] leading-[1.65] text-white/75 max-[768px]:mt-5 max-[768px]:max-w-full">
-            Backed by AP Group and NGH Group, DEFENSEPLY INTERNATIONAL LLP is an emerging
-            manufacturing enterprise poised to redefine standards in the building
-            materials industry through high-performance, eco-friendly composite
-            solutions.
+            Backed by AP Group and NH Group, DEFENSEPLY INTERNATIONAL LLP manufactures
+            WPC and PVC building materials, including foam boards, doors, and frames
+            for modern architecture.
           </p>
         </div>
       </div>

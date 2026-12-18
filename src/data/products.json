@@ -42,7 +42,7 @@
     ],
     "specs": {
       "thickness": "0.5 mm to 35 mm",
-      "density": "0.40 g/cc to 0.90 g/cc",
+      "density": "0.40–1.00 g/cm³",
       "standardSize": "8 ft \u00d7 4 ft (2440 \u00d7 1220 mm) & custom sizes",
       "finishes": [
         "Matte",
@@ -88,7 +88,7 @@
       },
       {
         "label": "Density Range",
-        "value": "0.40 \u2013 0.90 g/cc"
+        "value": "0.40–1.00 g/cm³"
       },
       {
         "label": "Water Resistance",
@@ -123,19 +123,14 @@
     ],
     "gallery": [
       {
-        "src": "/assets/products/colour-board-samples.webp",
-        "alt": "Pre-coloured Board Samples",
-        "caption": "Standing board samples in white, red, navy and grey."
+        "src": "/assets/products/three-layer-colour-boards-room.webp",
+        "alt": "Six PVC Colour Board samples",
+        "caption": "Standing samples in orange, yellow, blue-grey, brown, plum and navy."
       },
       {
         "src": "/assets/products/neutral-board-swatches.webp",
         "alt": "Neutral Panel Swatches",
         "caption": "A fan of light and dark panel finish samples."
-      },
-      {
-        "src": "/assets/products/colour-board-samples.webp",
-        "alt": "Standing Colour Samples",
-        "caption": "A row of colour samples with their edges in view."
       }
     ],
     "traits": [
@@ -148,7 +143,7 @@
     ],
     "specs": {
       "thickness": "0.5 mm to 35 mm",
-      "density": "0.45 g/cc to 0.85 g/cc",
+      "density": "0.40–1.00 g/cm³",
       "standardSize": "8 ft \u00d7 4 ft (custom sizes on volume orders)",
       "finishes": [
         "Satin Matte",
@@ -212,7 +207,7 @@
       }
     ],
     "card": {
-      "image": "/assets/products/colour-board-samples.webp",
+      "image": "/assets/products/three-layer-colour-boards-room.webp",
       "hoverImage": "/assets/products/neutral-board-swatches.webp",
       "label": "Defenseply"
     }
@@ -224,7 +219,7 @@
     "tagline": "The best of wood and polymers combined: high screw holding, durable, and moisture-resistant",
     "description": "Defenseply WPC Boards fuse virgin polymers with fine natural wood fibers using precision German extrusion technology. The result is a high-density, eco-friendly composite that delivers the warmth and workability of timber with exceptional resistance to moisture, rot, termites, and fungal degradation.",
     "extendedDescription": [
-      "Manufactured at our dedicated 2-acre production facility along the Panvel\u2013Kochi\u2013Kanyakumari National Highway in KINFRA Industrial Park, Kuttippuram, Kerala. With an installed capacity of 110,400 boards annually, each board is precision-calibrated for thickness and density.",
+      "Each board is precision-calibrated for thickness and density at our manufacturing facility in KINFRA Industrial Park, Kuttippuram, Kerala.",
       "Unlike ordinary composites, Defenseply WPC features extraordinary screw withdrawal strength, can be cut with standard carpentry tools, and takes paints, polishes, and laminates with supreme adhesion."
     ],
     "badges": [
@@ -259,8 +254,8 @@
       "Works with standard carpentry tools, saws, routers, and fasteners"
     ],
     "specs": {
-      "thickness": "5 mm to 35 mm",
-      "density": "0.55 g/cc to 0.90 g/cc",
+      "thickness": "5–35 mm",
+      "density": "0.55–1.00 g/cm³",
       "standardSize": "8 ft \u00d7 4 ft (2440 \u00d7 1220 mm)",
       "finishes": [
         "Natural Wood Grain",
@@ -306,10 +301,6 @@
         "value": "Wood Fiber + Polymer"
       },
       {
-        "label": "Annual Facility Output",
-        "value": "110,400 Boards"
-      },
-      {
         "label": "Recyclability",
         "value": "Recyclable Polymer"
       },
@@ -332,7 +323,7 @@
     "description": "Defenseply WPC Door Frames are precision-engineered solid profiles that replace costly, high-maintenance timber jambs. With high material density and exceptional screw withdrawal strength, they provide a rock-solid foundation for any interior or exterior door.",
     "extendedDescription": [
       "Natural wooden door frames are prone to absorbing moisture, rotting near floor tiles, and falling victim to termites. Defenseply door frames are highly moisture-resistant, termite-resistant, pest-resistant, and low maintenance.",
-      "Produced at our KINFRA industrial facility with an annual capacity of 201,142 meters of WPC frames, each profile is ready for direct installation, accepts standard door hinges and locks, and features a smooth finish with the elegance of real wood."
+      "Made at our KINFRA Industrial Park facility, each profile is ready for direct installation, accepts standard door hinges and locks, and features a smooth finish with the elegance of real wood."
     ],
     "badges": [
       "Moisture Resistant",
@@ -366,8 +357,8 @@
       "High dimensional stability against seasonal expansion or contraction"
     ],
     "specs": {
-      "thickness": "Sizes: 3\u00d72 inch, 4\u00d72 inch, 4\u00d72.5 inch, 5\u00d72.5 inch, custom",
-      "density": "0.75 g/cc to 0.95 g/cc",
+      "thickness": "4 × 2.5 in, 5 × 2.5 in, 3 × 2 in, 6 × 2.5 in, 9 × 3 in",
+      "density": "0.90–1.20 g/cm³",
       "standardSize": "Lengths: 6.5 ft, 7 ft, 8 ft & custom project cuts",
       "finishes": [
         "Natural Teak Finish",
@@ -408,10 +399,6 @@
       }
     ],
     "highlights": [
-      {
-        "label": "Annual Facility Output",
-        "value": "201,142 Meters"
-      },
       {
         "label": "Profile Options",
         "value": "Single & Double Rebate"
@@ -473,9 +460,9 @@
       "High thermal and acoustic dampening for quieter, energy-efficient living"
     ],
     "specs": {
-      "thickness": "Custom architectural profiles & standard 4\u00d72.5 / 5\u00d72.5 inch",
+      "dimensions": "4 × 2.5 in, 2.5 × 1.25 in",
       "density": "0.80 g/cc to 0.95 g/cc",
-      "standardSize": "Custom lengths up to 10 ft to minimize installation joints",
+      "standardSize": "7 ft, 8 ft, 10 ft, and custom lengths",
       "finishes": [
         "Warm Oak",
         "Teak",
@@ -876,19 +863,9 @@
     ],
     "gallery": [
       {
-        "src": "/assets/products/3layerwpccolourboard_main.webp",
-        "alt": "Six Coloured WPC Board Samples",
-        "caption": "Standing samples in orange, yellow, blue-grey, brown, plum and navy."
-      },
-      {
         "src": "/assets/products/colour-board-samples.webp",
-        "alt": "Layered Colour Samples",
-        "caption": "Coloured panels shown at an angle, with the pale edges visible."
-      },
-      {
-        "src": "/assets/products/3layervpccolourboard(main).jpg",
-        "alt": "Coloured WPC Board Edges",
-        "caption": "A closer view of the finish colours and thin panel edges."
+        "alt": "3 Layer WPC Colour Board samples with pale cores",
+        "caption": "Coloured faces and pale board edges shown at an angle."
       }
     ],
     "traits": [
@@ -962,8 +939,7 @@
       }
     ],
     "card": {
-      "image": "/assets/products/three-layer-colour-boards-room.webp",
-      "hoverImage": "/assets/products/colour-board-samples.webp",
+      "image": "/assets/products/colour-board-samples.webp",
       "label": "Defenseply"
     }
   }

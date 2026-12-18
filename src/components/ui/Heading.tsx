@@ -1,13 +1,13 @@
 import type { ComponentProps } from "react";
 import { cn } from "@/lib/cn";
 export function Heading({ className, ...props }: ComponentProps<"h2">) {
-  const hasWeight = className?.includes("font-");
+  const hasWeight = /(?:^|\s)font-(?:thin|extralight|light|normal|medium|semibold|bold|extrabold|black)(?:\s|$)/.test(className ?? "");
   return (
     <h2
       {...props}
       className={cn(
-        !hasWeight && "font-light",
-        "uppercase text-heading max-tablet:text-heading-tablet max-phone:text-heading-phone leading-[1.04]",
+        !hasWeight && "font-semibold",
+        "font-sans tracking-tight text-heading max-tablet:text-heading-tablet max-phone:text-heading-phone leading-[1.04]",
         className,
       )}
     />

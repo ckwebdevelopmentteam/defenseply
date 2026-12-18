@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, ArrowRight } from "lucide-react";
-import { products } from "@/data/products";
+import { catalogProducts } from "@/data/products";
 import { getApplications } from "@/data/applications";
 import { FloatingActions } from "@/components/ui/FloatingActions";
 
@@ -11,11 +11,11 @@ const catalogImageSizes = "(max-width: 1023px) 92vw, (max-width: 1777px) 52vw, 9
 export const metadata: Metadata = {
   title: "Products | Defenseply WPC & PVC Architectural Composites",
   description:
-    "Explore Defenseply premium PVC foam boards, WPC boards, 3-layer multiboards, designer doors, and calibrated architectural composite solutions.",
+    "Explore premium PVC foam boards, WPC boards, 3-layer multiboards, designer doors, and calibrated architectural composite solutions.",
   openGraph: {
     title: "Products | Defenseply WPC & PVC Architectural Composites",
     description:
-      "Explore Defenseply premium PVC foam boards, WPC boards, 3-layer multiboards, designer doors, and calibrated architectural composite solutions.",
+      "Explore premium PVC foam boards, WPC boards, 3-layer multiboards, designer doors, and calibrated architectural composite solutions.",
     images: [
       {
         url: "/hero-background.jpg",
@@ -62,11 +62,11 @@ export default function ProductsPage() {
               <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.24em] text-[#55ba6a]">
                 Defenseply Architectural Composites Catalog
               </p>
-              <h1 className="text-[clamp(30px,3.6vw,52px)] font-light tracking-tight text-white leading-[1.12]">
+              <h1 className="text-[clamp(30px,3.6vw,52px)] tracking-tight text-white leading-[1.12] font-sans font-semibold">
                 Engineered for enduring performance, crafted for architectural perfection.
               </h1>
               <p className="mt-6 text-base md:text-lg leading-relaxed text-white/80 font-normal">
-                Explore the complete collection of Defenseply premium PVC foam boards, WPC boards,
+                Explore the complete collection of premium PVC foam boards, WPC boards,
                 multi-layer composites, and architectural doors. Engineered for high moisture
                 resilience, termite protection, and precision fabrication across demanding interior
                 and exterior environments.
@@ -86,7 +86,7 @@ export default function ProductsPage() {
               Browse:
             </span>
             <div className="flex items-center gap-2 overflow-x-auto pb-1 sm:pb-0 sm:flex-wrap thin-scrollbar scroll-smooth">
-              {products.map((p) => (
+              {catalogProducts.map((p) => (
                 <a
                   key={p.slug}
                   href={`#${p.slug}`}
@@ -102,8 +102,9 @@ export default function ProductsPage() {
         {/* Products Showcase Listing */}
         <section className="w-full px-4 sm:px-[5%] py-10 sm:py-16 md:py-24">
           <div className="mx-auto max-w-[1600px] space-y-16 sm:space-y-24 md:space-y-32">
-            {products.map((product, index) => {
+            {catalogProducts.map((product, index) => {
               const isReversed = index % 2 === 1;
+              const dimension = product.specs.dimensions ?? product.specs.thickness;
               const heroImage =
                 product.card?.image ||
                 product.gallery?.[0]?.src ||
@@ -181,7 +182,7 @@ export default function ProductsPage() {
                     } lg:col-span-5`}
                   >
                     <div className="min-w-0">
-                      <h2 className="text-2xl sm:text-4xl lg:text-[clamp(38px,3.5vw,56px)] font-extralight uppercase tracking-[0.03em] text-neutral-900 leading-[1.1] break-words">
+                      <h2 className="text-2xl sm:text-4xl lg:text-[clamp(38px,3.5vw,56px)] text-neutral-900 leading-[1.1] break-words font-sans font-semibold tracking-tight">
                         {product.title}
                       </h2>
 
@@ -216,12 +217,12 @@ export default function ProductsPage() {
                       {/* Technical Specifications Highlights */}
                       {product.specs && (
                         <div className="mt-4 sm:mt-5 pt-3.5 sm:pt-4 border-t border-neutral-200/60 flex flex-wrap gap-x-4 sm:gap-x-6 gap-y-1.5 sm:gap-y-2 text-[11px] sm:text-xs text-neutral-500 font-mono">
-                          {product.specs.thickness && (
+                          {dimension && (
                             <span className="break-words">
                               <strong className="text-neutral-700 font-medium uppercase">
-                                Thickness:
+                                {product.specs.dimensions ? "Dimensions:" : "Thickness:"}
                               </strong>{" "}
-                              {product.specs.thickness}
+                              {dimension}
                             </span>
                           )}
                           {product.specs.density && (
@@ -288,7 +289,7 @@ export default function ProductsPage() {
               <p className="mb-2 sm:mb-3 text-[10px] sm:text-[11px] uppercase tracking-[0.2em] sm:tracking-[0.22em] text-[#1c3f21] font-semibold">
                 Technical Consultation & Custom Fabrication
               </p>
-              <h2 className="text-2xl sm:text-3xl md:text-4xl font-light tracking-tight text-neutral-900 leading-snug">
+              <h2 className="text-2xl sm:text-3xl md:text-4xl tracking-tight text-neutral-900 leading-snug font-sans font-semibold">
                 Need custom board thicknesses, densities, or volume procurement?
               </h2>
               <p className="mt-3 sm:mt-4 text-xs sm:text-sm md:text-base leading-relaxed text-neutral-600 font-light">

@@ -1,9 +1,9 @@
 const storyFacts = [
   {
     number: "01",
-    value: "2 Acres",
-    label: "Industrial Site",
-    detail: "KINFRA Park, Kuttippuram",
+    value: "KINFRA Park",
+    label: "Manufacturing Base",
+    detail: "Kuttippuram, Kerala",
   },
   {
     number: "02",
@@ -34,25 +34,25 @@ export function AboutStory() {
     >
       <div className="mx-auto w-full max-w-[1600px]">
         {/* Header: Left-aligned editorial title and headline */}
-        <div className="mb-12 lg:mb-16 flex w-full max-w-[1020px] flex-col gap-3.5 sm:gap-5 text-left items-start max-[768px]:mb-10 max-phone:mb-8">
+        <div className="reveal-on-scroll mb-12 lg:mb-16 flex w-full max-w-[1020px] flex-col gap-3.5 sm:gap-5 text-left items-start max-[768px]:mb-10 max-phone:mb-8">
           <div className="flex items-center gap-2.5">
             <span className="h-px w-5 bg-[#1c3f21]" aria-hidden="true" />
             <p className="text-fluid text-left">
               Our Story
             </p>
           </div>
-          <h2 className="max-w-[1020px] text-left text-[clamp(28px,2.8vw,46px)] font-light leading-[1.12] tracking-[-0.02em] uppercase text-[#1a1a1a]">
-            Founded to Meet the Accelerating Demand for Sustainable Construction Alternatives
+          <h2 className="max-w-[1020px] text-left text-[clamp(28px,2.8vw,46px)] leading-[1.12] text-[#1a1a1a] font-sans font-semibold tracking-tight">
+            Founded to meet the accelerating demand for sustainable construction alternatives
           </h2>
         </div>
 
         {/* Two-Column Editorial Layout: Image / Facility Visual + Structured Narrative */}
-        <div className="grid grid-cols-[1.08fr_1fr] items-stretch gap-12 lg:gap-16 max-[960px]:grid-cols-1 max-[960px]:gap-10">
+        <div className="reveal-on-scroll grid grid-cols-[1.08fr_1fr] items-stretch gap-12 lg:gap-16 max-[960px]:grid-cols-1 max-[960px]:gap-10">
           {/* Left: Architectural Media Feature with Integrated Metadata */}
           <div className="group relative flex min-h-[380px] sm:min-h-[440px] lg:min-h-[500px] w-full flex-col justify-between overflow-hidden rounded-[4px] border border-black/10 bg-[#181818]">
             <img
               src="/assets/about/apgroupimage1.png"
-              alt="DEFENSEPLY 2-acre industrial manufacturing facility at KINFRA Park, Kuttippuram"
+              alt="DEFENSEPLY manufacturing facility at KINFRA Park, Kuttippuram"
               loading="lazy"
               className="absolute inset-0 size-full object-cover object-center grayscale-[12%] contrast-[0.98] transition-transform duration-700 ease-out group-hover:scale-[1.02]"
             />
@@ -78,14 +78,6 @@ export function AboutStory() {
                     KINFRA Park · NH66 Corridor
                   </span>
                 </div>
-                <div className="text-right max-[520px]:text-left">
-                  <span className="block text-[9.5px] font-medium tracking-[0.22em] uppercase text-[#a3d9a5]">
-                    Industrial Scale
-                  </span>
-                  <span className="mt-0.5 block text-[12px] font-light tracking-[0.06em] uppercase text-white/95">
-                    2-Acre Infrastructure
-                  </span>
-                </div>
               </div>
             </div>
           </div>
@@ -104,9 +96,9 @@ export function AboutStory() {
                   Strategic Logistics & Reach
                 </span>
                 <p className="text-[14.5px] sm:text-[15px] leading-[1.75] text-[#555552]">
-                  Operating on a{" "}
+                  Located along{" "}
                   <strong className="font-medium text-[#1a1a1a]">
-                    2-acre industrial site along National Highway 66 (NH66)
+                    National Highway 66 (NH66)
                   </strong>
                   , our facility is engineered to support nationwide distribution and long-term expansion. Our strategic location along the Panvel–Kochi–Kanyakumari National Highway provides seamless raw material intake and product delivery connectivity across India.
                 </p>
@@ -137,7 +129,7 @@ export function AboutStory() {
         </div>
 
         {/* Four Story Markers / Facts — Integrated Editorial Information Strip */}
-        <div className="mt-14 lg:mt-18 border-t border-black/10 pt-10 lg:pt-12">
+        <div className="reveal-on-scroll mt-14 lg:mt-18 border-t border-black/10 pt-10 lg:pt-12">
           <div className="grid grid-cols-4 gap-6 lg:gap-8 max-[1024px]:grid-cols-2 max-[520px]:grid-cols-1">
             {storyFacts.map((fact) => (
               <div

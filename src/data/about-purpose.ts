@@ -33,7 +33,7 @@ export type AboutPurposeData = {
 export const aboutPurposeData: AboutPurposeData = {
   vision: {
     label: "OUR VISION",
-    headingLines: ["BETTER SPACES TODAY.", "BETTER POSSIBILITIES TOMORROW."],
+    headingLines: ["Better spaces today.", "Better possibilities tomorrow."],
     description:
       "Our vision is to help shape a future where thoughtfully engineered WPC and PVC materials support better spaces and a more considered use of resources.",
     principles: [

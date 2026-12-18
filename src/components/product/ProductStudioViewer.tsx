@@ -185,9 +185,9 @@ export function ProductStudioViewer({
             <div className="flex items-center justify-between text-xs pb-2 border-b border-[#E5E2D8]">
               <span className="text-[#666] flex items-center gap-1">
                 <Ruler className="size-3 text-[#1c3f21]" />
-                <span>Thickness</span>
+                <span>{product.specs.dimensions ? "Dimensions" : "Thickness"}</span>
               </span>
-              <strong className="text-[#163326] font-semibold">{product.specs.thickness}</strong>
+              <strong className="text-[#163326] font-semibold">{product.specs.dimensions ?? product.specs.thickness}</strong>
             </div>
 
             <div className="flex items-center justify-between text-xs pb-2 border-b border-[#E5E2D8]">

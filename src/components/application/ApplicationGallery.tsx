@@ -111,10 +111,10 @@ export function ApplicationGallery({
                     </span>
                     <h3
                       className={cn(
-                        "flex-1 text-lg transition-colors",
+                        "flex-1 font-sans text-lg font-semibold tracking-tight transition-colors",
                         isActive
-                          ? "font-normal text-ink"
-                          : "font-light text-ink/75 group-hover:text-ink",
+                          ? "text-ink"
+                          : "text-ink/75 group-hover:text-ink",
                       )}
                     >
                       {item.title}

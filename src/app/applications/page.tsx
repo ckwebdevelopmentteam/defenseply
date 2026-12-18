@@ -66,7 +66,7 @@ export default function ApplicationsIndexPage() {
             <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.22em] text-[#55ba6a]">
               Defenseply Applications Directory
             </p>
-            <h1 className="text-[clamp(2.35rem,8.8vw,4.5rem)] leading-[1.05] font-light tracking-tight text-white">
+            <h1 className="text-[clamp(2.35rem,8.8vw,4.5rem)] leading-[1.05] tracking-tight text-white font-sans font-semibold">
               Engineered for the spaces you build and live in.
             </h1>
             <p className="mt-5 max-w-2xl text-sm leading-relaxed font-light text-white/80 sm:mt-6 sm:text-base md:text-lg">
@@ -166,7 +166,7 @@ export default function ApplicationsIndexPage() {
                       <span>Application</span>
                     </div>
 
-                    <h2 className="text-4xl sm:text-5xl lg:text-[clamp(42px,3.8vw,62px)] font-extralight uppercase tracking-[0.03em] text-neutral-900 leading-[1.04]">
+                    <h2 className="text-4xl sm:text-5xl lg:text-[clamp(42px,3.8vw,62px)] text-neutral-900 leading-[1.04] font-sans font-semibold tracking-tight">
                       {app.title}
                     </h2>
 
@@ -248,7 +248,7 @@ export default function ApplicationsIndexPage() {
             <p className="mb-3 text-[11px] uppercase tracking-[0.22em] text-[#1c3f21] font-semibold">
               Custom Projects & Guidance
             </p>
-            <h2 className="text-3xl md:text-4xl font-light tracking-tight text-neutral-900">
+            <h2 className="text-3xl md:text-4xl tracking-tight text-neutral-900 font-sans font-semibold">
               Have a custom application or fabrication requirement?
             </h2>
             <p className="mt-4 text-sm md:text-base leading-relaxed text-neutral-600 font-light">

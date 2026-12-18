@@ -55,14 +55,14 @@ export function ApplicationMaterials({
                     className="aspect-[16/10] w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none"
                   />
                 </div>
-                {product.specs?.thickness && (
+                {(product.specs?.dimensions ?? product.specs?.thickness) && (
                   <p className="mt-3 text-[11px] font-mono uppercase tracking-wider text-muted">
-                    Available: {product.specs.thickness}
+                    Available: {product.specs.dimensions ?? product.specs.thickness}
                   </p>
                 )}
               </div>
               <div className="mt-4 flex items-center justify-between gap-4 border-t border-line/60 pt-3.5">
-                <h3 className="text-base font-normal uppercase tracking-tight text-ink group-hover:text-black">
+                <h3 className="text-base tracking-tight text-ink group-hover:text-black font-sans font-semibold">
                   {product.title}
                 </h3>
                 <ArrowIcon />

@@ -240,6 +240,21 @@
   }
 }
 
+.about-page .reveal-on-scroll {
+  transition: opacity 0.36s ease-out, transform 0.42s cubic-bezier(0.2, 0.65, 0.3, 1);
+  will-change: auto;
+
+  &.reveal-pending:not(.is-revealed) {
+    transform: translateY(12px);
+  }
+
+  &:focus-within {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
 @utility reveal-delay-1 {
   transition-delay: 0.1s;
 }

@@ -10,6 +10,7 @@ import {
   type CSSProperties,
 } from "react";
 import gsap from "gsap";
+import { Arrow, Carousel } from "@/components/ui/Carousel";
 import type { BlogArticle } from "@/types/blog";
 import { ArticleCard } from "./ArticleCard";
 import { ArticleDetail } from "./ArticleDetail";
@@ -33,13 +34,13 @@ function usePrefersReducedMotion() {
 }
 
 export interface BlogDrawerProps {
-  /** Editorial articles shown in the grid. */
+  /** Editorial articles shown in the carousel. */
   articles: BlogArticle[];
   /** Optional small category/eyebrow text above the heading. */
   eyebrow?: string;
   /** Optional badge pill text above title. */
   badge?: string;
-  /** Heading above the grid. */
+  /** Heading above the carousel. */
   title?: string;
   /** Intro paragraph under the heading. */
   description?: string;
@@ -64,7 +65,7 @@ export interface BlogDrawerProps {
 }
 
 /**
- * A responsive grid that opens a full-height detail drawer per article/article. The overlay
+ * A responsive carousel that opens a full-height detail drawer for each article. The overlay
  * and panel slide in with GSAP, then the rich editorial content fades in once the panel
  * settles. Background page scroll is locked while the drawer is open.
  */
@@ -85,6 +86,7 @@ export default function BlogDrawer({
   className = "",
 }: BlogDrawerProps) {
   const [detailOpen, setDetailOpen] = useState(false);
+  const [carouselHasFocus, setCarouselHasFocus] = useState(false);
   const [selectedArticle, setSelectedArticle] = useState<BlogArticle | null>(
     null,
   );
@@ -254,7 +256,7 @@ export default function BlogDrawer({
         className={`mx-auto max-w-[1600px] w-full ${detailOpen ? "pointer-events-none" : "pointer-events-auto"}`}
       >
         {/* Centered Editorial Header matching theme */}
-        <div className="flex flex-col items-center text-center mb-12 sm:mb-14 max-phone:mb-8 max-w-[920px] mx-auto px-4">
+        <div className="flex flex-col items-center text-center mb-12 sm:mb-14 max-phone:mb-8 max-w-[1160px] mx-auto px-4">
           {eyebrow && (
             <p className="text-[11px] sm:text-[11.5px] font-mono tracking-[0.22em] uppercase text-[#9E7B5A] font-semibold mb-3 sm:mb-3.5 select-none">
               {eyebrow}
@@ -265,7 +267,7 @@ export default function BlogDrawer({
               {badge}
             </span>
           )}
-          <h2 className="text-[clamp(28px,2.9vw,46px)] leading-[1.14] font-light tracking-[-0.018em] uppercase text-[#111111] mb-4 max-phone:mb-3 text-center font-sans">
+          <h2 className="mb-4 text-center font-sans text-[clamp(2.25rem,5vw,3.5rem)] font-semibold leading-tight tracking-tight text-[#163326] max-phone:mb-3 md:whitespace-pre-line">
             {title}
           </h2>
           {description && (
@@ -275,24 +277,53 @@ export default function BlogDrawer({
           )}
         </div>
 
-        {/* Article Cards Grid */}
-        <div className="w-full overflow-hidden max-md:overflow-x-auto max-md:overflow-y-hidden max-[1025px]:overflow-x-auto max-[1025px]:overflow-y-hidden">
-          <div className="grid grid-cols-3 gap-6 justify-between max-md:flex max-md:flex-nowrap max-md:w-fit max-md:gap-4 max-[1025px]:flex max-[1025px]:flex-nowrap max-[1025px]:w-fit max-[1025px]:gap-5">
-            {articleItems.length > 0 ? (
-              articleItems.map((article) => (
-                <ArticleCard
-                  key={article.id}
-                  article={article}
-                  onOpen={handleDetail}
-                />
-              ))
-            ) : (
-              <p className="col-span-full py-10 text-center font-mono text-[#666]">
-                No articles yet.
-              </p>
-            )}
+        {articleItems.length > 0 ? (
+          <div
+            onFocus={() => setCarouselHasFocus(true)}
+            onBlur={(event) => {
+              if (!event.currentTarget.contains(event.relatedTarget)) {
+                setCarouselHasFocus(false);
+              }
+            }}
+          >
+            <Carousel
+              desktop={3}
+              tablet={2}
+              mobile={1}
+              spacing={24}
+              autoScroll
+              autoScrollInterval={5000}
+              autoScrollPaused={dialogActive || carouselHasFocus || prefersReducedMotion}
+              controls={({ page, pages, previous, next }) =>
+                pages > 1 && (
+                  <div className="mb-4 flex justify-end gap-2 text-ink">
+                    <Arrow
+                      direction="left"
+                      aria-label="Previous articles"
+                      onClick={previous}
+                      disabled={page === 1}
+                      className="size-[33px] transition-opacity hover:opacity-70 disabled:cursor-not-allowed disabled:opacity-25"
+                    />
+                    <Arrow
+                      aria-label="Next articles"
+                      onClick={next}
+                      disabled={page === pages}
+                      className="size-[33px] transition-opacity hover:opacity-70 disabled:cursor-not-allowed disabled:opacity-25"
+                    />
+                  </div>
+                )
+              }
+            >
+              {articleItems.map((article) => (
+                <div key={article.id} className="keen-slider__slide">
+                  <ArticleCard article={article} onOpen={handleDetail} />
+                </div>
+              ))}
+            </Carousel>
           </div>
-        </div>
+        ) : (
+          <p className="py-10 text-center font-mono text-[#666]">No articles yet.</p>
+        )}
       </div>
 
       {/* GSAP Sliding Drawer Overlay & Panel */}

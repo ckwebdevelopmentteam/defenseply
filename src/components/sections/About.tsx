@@ -36,12 +36,12 @@ export function About({ data = content }: { data?: typeof content }) {
     <section
       data-section="about"
       id="about"
-      aria-label="About DEFENSEPLY INTERNATIONAL LLP"
+      aria-label="Corporate Leadership & Strategic Backing"
       className="relative w-full overflow-hidden bg-white px-[5%] max-sm:px-[4%] pt-14 sm:pt-16 max-phone:pt-10 mb-30 max-md:mb-16 max-phone:mb-12"
     >
       <div className="mx-auto max-w-[1600px]">
-      <header className="mb-14 flex flex-col items-start gap-4 max-desktop:mb-10 max-phone:mb-6 desktop:grid desktop:grid-cols-[1fr_auto] desktop:items-end desktop:gap-8">
-        <h2 className="max-w-[1500px] text-[clamp(28px,2.5vw,48px)] leading-[1.18] font-light tracking-[-.01em] uppercase text-[#1a1a1a] max-md:text-[20px] max-md:leading-[1.28] max-phone:text-[clamp(15.5px,4.4vw,17.5px)] max-phone:leading-[1.32]">
+      <header id="about-leadership" className="reveal-on-scroll mb-14 flex flex-col items-start gap-4 max-desktop:mb-10 max-phone:mb-6 desktop:grid desktop:grid-cols-[1fr_auto] desktop:items-end desktop:gap-8">
+        <h2 className="max-w-[1500px] text-[clamp(28px,2.5vw,48px)] leading-[1.18] text-[#1a1a1a] max-md:text-[20px] max-md:leading-[1.28] max-phone:text-[clamp(15.5px,4.4vw,17.5px)] max-phone:leading-[1.32] font-sans font-semibold tracking-tight">
           {(data.headline || "").split("\n").map((line, idx) => (
             <span
               key={idx}
@@ -55,9 +55,9 @@ export function About({ data = content }: { data?: typeof content }) {
             </span>
           ))}
         </h2>
-        <AboutDiscoverCTA className="desktop:mb-1.5" />
+        <AboutDiscoverCTA href="#about-manufacturing" className="desktop:mb-1.5" />
       </header>
-      <div className="mb-[72px] grid grid-cols-[1fr_1.2fr_1fr] items-stretch gap-7 max-desktop:grid-cols-2 max-[768px]:mb-12 max-[768px]:grid-cols-1 max-[768px]:gap-5">
+      <div className="reveal-on-scroll mb-[72px] grid grid-cols-[1fr_1.2fr_1fr] items-stretch gap-7 max-desktop:grid-cols-2 max-[768px]:mb-12 max-[768px]:grid-cols-1 max-[768px]:gap-5">
         <AboutCard className="justify-between px-8 pt-9 pb-8">
           <div>
             <div
@@ -116,12 +116,12 @@ export function About({ data = content }: { data?: typeof content }) {
         </AboutCard>
         <AboutCard className="min-h-[420px] px-8 py-9 text-[#333]">
           <p className="mb-3 text-sm uppercase tracking-widest text-[#6B655B]">Executive leadership</p>
-          <h3 className="mb-7 text-[26px] leading-tight font-normal text-[#1a1a1a]">{data.hero.title}</h3>
+          <h3 className="mb-7 text-[26px] leading-tight text-[#1a1a1a] font-sans font-semibold tracking-tight">{data.hero.title}</h3>
           <ul className="divide-y divide-black/7">
             {leaders.map((person) => (
               <li key={person.name} className="py-4 first:pt-0 last:pb-0">
                 <p className="text-lg font-medium">{person.name}</p>
-                <p className="mt-1 text-sm text-[#555]">{person.title} · {person.experience} years of experience</p>
+                <p className="mt-1 text-sm text-[#555]">{person.title}</p>
               </li>
             ))}
           </ul>
@@ -132,7 +132,7 @@ export function About({ data = content }: { data?: typeof content }) {
               STRATEGIC ADVISORS
             </span>
             <span className="text-[10.5px] font-medium tracking-[0.08em] text-[#1c3f21] uppercase">
-              AP GROUP &amp; NGH GROUP
+              AP GROUP &amp; NH GROUP
             </span>
           </div>
           <div
@@ -161,7 +161,7 @@ export function About({ data = content }: { data?: typeof content }) {
           </p>
         </AboutCard>
       </div>
-      <div className="grid grid-cols-4 gap-8 border-t border-black/8 pt-12 max-desktop:grid-cols-2 max-desktop:gap-x-6 max-desktop:gap-y-9 max-[768px]:gap-x-4 max-[768px]:gap-y-7 max-[768px]:pt-9">
+      <div className="reveal-on-scroll grid grid-cols-3 gap-8 border-t border-black/8 pt-12 max-desktop:gap-x-6 max-desktop:gap-y-9 max-[768px]:gap-x-4 max-[520px]:grid-cols-1 max-[768px]:gap-y-7 max-[768px]:pt-9">
         {data.statistics.map((stat) => (
           <div
             key={stat.label}

@@ -3,15 +3,18 @@ import type { ProductDetail } from "@/data/products";
 export function ProductSpecifications({ product }: { product: ProductDetail }) {
   const rows = [
     {
-      label: "Thickness Options",
+      label: product.specs.dimensions ? "Dimensions" : "Thickness Options",
       value: (
         <>
-          <strong>{product.specs.thickness}</strong>
+          <strong>{product.specs.dimensions ?? product.specs.thickness}</strong>
         </>
       ),
     },
     { label: "Density Range", value: <>{product.specs.density}</> },
-    { label: "Standard Dimensions", value: <>{product.specs.standardSize}</> },
+    {
+      label: product.specs.dimensions ? "Available Lengths" : "Standard Dimensions",
+      value: <>{product.specs.standardSize}</>,
+    },
     {
       label: "Available Finishes",
       value: (
@@ -59,7 +62,7 @@ export function ProductSpecifications({ product }: { product: ProductDetail }) {
   return (
     <ProductSection aria-label="Technical Specifications">
       <ProductSectionHeading eyebrow="Technical Parameters">
-        Fits Into Your Vision
+        Fits into your vision
       </ProductSectionHeading>
 
       <div className="bg-white border border-[#ebe8e2] rounded overflow-hidden shadow-[0_4px_20px_rgba(0,0,0,0.02)] reveal-on-scroll">

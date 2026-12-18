@@ -5,7 +5,7 @@ export const contactCopy =
 export const contactGrid =
   "grid grid-cols-[1fr_1.15fr] max-[800px]:grid-cols-1";
 export const contactHeading =
-  "max-w-[580px] text-[clamp(35px,4vw,58px)] leading-[.98] font-light uppercase max-[520px]:text-[31px]";
+  "max-w-[580px] text-[clamp(35px,4vw,58px)] leading-tight font-sans font-semibold tracking-tight max-[520px]:text-[31px]";
 export const contactLede =
   "mt-[26px] max-w-[440px] text-[15px] leading-[1.5] text-contact-muted max-[520px]:mt-4 max-[520px]:text-[13px]";
 export const contactAction =

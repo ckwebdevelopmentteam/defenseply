@@ -8,8 +8,8 @@ export function ProductGreenPromise() {
           <span className="block text-[11px] tracking-[2.5px] uppercase text-white/75 mb-2 font-medium font-sans">
             Sustainable Eco-Architecture
           </span>
-          <h3 className="text-[clamp(22px,2.2vw,34px)] font-light leading-[1.18] text-white m-0 mb-3.5 font-sans tracking-[1px] uppercase [text-shadow:0_1px_8px_rgba(0,0,0,0.15)] max-sm:text-[clamp(19px,5vw,26px)]">
-            The Defenseply Green Promise
+          <h3 className="text-[clamp(22px,2.2vw,34px)] leading-[1.18] text-white m-0 mb-3.5 font-sans [text-shadow:0_1px_8px_rgba(0,0,0,0.15)] max-sm:text-[clamp(19px,5vw,26px)] font-semibold tracking-tight">
+            The Defenseply green promise
           </h3>
           <p className="text-[15px] leading-[1.65] text-white/90 m-0 max-sm:text-sm">
             Defenseply products are the guardians of tomorrow&apos;s greenery.

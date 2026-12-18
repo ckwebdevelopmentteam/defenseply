@@ -17,7 +17,7 @@ export function ContactIntro() {
         )}
       >
         <ContactEyebrow>Contact us</ContactEyebrow>
-        <h1 className="max-w-[580px] text-[clamp(42px,5vw,76px)] leading-[.98] font-light uppercase max-[520px]:text-[38px]">
+        <h1 className="max-w-[580px] text-[clamp(38px,5vw,64px)] leading-[.98] max-[520px]:text-[38px] font-sans font-semibold tracking-tight">
           Let&apos;s build something strong.
         </h1>
         <p className={contactLede}>

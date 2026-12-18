@@ -18,7 +18,7 @@ export function ProductInquiry({ product }: { product: ProductDetail }) {
             Order or Request Specs for {product.title}
           </h2>
           <p className="text-[15px] leading-[1.6] text-[#595653] mb-6">
-            Strategically manufactured at our modern 2-acre facility along the
+            Manufactured at our facility along the
             Panvel–Kochi–Kanyakumari National Highway in KINFRA Industrial Park,
             Kuttippuram, Kerala. We work with architects, interior contractors, and
             commercial builders in India. GCC exports are planned; operations have not started yet.

@@ -25,6 +25,7 @@ export function Carousel({
   resetKey,
   autoScroll = false,
   autoScrollInterval = 3000,
+  autoScrollPaused = false,
   pauseOnHover = true,
 }: {
   children: ReactNode;
@@ -39,6 +40,7 @@ export function Carousel({
   wrapSlider?: (slider: ReactNode, handle: CarouselHandle) => ReactNode;
   autoScroll?: boolean;
   autoScrollInterval?: number;
+  autoScrollPaused?: boolean;
   pauseOnHover?: boolean;
 }) {
   const count = Children.count(children);
@@ -123,9 +125,9 @@ export function Carousel({
     );
   };
 
-  // Auto-scroll smoothly every `autoScrollInterval` (3 seconds)
+  // Schedule the next page after each transition or pause.
   useEffect(() => {
-    if (!autoScroll || isPaused) return;
+    if (!autoScroll || autoScrollPaused || isPaused || pages <= 1) return;
 
     const timer = setTimeout(() => {
       if (typeof document !== "undefined" && document.hidden) return;
@@ -141,7 +143,7 @@ export function Carousel({
 
     return () => clearTimeout(timer);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [autoScroll, autoScrollInterval, isPaused, page, pages, maxIdx, step]);
+  }, [autoScroll, autoScrollInterval, autoScrollPaused, isPaused, page, pages, maxIdx, step]);
 
   const slider = (
     <div

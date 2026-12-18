@@ -20,12 +20,12 @@ export function HeroSlider({ scenes: _scenes }: { scenes?: HeroScene[] } = {}) {
     <section
       id="home"
       data-section="hero"
-      className="relative flex min-h-[580px] sm:min-h-[640px] lg:h-[88vh] lg:min-h-[680px] w-full items-end overflow-hidden bg-black"
+      className="relative flex h-[80vh] min-h-[480px] sm:min-h-[520px] w-full items-end overflow-hidden bg-black"
       aria-label={`${company.name} — WPC & PVC Composite Manufacturing`}
     >
       {/* Video Container cleanly extending underneath transparent header */}
       <div className="relative flex h-full w-full items-end overflow-hidden">
-        {/* Background Manufacturing Facility Video (plays up to 8s) */}
+        {/* Background WPC board video (plays up to 8s) */}
         <div className="absolute inset-0 z-[1] overflow-hidden">
           <video
             ref={videoRef}
@@ -38,17 +38,13 @@ export function HeroSlider({ scenes: _scenes }: { scenes?: HeroScene[] } = {}) {
             onTimeUpdate={handleTimeUpdate}
             className="h-full w-full object-cover"
           >
-            <source src="/assets/hero-facility.mp4#t=0,8" type="video/mp4" />
-            <source
-              src="/Plywood_manufacturing_facility_p._1080p_20260917175126.mp4#t=0,8"
-              type="video/mp4"
-            />
+            <source src="/assets/WPC-board-clean-finish.mp4#t=0,8" type="video/mp4" />
           </video>
           {/* Subtle top vignette gradient for header legibility over hero content */}
-          <div className="pointer-events-none absolute inset-x-0 top-0 z-[2] h-28 bg-gradient-to-b from-black/60 via-black/25 to-transparent" />
-          {/* Lighter Cinematic Overlays to keep the factory video bright while maintaining text readability */}
-          <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
-          <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/35 via-45% to-transparent" />
+          <div className="pointer-events-none absolute inset-x-0 top-0 z-[2] h-32 bg-gradient-to-b from-black/65 via-black/25 to-transparent" />
+          {/* Darken the video behind the hero copy. */}
+          <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/35 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/30 to-transparent" />
         </div>
 
         {/* Content Area - Styled to match reference design */}
@@ -63,7 +59,7 @@ export function HeroSlider({ scenes: _scenes }: { scenes?: HeroScene[] } = {}) {
             </div>
 
             {/* Headline */}
-            <h1 className="text-[clamp(38px,5.2vw,74px)] font-normal text-white leading-[1.08] tracking-[-0.018em] select-none">
+            <h1 className="text-[clamp(36px,5.2vw,64px)] text-white leading-[1.08] select-none font-sans font-semibold tracking-tight">
               <span className="block">Built for</span>
               <span className="block">
                 <span className="text-[#94B799]">the way </span>

@@ -1,6 +1,6 @@
 {
-  "headline": "Corporate Leadership & Strategic Backing\nGuided by veteran industry expertise\nBacked by AP Group & NGH Group",
-  "description": "DEFENSEPLY INTERNATIONAL LLP is backed by AP Group and NGH Group. NGH Group brings 40 years of experience in architectural product manufacturing and distribution, primarily plywood. Our leadership combines this industry experience with a focus on WPC and PVC manufacturing.",
+  "headline": "Corporate leadership & strategic backing\nGuided by veteran industry expertise\nBacked by AP Group & NH Group",
+  "description": "DEFENSEPLY INTERNATIONAL LLP is backed by AP Group and NH Group. AP Group has 35 years of experience across Asia, Europe, and Africa. NH Group has 40 years of experience.",
   "features": [
     {
       "icon": "shield",
@@ -8,11 +8,15 @@
     },
     {
       "icon": "clock",
-      "label": "NGH Group: 40 Years of Experience"
+      "label": "AP Group: 35 Years of Experience"
+    },
+    {
+      "icon": "clock",
+      "label": "NH Group: 40 Years of Experience"
     },
     {
       "icon": "sparkles",
-      "label": "AP Group & NGH Group Backing"
+      "label": "AP Group & NH Group Backing"
     }
   ],
   "action": {
@@ -20,7 +24,7 @@
     "href": "/contact-us"
   },
   "hero": {
-    "title": "Our Leadership"
+    "title": "Our leadership"
   },
   "gallery": [
     {
@@ -31,27 +35,23 @@
     {
       "position": "center",
       "image": "/assets/about/ngh-group-industrial.jpg",
-      "alt": "NGH Group Global Trade & Manufacturing Infrastructure"
+      "alt": "NH Group Global Trade & Manufacturing Infrastructure"
     },
     {
       "position": "right",
       "image": "/assets/who-we-are/ap-group-engineers.jpg",
-      "alt": "AP Group and NGH Group Strategic Engineering Excellence"
+      "alt": "AP Group and NH Group Strategic Engineering Excellence"
     }
   ],
-  "galleryDescription": "Backed by AP Group and NGH Group. NGH Group brings 40 years of experience in architectural product manufacturing and distribution, primarily plywood, supporting our new WPC and PVC manufacturing venture.",
+  "galleryDescription": "Backed by AP Group and NH Group. Both groups support our WPC and PVC manufacturing venture.",
   "statistics": [
     {
-      "value": "AP Group",
-      "label": "Strategic Backer"
-    },
-    {
-      "value": "NGH Group",
-      "label": "Industry Advisor"
+      "value": "35 Years",
+      "label": "AP Group Experience"
     },
     {
       "value": "40 Years",
-      "label": "NGH Group Experience"
+      "label": "NH Group Experience"
     },
     {
       "value": "WPC & PVC",
