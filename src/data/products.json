@@ -333,7 +333,7 @@
     ],
     "gallery": [
       {
-        "src": "/assets/products/wpcdoorframes(main).jpg",
+        "src": "/assets/products/wpc-door-frames-main.webp",
         "alt": "Four WPC door frames in wood-tone, white, and black finishes",
         "caption": "WPC door frames displayed in four finishes."
       },
@@ -413,7 +413,7 @@
       }
     ],
     "card": {
-      "image": "/assets/products/wpcdoorframes(main).jpg",
+      "image": "/assets/products/wpc-door-frames-main.webp",
       "hoverImage": "/assets/products/wpc-door-profile-card.webp",
       "label": "Defenseply"
     }
