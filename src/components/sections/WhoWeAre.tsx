@@ -64,7 +64,7 @@ export function WhoWeAre() {
         <div className="absolute left-1/2 -translate-x-1/2 top-0 -translate-y-1/2 z-10">
           <div className="size-[120px] sm:size-[128px] rounded-full flex items-center justify-center relative group cursor-pointer">
             <SpinningText
-              text="• DEFENSEPLY • BUILT FOR THE WAY WE BUILD • "
+              text="• DEFENSEPLY • BUILT TO PERFORM • "
               radius={40}
               fontSize={11.5}
               speed={22}
