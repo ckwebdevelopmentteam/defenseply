@@ -333,14 +333,14 @@
     ],
     "gallery": [
       {
-        "src": "/assets/products/wpc-door-frame-installed.webp",
-        "alt": "Wood-grain Door and Frame",
-        "caption": "A wood-look door installed in a matching frame."
+        "src": "/assets/products/wpcdoorframes(main).jpg",
+        "alt": "Four WPC door frames in wood-tone, white, and black finishes",
+        "caption": "WPC door frames displayed in four finishes."
       },
       {
-        "src": "/assets/products/wpcdoorframe2.webp",
-        "alt": "WPC Door Frame Profile Render",
-        "caption": "Single-rebate and double-rebate architectural composite frame section."
+        "src": "/assets/products/wpcdoorframe.jpg",
+        "alt": "Black WPC door frame",
+        "caption": "A black WPC door frame shown at an angle."
       },
       {
         "src": "/assets/products/wpc-door-finishes.webp",
@@ -413,7 +413,7 @@
       }
     ],
     "card": {
-      "image": "/assets/products/wpc-door-frame-installed.webp",
+      "image": "/assets/products/wpcdoorframes(main).jpg",
       "hoverImage": "/assets/products/wpc-door-profile-card.webp",
       "label": "Defenseply"
     }
@@ -436,9 +436,9 @@
     ],
     "gallery": [
       {
-        "src": "/assets/products/wpcwindowframes_hover.webp",
-        "alt": "Luxury Panoramic WPC Window Installation",
-        "caption": "Contemporary corner panoramic window frame opening onto tranquil courtyard."
+        "src": "/assets/products/wpcwindowframe.png",
+        "alt": "Wood-tone WPC window frame with two gridded sashes",
+        "caption": "A wood-tone window frame with two gridded sashes."
       },
       {
         "src": "/assets/products/wpcwindowframesdf2.webp",
@@ -520,7 +520,7 @@
       }
     ],
     "card": {
-      "image": "/assets/products/wpcwindowframes_hover.webp",
+      "image": "/assets/products/wpcwindowframe.png",
       "hoverImage": "/assets/products/wpcwindowframesdf2.webp",
       "label": "Defenseply"
     }
