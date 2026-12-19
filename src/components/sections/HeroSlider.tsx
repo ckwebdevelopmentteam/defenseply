@@ -60,11 +60,8 @@ export function HeroSlider({ scenes: _scenes }: { scenes?: HeroScene[] } = {}) {
 
             {/* Headline */}
             <h1 className="text-[clamp(36px,5.2vw,64px)] text-white leading-[1.08] select-none font-sans font-semibold tracking-tight">
-              <span className="block">Built for</span>
-              <span className="block">
-                <span className="text-[#94B799]">the way </span>
-                <span>we build.</span>
-              </span>
+              <span className="block">Strength in every </span>
+              <span className="block text-[#94B799]">board and frame.</span>
             </h1>
 
             {/* Description */}
